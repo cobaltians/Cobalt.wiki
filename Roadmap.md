@@ -4,7 +4,7 @@ The current stable release is 0.2. It needs some technical skills to make it wor
 
 Here is the plan
 
-# 0.2.5 cleanup ios and android
+## 0.2.5 cleanup ios and android
 
 due before christmas :
 
@@ -19,7 +19,7 @@ due before christmas :
 * working and complete catalog for ios
 * working and complete catalog for android
 
-# 0.2.6 tizen and bb10
+## 0.2.6 tizen and bb10
 
 * tizen refactoring to use nativeBridge.conf
 * documentation for tizen
@@ -27,14 +27,15 @@ due before christmas :
 * working and complete catalog for tizen
 * working and complete catalog for blackberry10
 
-# 0.2.7 plugins
+## 0.2.7 plugins
 
 * basic plugin system
+* public repository for plugins
 * videoPlayer plugin
 * Geoloc plugin
 * Device Info plugin
 
-# 0.3
+## 0.3
 
-* 
+* :)
 
