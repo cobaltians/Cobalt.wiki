@@ -6,7 +6,7 @@ Here is the plan
 
 ## 0.2.5 cleanup ios and android
 
-due before christmas :
+release : december 14
 
 * up to date documentation for web
 * up to date documentation for ios
@@ -20,6 +20,8 @@ due before christmas :
 * working and complete catalog for android
 
 ## 0.2.6 tizen and bb10
+
+release : february 14
 
 * tizen refactoring to use nativeBridge.conf
 * documentation for tizen
