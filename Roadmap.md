@@ -6,7 +6,7 @@ Here is the plan
 
 ## 0.2.5 cleanup ios and android
 
-release : december 24
+release : december 24 2013
 
 * up to date documentation for web
 * up to date documentation for ios
@@ -21,7 +21,7 @@ release : december 24
 
 ## 0.2.6 tizen and bb10
 
-release : february 14
+release : february 2014
 
 * tizen refactoring to use nativeBridge.conf
 * documentation for tizen
