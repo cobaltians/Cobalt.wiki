@@ -37,7 +37,7 @@ release : february 2014
 * Geoloc plugin
 * Device Info plugin
 
-## 0.4
+## 1.0
 
 * :)
 
