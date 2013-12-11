@@ -29,7 +29,7 @@ release : february 2014
 * working and complete catalog for tizen
 * working and complete catalog for blackberry10
 
-## 0.2.7 plugins
+## 0.3 plugins
 
 * basic plugin system
 * public repository for plugins
@@ -37,7 +37,7 @@ release : february 2014
 * Geoloc plugin
 * Device Info plugin
 
-## 0.3
+## 0.4
 
 * :)
 
