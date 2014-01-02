@@ -6,7 +6,7 @@ Here is the plan
 
 ## 0.2.5 cleanup ios and android
 
-release : december 24 2013
+release : january
 
 * up to date documentation for web
 * up to date documentation for ios
