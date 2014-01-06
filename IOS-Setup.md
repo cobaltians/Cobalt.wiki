@@ -19,3 +19,14 @@ You are now ready to use Cobalt framework.
 
 
 # HelloWorld
+
+This section's goal is to teach you how to make a simple hello world project, feel free to download the source code from github (it is included in the .zip).
+
+You first have to complete the steps described in the installation section.
+
+##The web root folder
+
+This folder contains the web part of the application, web pages, styles, javascript libraries. As it is an essential part of the application, we let you define your own folders hierarchy.
+
+Let's start by creating a web folder called www at simple
+
