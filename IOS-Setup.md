@@ -13,7 +13,8 @@ Create a new Xcode project  ( let's start with a single view Application ).
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/create_group_added_folders_IOS.png?raw=true) 
 
-Drag and drop the cobalt framework folder in your new project's Frameworks folder
+Drag and drop the cobalt framework folder in your new project's Frameworks folder.
+You are now ready to use Cobalt framework.
 
 
 
