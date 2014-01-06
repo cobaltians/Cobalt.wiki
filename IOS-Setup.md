@@ -45,9 +45,9 @@ This file is essential, it's the only configuration file you will need. In this 
             }
 }
 ```
-It means that the default view controller for IOS is ... ```ViewController.m``` ( for android it's ```MainActivity.java```).
+It means that the default view controller for IOS is ... ```ViewController.m``` ( for android it's ```MainActivity.java```) and you want the PullToRefresh thing to be activated for the controlled view.
 
-You can hide your own controller id liek this :
+You can add your own controller id like this (without pullToRefresh) :
 
 ```
 {          
