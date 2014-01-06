@@ -32,3 +32,17 @@ Let's start by adding the www folder in the project as our web root folder and s
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/tree_project_ios.png?raw=true) 
 
+####nativeBridge.conf
+
+This file is essential, it's the only configuration file you will need. In this case, this what it contains :
+
+```
+{          
+    "default":{
+                "iosClassName":"ViewController",
+                "androidClassName":"com.example.hello.activities.MainActivity",
+                				"pullToRefresh":true
+            }
+}
+```
+
