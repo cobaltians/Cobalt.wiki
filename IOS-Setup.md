@@ -1,3 +1,32 @@
 # Installation
 
+
+How to create a new IOS project ?
+
+![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/clone_img.png?raw=true)  
+
+Clone the repository in your desktop. From cobaltians/cobalt repo, click the clone in Desktop button.
+
+![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/newProject_ios.png?raw=true)  
+
+Create a new Xcode project  ( let's start with a single view Application ).
+
+![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/create_group_added_folders_IOS.png?raw=true) 
+
+Drag and drop the cobalt framework folder in your new project's Frameworks folder.
+You are now ready to use Cobalt framework.
+
+
+
 # HelloWorld
+
+This section's goal is to teach you how to make a simple hello world project, feel free to download the source code from github (it is included in the .zip).
+
+You first have to complete the steps described in the installation section.
+
+##The web root folder
+
+This folder contains the web part of the application, web pages, styles, javascript libraries. As it is an essential part of the application, we let you define your own folders hierarchy.
+
+Let's start by creating a web folder called www at simple
+
