@@ -57,7 +57,7 @@ You can add your own controller id like this (without pullToRefresh) :
             }
 }
 ```
-
+#### IOS code
 If you want to test the Hello World code sample, just drag and drop the www folder in your xcode project.
 You may have to adjust the controllers name.
 In your controller header file, import "HPNativeBridgePullToRefreshViewController.h" and make the viewController inherit of this special controller made for pull to refresh...
@@ -68,3 +68,57 @@ In your controller header file, import "HPNativeBridgePullToRefreshViewControlle
 @interface ViewController : HPNativeBridgePullToRefreshViewController
 @end
 ```
+
+Then you need to adjust small things in the view controller : 
+```
+
+#import "ViewController.h"
+
+@interface ViewController ()
+
+@end
+
+@implementation ViewController
+
+
+
+- (void)viewDidLoad
+{
+
+    	// Do any additional setup after loading the view, typically from a nib.
+    self.isPullToRefreshActive=YES;
+    self.pageName=@"index.html";
+    
+    [super viewDidLoad];
+
+}
+
+- (void)didReceiveMemoryWarning
+{
+    [super didReceiveMemoryWarning];
+    // Dispose of any resources that can be recreated.
+}
+
+- (NSString *)ressourcePath
+{
+    return [NSString stringWithFormat:@"%@%@",[[NSBundle mainBundle] resourcePath],@"/www/"];
+}
+
+@end
+```
+Declare your web folder's location, you need to override the ressourcePath method :
+```
+- (NSString *)ressourcePath
+{
+    return [NSString stringWithFormat:@"%@%@",[[NSBundle mainBundle] resourcePath],@"/www/"];
+}
+```
+You need to specify you want the pull-to-refresh to be activated at launch...
+```
+ self.isPullToRefreshActive=YES;
+```
+... and the page you want to load :
+```
+self.pageName=@"index.html";
+```
+by default index.html should be loaded if you don't specify any page.
