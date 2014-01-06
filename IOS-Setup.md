@@ -166,9 +166,18 @@ You need to initiate Cobalt with a pull-to-refresh event with this code :
 nativeBridge.init({                    	
                     events:{
                         "pullToRefreshRefresh" : function(event){
+                                                   }
+                    }
+```
+
+Last but not least, if you want to tell the native side that the action is finished, assign a callback :
+```
+nativeBridge.init({                    	
+                    events:{
+                        "pullToRefreshRefresh" : function(event){
                             //Do whatever you want !
+                            nativeBridge.sendCallback(event);
                         }
                     }
 ```
 
-Now, it should work !
