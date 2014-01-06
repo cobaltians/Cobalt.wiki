@@ -160,3 +160,15 @@ This is what you will need :
     </body>
 
 ```
+You need to initiate Cobalt with a pull-to-refresh event with this code :
+
+```
+nativeBridge.init({                    	
+                    events:{
+                        "pullToRefreshRefresh" : function(event){
+                            //Do whatever you want !
+                        }
+                    }
+```
+
+Now, it should work !
