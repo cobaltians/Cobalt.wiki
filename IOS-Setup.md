@@ -45,4 +45,4 @@ This file is essential, it's the only configuration file you will need. In this 
             }
 }
 ```
-
+It means that the default view controller for IOS is ... ```ViewController.m``` ( for android it's ```MainActivity.java```).
