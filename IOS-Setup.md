@@ -45,7 +45,7 @@ This file is essential, it's the only configuration file you will need. In this 
             }
 }
 ```
-It means that the default view controller for IOS is ... ```ViewController.m``` ( for android it's ```MainActivity.java```) and you want the PullToRefresh thing to be activated for the controlled view.
+It means that the default view controller for IOS is ... ```ViewController.m``` ( for android it's ```MainActivity.java```) and you want the Pull-To-Refresh thing to be activated for the controlled view.
 
 You can add your own controller id like this (without pullToRefresh) :
 
@@ -56,4 +56,15 @@ You can add your own controller id like this (without pullToRefresh) :
                 "androidClassName":"com.example.hello.activities.MyMainActivity"
             }
 }
+```
+
+If you want to test the Hello World code sample, just drag and drop the www folder in your xcode project.
+You may have to adjust the controllers name.
+In your controller header file, import "HPNativeBridgePullToRefreshViewController.h" and make the viewController inherit of this special controller made for pull to refresh...
+
+```
+#import <UIKit/UIKit.h>
+#import "HPNativeBridgePullToRefreshViewController.h"
+@interface ViewController : HPNativeBridgePullToRefreshViewController
+@end
 ```
