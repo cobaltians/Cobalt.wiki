@@ -181,3 +181,4 @@ nativeBridge.init({
                     }
 ```
 
+It should work !
