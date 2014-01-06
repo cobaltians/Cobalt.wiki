@@ -34,9 +34,9 @@ You first have to complete the steps described in the installation section.
 
 This folder contains the web part of the application, web pages, styles, javascript libraries. As it is an essential part of the application, we let you define your own folders hierarchy.
 
-Let's start by adding the www folder in the project as our web root folder and some files in.
+Let's start by adding the www folder in the project assets folder as our web root folder and some files in.
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/tree_project_ios.png?raw=true) 
+![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/tree_project_android.png?raw=true) 
 
 ####nativeBridge.conf
 
