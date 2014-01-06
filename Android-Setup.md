@@ -21,16 +21,14 @@ You are now ready to use Cobalt framework !
 
 # HelloWorld
 
-
-# HelloWorld
-
 This section's goal is to teach you how to make a simple hello world project, feel free to download the source code from github (it is included in the .zip).
 
 The app will consist in display a message each time you "pull-to-refresh" the view.
 
 You first have to complete the steps described in the installation section.
 
-##The web root folder
+
+###The web root folder
 
 This folder contains the web part of the application, web pages, styles, javascript libraries. As it is an essential part of the application, we let you define your own folders hierarchy.
 
@@ -62,7 +60,57 @@ You can add your own controller id like this (without pullToRefresh) :
                 "androidClassName":"com.example.hello.activities.MyMainActivity"
             }
 }
+####Android code
 
+You need an activity and a fragment to get the hello world working.
+The activity only job is to call the fragment, it must extends HTMLActivity :
+
+```
+
+public class MainActivity extends HTMLActivity {
+
+	
+	protected HTMLFragment getFragment(){
+		
+		return new MainFragment();
+				
+	}
+
+}
+
+```
+
+All the native intelligence is in the Fragment, it must extends HTMLPullToRefreshFragment.
+######getLayoutToInflate()
+
+Define a layout
+```
+	@Override
+	protected int getLayoutToInflate()
+	{
+		return R.layout.activity_main;
+```	
+######onCreateView()
+First, you need to define where the web folder (www for instance) is located whith the ressourcePath variable
+and then load the right page.
+
+```
+	@Override
+	public View onCreateView(LayoutInflater inflater, ViewGroup container,
+			Bundle savedInstanceState) {
+
+		View view = super.onCreateView(inflater, container, savedInstanceState);
+		//Getting the first web page from assets
+		this.ressourcePath = "www/";
+		if(!webviewContentHasBeenLoaded)
+		{
+			loadFileContentFromAssets(this.ressourcePath, (this.pageName != null) ? this.pageName : "index.html");
+		}
+		
+		return view;
+}
+	
+```
 ####Web part
 
 This is what you will need :
