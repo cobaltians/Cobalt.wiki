@@ -22,6 +22,8 @@ You are now ready to use Cobalt framework.
 
 This section's goal is to teach you how to make a simple hello world project, feel free to download the source code from github (it is included in the .zip).
 
+The app will consist in display a message each time you "pull-to-refresh" the view.
+
 You first have to complete the steps described in the installation section.
 
 ##The web root folder
@@ -122,3 +124,39 @@ You need to specify you want the pull-to-refresh to be activated at launch...
 self.pageName=@"index.html";
 ```
 by default index.html should be loaded if you don't specify any page.
+
+####Web part
+
+This is what you will need :
+
+```
+<body>
+        <script type="text/javascript" src="js/zepto.js"></script>
+        <script type="text/javascript" src="js/nativeBridge/nativeBridge.js"></script>
+ 
+            <p>Pull to refresh</p>
+
+        <script>
+            Zepto(function($){
+                
+                nativeBridge.init({                    	
+                    events:{
+                        "pullToRefreshRefresh" : function(event){
+                            nativeBridge.log('Refresh');                           
+                            nativeBridge.sendCallback(event);
+                            var hellos=new Array("Hello !","Refreshing !","Great !","Fast !", ";-)");
+                            var elemlength = hellos.length;
+                            var randomnum = Math.floor(Math.random()*elemlength);
+                            var randomitem = hellos[randomnum];
+                            $('p').html(randomitem);
+                        }
+                    }
+                });
+       
+            });
+       
+        </script>
+     
+    </body>
+
+```
