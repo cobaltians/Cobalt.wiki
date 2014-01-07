@@ -49,7 +49,7 @@ This file is essential, it's the only configuration file you will need. In this 
             }
 }
 ```
-It means that the default view controller for IOS is ... ```ViewController.m``` ( for android it's ```MainActivity.java```) and you want the Pull-To-Refresh thing to be activated for the controlled view.
+It means that the default view controller for Android id ... ```MainActivity.java``` ( for IOS it's ```ViewController.m```) and you want the Pull-To-Refresh thing to be activated for the controlled view.
 
 You can add your own controller id like this (without pullToRefresh) :
 
@@ -60,6 +60,7 @@ You can add your own controller id like this (without pullToRefresh) :
                 "androidClassName":"com.example.hello.activities.MyMainActivity"
             }
 }
+```
 ####Android code
 
 You need an activity and a fragment to get the hello world working.
