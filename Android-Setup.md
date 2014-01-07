@@ -85,13 +85,13 @@ All the native intelligence is in the Fragment, it must extends HTMLPullToRefres
 ######getLayoutToInflate()
 
 Define a layout
-```
-	@Override
+
+        @Override
 	protected int getLayoutToInflate()
 	{
 		return R.layout.activity_main;
          }
-```	
+	
 ######onCreateView()
 First, you need to define where the web folder (www for instance) is located whith the ressourcePath variable
 and then load the right page.
