@@ -34,7 +34,7 @@ This folder contains the web part of the application, web pages, styles, javascr
 
 Let's start by adding the www folder in the project assets folder as our web root folder and some files in.
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/tree_project_android.png?raw=true) 
+![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/project_tree_android.png?raw=true) 
 
 ####nativeBridge.conf
 
