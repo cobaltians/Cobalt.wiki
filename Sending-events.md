@@ -32,4 +32,10 @@ Examples :
     cobalt.sendEvent('calculate', { a : 2, b : 1, c : 345 }, "myApp.showResult");
 
 
+## Sending Events from iOS to the web
 
+TODO
+
+## Sending Events from Android to the web
+
+TODO
