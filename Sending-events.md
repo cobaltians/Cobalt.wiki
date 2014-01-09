@@ -1,6 +1,6 @@
 This page describe how to send events from the web side to the native side and from the differents native sides to the web side.
 
-* [Introduction to Cobalt Events](JSON-Event-System)
+* [Introduction to Cobalt Events](Introduction-to-Cobalt-Events)
 * [receiving events from the other side](Receiving-events)
 * [Using event callbacks](Using-event-callbacks)
 
