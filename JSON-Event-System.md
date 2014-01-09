@@ -5,11 +5,13 @@ On the native side Cobalt Events take as arguments the nearest type possible to 
 
 Every events can define a callback : a function that will be called once the other side has executed the task. This is very useful to get an asynchronous result from the other side !
 
-## How do I use events in my web pages ?
+## How fast is it ?
+
+## How big can it be ?
 
 
+## How do I use events ?
 
-### receiving events
-
-There is two way to add an event handler on the web side : during the initialisation of cobalt or using _bind_ after that.
-
+* [sending events to the other side](Sending-events)
+* [receiving events from the other side](Receiving-events)
+* [Using event callbacks](Using-event-callbacks)
