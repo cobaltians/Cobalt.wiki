@@ -40,3 +40,24 @@ TODO
 ## Sending Events from Android to the web
 
 TODO
+
+
+## under the hood
+
+### Principle 
+
+If native sends to web this :
+
+    { type : "event", name : "doSomething", data : { myParam : 21154 } , callback :"taskFinished"}
+
+When web has finished, web is answering with this :
+
+    { type : "callback", callback : "taskFinished", data : { myResult : 42 } }
+
+It works exactly the same in the other way (from web to native)
+
+### When using real functions as callback
+
+The native and web sides are storing thoses functions in memory and send an identifier to the other side.
+
+When receiving this identifier in a callback, it automatically calls the function in memory
