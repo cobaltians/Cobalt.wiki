@@ -7,10 +7,6 @@ TODO
 
 TODO
 
-### Push
-
-TODO
-
 ### Pop
 
 TODO
