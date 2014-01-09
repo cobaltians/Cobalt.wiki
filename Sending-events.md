@@ -31,6 +31,7 @@ Examples :
     //the same with a callback string
     cobalt.sendEvent('calculate', { a : 2, b : 1, c : 345 }, "myApp.showResult");
 
+[Read more about callbacks](Using-event-callbacks)
 
 ## Sending Events from iOS to the web
 
