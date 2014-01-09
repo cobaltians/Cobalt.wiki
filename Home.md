@@ -1,7 +1,5 @@
 Welcome to the cobalt wiki!
 
-All you need to get started is here.
-
 ### Project pages
 
 * [Features list](Features) 
