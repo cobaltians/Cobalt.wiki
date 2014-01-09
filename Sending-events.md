@@ -12,7 +12,7 @@ you can send an Event to the native side using this function.
 
 _**eventName**_ : this is the name of the event. use it on the native side to catch him.
 
-_**data**_ (optionnal) : Some JSON object to transmit. For example : { value :"toto"}
+_**data**_ (optionnal) : Some JSON object to send. For example : { value :"toto"}
 
 _**callback**_ (optionnal) : A javascript function that will be called once the task have been done on the other side. It can be a javascript function or a function name that will be evaluated later.
 
