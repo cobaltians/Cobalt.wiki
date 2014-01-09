@@ -77,15 +77,15 @@ This is a JSON file that contains one key per view. Each value define the view :
 
 Each option is described below :
 
-* _iosController_ (mandatory for iOS apps): The name of the class to use
+* _**iosController**_ (mandatory for iOS apps): The name of the class to use
 
-* iosNib (for iOs, optionnal): The name of the .xib file to use with the class name defined in _iosController'_. Default is the same name as the iosController
+* _**iosNib**_ (for iOs, optionnal): The name of the .xib file to use with the class name defined in _iosController'_. Default is the same name as the iosController
 
-* androidController (mandotory for Android apps): full package name of the controller class to use.
+* _**androidController**_ (mandotory for Android apps): full package name of the controller class to use.
 
-* pullToRefresh (optionnal): If set to true, a pullToRefresh is added to the webview. Default is false. Read more about pull to refresh [here](pulToRefresh)
+* _**pullToRefresh**_ (optionnal): If set to true, a pullToRefresh is added to the webview. Default is false. Read more about pull to refresh [here](pulToRefresh)
 
-* infiniteScroll (optionnal) : If set to true, a pullToRefresh is added to the webview. Default is false. Read more about infinite scroll [here](infiniteScroll)
+* _**infiniteScroll**_ (optionnal) : If set to true, a pullToRefresh is added to the webview. Default is false. Read more about infinite scroll [here](infiniteScroll)
 
 ### the default key
 
