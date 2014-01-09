@@ -36,7 +36,7 @@ Let's start by adding the www folder in the project assets folder as our web roo
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/project_tree_android.png?raw=true) 
 
-####nativeBridge.conf
+####cobalt.conf
 
 This file is essential, it's the only configuration file you will need. In this case, this what it contains :
 
@@ -124,18 +124,18 @@ This is what you will need :
 ```
 <body>
         <script type="text/javascript" src="js/zepto.js"></script>
-        <script type="text/javascript" src="js/nativeBridge/nativeBridge.js"></script>
+        <script type="text/javascript" src="js/cobalt/cobalt.js"></script>
  
             <p>Pull to refresh</p>
 
         <script>
             Zepto(function($){
                 
-                nativeBridge.init({                    	
+                cobalt.init({                    	
                     events:{
                         "pullToRefreshRefresh" : function(event){
-                            nativeBridge.log('Refresh');                           
-                            nativeBridge.sendCallback(event);
+                            cobalt.log('Refresh');                           
+                            cobalt.sendCallback(event);
                             var hellos=new Array("Hello !","Refreshing !","Great !","Fast !", ";-)");
                             var elemlength = hellos.length;
                             var randomnum = Math.floor(Math.random()*elemlength);
@@ -155,7 +155,7 @@ This is what you will need :
 You need to initiate Cobalt with a pull-to-refresh event with this code :
 
 ```
-nativeBridge.init({                    	
+cobalt.init({                    	
                     events:{
                         "pullToRefreshRefresh" : function(event){
                                                    }
@@ -164,11 +164,11 @@ nativeBridge.init({
 
 Last but not least, if you want to tell the native side that the action is finished, assign a callback :
 ```
-nativeBridge.init({                    	
+cobalt.init({                    	
                     events:{
                         "pullToRefreshRefresh" : function(event){
                             //Do whatever you want !
-                            nativeBridge.sendCallback(event);
+                            cobalt.sendCallback(event);
                         }
                     }
 ```
