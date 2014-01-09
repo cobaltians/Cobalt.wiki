@@ -1,8 +1,26 @@
-TODO
+The usual _console.log_ command that you use on web sites do not work in an embedded webview.
 
-## Using log on the Web side
+Cobalt provide a _cobalt.log_ function that send the log message to the native side, to add it to the IDE console.
 
-TODO
+### _**nativeBridge.log(message, sendToNative)**_
+
+This function displays a message in a cobalt div and in the IDE console. It is only executed if the _debug_ boolean has been set to true in the _cobalt.init_ function. 
+
+* _message_ is the message to display. If it's not a String JSON.stringify is called.
+
+* _sendToNative_ is a boolean which default value is true. If set to true the log will be displayed in the native console. If set to false, the log is only written in the cobalt_logdiv
+
+#### cobalt_logdiv
+
+If the _debug_ boolean has been set to true in the _cobalt.init_ function, a div with an id of "cobalt_divlog" is appended to the body.
+
+It allows you to track things more precisely than when sending to native. It's your ultra-mini firebug for your cobalt webpage ;)
+
+Also, there is some case where you can send messages in an infinite loop : using this div with _cobalt.log("stuff", false)_ will help you debug thoses cases.
+
+### performances warning
+
+Warning : Each log message represent a call to the native side. On iOS it can cost you 60ms of delay for your next event. On other platforms it costs a little JSON transformation in both sides. So use _cobalt.log_ wisely, and know you can disable all logs with the cobalt debug option.
 
 ## Under the Hood
 
