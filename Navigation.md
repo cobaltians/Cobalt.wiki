@@ -28,7 +28,7 @@ With this action, a new navigation is started from this point. you can choose a 
 
 This uses the real "modale" component on iOS and fakes it on Android. 
 
-### dismiss
+#### dismiss
 
 When a _cobalt.navigate('dismiss')_ is called in a page that has been opened with a _cobalt.navigate('modale',...)_, the user will be driven back to the page that opened the modale on first time.
 
