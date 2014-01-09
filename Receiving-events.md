@@ -13,7 +13,41 @@ There is two way of receiving events on the web side :
 
 ### _**cobalt.init(options)**_
 
-TODO
+When calling cobalt.init, you can add the _events_ option to automatically bind multiple events handlers.
+
+_**events**_ is a key/value object where each key is the event name and each value should be the function to call when the event is received. this function takes two arguments : _data_ and _callback_
+
+* _data_ is a JSON object of the data sent by the native side. it can be undefined.
+* _callback_ is representing the native callback that should be called. it can be undefined too.
+
+This example adds a handler to the "sayHello" event, and display the value sent in data :
+
+    cobalt.init({
+        debug:true,
+        events:{
+            "sayHello": function(data){
+                   body.innerHTML="Hello from ios : "+data.value;
+            }
+        }
+    });
+
+To call back the callback, use _**cobalt.sendCallback(callback)**_ with the received callback.
+
+This other example sends back a result to the native side when the event "multiply" is sent :
+
+    cobalt.init({
+        debug:true,
+        events:{
+            "sayHello": function(data){
+                   body.innerHTML="Hello from ios : "+data.value;
+            },
+            "multiply": function(data, callback){
+                   var result = data.a * data.b
+                   cobalt.sendCallback(callback, { result : result })
+            }
+        }
+    });
+
 
 
 ### _**cobalt.addEventHandler(eventName,handlerFunction)**_
