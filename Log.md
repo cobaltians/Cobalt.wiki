@@ -10,5 +10,5 @@ This is the message sent to native side for logging
 
     {
         "type": "log", 
-        "value": "message"
+        "value": "myMessage"
     }
