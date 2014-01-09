@@ -53,7 +53,45 @@ Some navigate examples :
 
 ## The cobalt.conf file
 
-TODO
+This file is required to specify the views of a cobalt application, if you don't want to use the default one everywhere.
+
+This is a JSON file that contains one key per view. Each value define the view : its controller and options for the different platforms.
+
+### Quick example
+
+	{
+	    "default":{
+	    	"iosController" : "HybridViewController",
+		"iosNib" : "HybridNib",
+	        "androidController" : "fr.example.hybrid.activities.MainActivity"
+	        "pullToRefresh" : true
+	    },
+	    "mYVideoController":{
+	        "iosController":"HybridVideoViewController",
+	        "androidController":"fr.haploid.hphybrid.activities.VideoActivity"
+	    }
+	}
+
+
+### options detail
+
+Each option is described below :
+
+* _iosController_ (mandatory for iOS apps): The name of the class to use
+
+* iosNib (for iOs, optionnal): The name of the .xib file to use with the class name defined in _iosController'_. Default is the same name as the iosController
+
+* androidController (mandotory for Android apps): full package name of the controller class to use.
+
+* pullToRefresh (optionnal): If set to true, a pullToRefresh is added to the webview. Default is false. Read more about pull to refresh [here](pulToRefresh)
+
+* infiniteScroll (optionnal) : If set to true, a pullToRefresh is added to the webview. Default is false. Read more about infinite scroll [here](infiniteScroll)
+
+### the default key
+
+The default key allow you to specify the controller and options to use if a _cobalt.navigate('push/modale')_ is made without specifying a controller name, or when the specified controller is not found.
+
+
 
 ## Under the hood
 
