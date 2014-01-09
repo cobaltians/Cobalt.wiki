@@ -14,21 +14,21 @@ This functions allow you to do different kind of navigation actions.
 
 * _**controller**_ is the name of the view ou want to load. This view should be defined in the cobalt.conf file (see below). This parameter is useful for the "push" and "modale" types but not required.
 
-#### push
+### push
 
 With this action, cobalt will push the page you want. On Android, a new Activity is started. On iOS, the new view slide-in from the right of the screen.
 
-#### pop
+### pop
 
 With this action, the current view is closed and cobalt comes back to the latest page in the current navigation. On iOS there is a slide back transition and on Android the activity is closed.
 
-#### modale
+### modale
 
 With this action, a new navigation is started from this point. you can choose a page and a controller and push some other pages in it. 
 
 This uses the real "modale" component on iOS and fakes it on Android. 
 
-#### dismiss
+### dismiss
 
 When a _cobalt.navigate('dismiss')_ is called in a page that has been opened with a _cobalt.navigate('modale',...)_, the user will be driven back to the page that opened the modale on first time.
 
