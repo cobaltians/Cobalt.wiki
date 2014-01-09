@@ -8,7 +8,7 @@ This function displays a message in a cobalt div and in the IDE console. It is o
 
 _**message**_ is the message to display. If it's not a String JSON.stringify is called.
 
-_**sendToNative**_ is a boolean which default value is true. If set to true the log will be displayed in the native console. If set to false, the log is only written in the cobalt_logdiv
+_**sendToNative**_ is a boolean which default value is true. If set to true the log will be displayed in the native console. If set to false, the log is only written in the "cobalt_logdiv" (see below)
 
 #### What is this cobalt_logdiv ?
 
