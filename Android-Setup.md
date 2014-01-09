@@ -8,7 +8,7 @@ Clone the repository in your desktop. From cobaltians/cobalt repo, click the clo
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/Import_existing_code_android.png?raw=true)
 
-Create a new Android in eclipse.  Once you project is created, import the Cobalt framework in you workspace.
+Create a new Android in eclipse.  Once your project is created, import the Cobalt framework in your workspace.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/properties_android.png?raw=true)
 
