@@ -5,9 +5,9 @@ On the native side Cobalt Events take as arguments the nearest type possible to 
 
 Every events can define a callback : a function that will be called once the other side has executed the task. This is very useful to get an asynchronous result from the other side !
 
-# How do I use events in my web pages ?
+## How do I use events in my web pages ?
 
-## cobalt.sendEvent(eventName,data,callback)
+### cobalt.sendEvent(eventName,data,callback)
 
 you can send an Event to the native side using this function.
 
