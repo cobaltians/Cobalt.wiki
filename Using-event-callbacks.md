@@ -34,10 +34,10 @@ Here is an example :
 
 
 
-## Receive Events from the web on iOS
+## Using callbacks on iOS
 
 TODO
 
-## Receive Events from the web on Android
+## Using callbacks on Android
 
 TODO
