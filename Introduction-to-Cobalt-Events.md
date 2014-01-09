@@ -1,4 +1,4 @@
-Cobalt Events allow you to build real hybrid app.
+Cobalt Events allow you to build real **hybrid** app. hybrid meaning using both web and native technologies together.
 
 It is a solid communication layer between the web page hosted in the cobalt webview and the native controller that hosts it.
 
