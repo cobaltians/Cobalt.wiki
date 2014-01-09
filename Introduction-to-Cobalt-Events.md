@@ -4,6 +4,12 @@ It is a solid communication layer between the web page hosted in the cobalt webv
 
 Each side can send event to the other, and be warned of the result with a callback system.
 
+This other pages detail how to use them :
+
+* [sending events to the other side](Sending-events)
+* [receiving events from the other side](Receiving-events)
+* [Using event callbacks](Using-event-callbacks)
+
 ## JSON powered
 
 Cobalt uses [JSON](http://www.json.org/) to communicate between native and web.
@@ -29,10 +35,4 @@ From native to web, there shouldn't be any limit on iOS, except the string lengt
 On Android, the native function receive a String type. The string max length should be enough for most uses.
 
 
-## How do I use events ?
 
-See this other pages on the subject
-
-* [sending events to the other side](Sending-events)
-* [receiving events from the other side](Receiving-events)
-* [Using event callbacks](Using-event-callbacks)
