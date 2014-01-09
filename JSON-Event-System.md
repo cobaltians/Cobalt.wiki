@@ -7,15 +7,17 @@ Every events can define a callback : a function that will be called once the oth
 
 ## How do I use events in my web pages ?
 
-### cobalt.sendEvent(eventName,data,callback)
+### sending events
+
+#### _**cobalt.sendEvent(eventName,data,callback)**_
 
 you can send an Event to the native side using this function.
 
-**eventName** : this is the name of the event. use it on the native side to catch him.
+_**eventName**_ : this is the name of the event. use it on the native side to catch him.
 
-**data** (optionnal) : Some JSON object to transmit. For example : { value :"toto"}
+_**data**_ (optionnal) : Some JSON object to transmit. For example : { value :"toto"}
 
-**callback** (optionnal) : A javascript function that will be called once the task have been done on the other side. It can be a javascript function or a function name that will be evaluated later.
+_**callback**_ (optionnal) : A javascript function that will be called once the task have been done on the other side. It can be a javascript function or a function name that will be evaluated later.
 
 Examples :
 
@@ -29,6 +31,10 @@ Examples :
     cobalt.sendEvent('calculate', { a : 2, b : 1, c : 345 }, function( result ){
         cobalt.log('result is ' + result )
     }); 
-   //the same with a callback string
-   cobalt.sendEvent('calculate', { a : 2, b : 1, c : 345 }, "myApp.showResult"); 
+    //the same with a callback string
+    cobalt.sendEvent('calculate', { a : 2, b : 1, c : 345 }, "myApp.showResult"); 
+
+### receiving events
+
+There is two way to add an event handler on the web side : during the initialisation of cobalt or using _bind_ after that.
 
