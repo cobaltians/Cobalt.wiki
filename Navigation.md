@@ -8,11 +8,11 @@ It allow the web side to push any web page and choose in which native controller
 
 This functions allow you to do different kind of navigation actions. 
 
-_**action**_ : you can choose between "push", "pop", "modale" and "dismiss" for the _action_ parameter.
+* _**action**_ : you can choose between "push", "pop", "modale" and "dismiss" for the _action_ parameter.
 
-_**page**_ is the html page you want to load from the root web folded. This parameter is required for the "push" and "modale" types.
+* _**page**_ is the html page you want to load from the root web folded. This parameter is required for the "push" and "modale" types.
 
-_**controller**_ is the name of the view ou want to load. This view should be defined in the cobalt.conf file (see below). This parameter is useful for the "push" and "modale" types but not required.
+* _**controller**_ is the name of the view ou want to load. This view should be defined in the cobalt.conf file (see below). This parameter is useful for the "push" and "modale" types but not required.
 
 #### push
 
