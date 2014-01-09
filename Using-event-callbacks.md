@@ -4,7 +4,7 @@ This page describe how to handle and send callbacks on the native and web side
 * [Receiving events from the other side](Receiving-events)
 * [Sending events to the other side](Sending-events)
 
-## On the web side
+## Using callbacks on the web side
 
 ### defining a web callback that will be called by the native
 
