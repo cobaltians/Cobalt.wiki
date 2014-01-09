@@ -4,9 +4,9 @@ This page describe how to send events from the web side to the native side and f
 * [receiving events from the other side](Receiving-events)
 * [Using event callbacks](Using-event-callbacks)
 
-### Sending Events from web to native
+## Sending Events from web to native
 
-#### _**cobalt.sendEvent(eventName,data,callback)**_
+### _**cobalt.sendEvent(eventName,data,callback)**_
 
 you can send an Event to the native side using this function.
 
@@ -30,4 +30,6 @@ Examples :
     }); 
     //the same with a callback string
     cobalt.sendEvent('calculate', { a : 2, b : 1, c : 345 }, "myApp.showResult");
+
+
 
