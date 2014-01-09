@@ -4,7 +4,7 @@ It is a solid communication layer between the web page hosted in the cobalt webv
 
 Each side can send event to the other, and be warned of the result with a callback system.
 
-This other pages detail how to use them :
+The pages below detail how to use them :
 
 * [sending events to the other side](Sending-events)
 * [receiving events from the other side](Receiving-events)
