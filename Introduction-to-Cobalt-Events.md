@@ -31,6 +31,8 @@ On Android, the native function receive a String type. The string max length sho
 
 ## How do I use events ?
 
+See this other pages on the subject
+
 * [sending events to the other side](Sending-events)
 * [receiving events from the other side](Receiving-events)
 * [Using event callbacks](Using-event-callbacks)
