@@ -13,7 +13,7 @@ There is two way of receiving events on the web side :
 
 ### _**cobalt.init(options)**_
 
-
+TODO
 
 
 ### _**cobalt.addEventHandler(eventName,handlerFunction)**_
