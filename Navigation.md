@@ -24,51 +24,32 @@ With this action, the current view is closed and cobalt comes back to the latest
 
 #### modale
 
-With this
-Permet d'afficher une nouvelle page HTML dans une "modale". Dans ce cas il faut définir navigationPageName et éventuellement navigationClassId. Sous ios fera une modale, changera simplement de vue sous Android.
-"dismiss"
+With this action, a new navigation is started from this point. you can choose a page and a controller and push some other pages in it. 
 
-Permet de supprimer la modale courante et de revenir à la page précédent l'appel à nativeBridge.navigate("modale","..."). Fera un dismiss sur ios et un back custo sur android.
+This uses the real "modale" component on iOS and fakes it on Android. 
 
-Attention, dépendance sur android : modale et dismiss ont besoin du script utils.storage.js pour fonctionner. 
-Ajoutez utils.storage.js à votre page web, voici le lien svn :
-https://pluton.haploid.fr/svn/haploid/svn/Externals/Javascript/utils/utils.storage.js
-Toutefois l'option "storage: true" (voir plus haut) n'est pas obligatoire lors de la phase d'initialisation de la librairie.
+### dismiss
 
+When a _cobalt.navigate('dismiss')_ is called in a page that has been opened with a _cobalt.navigate('modale',...)_, the user will be driven back to the page that opened the modale on first time.
 
-navigationPageName est le nom du fichier html à charger. par exemple "user_list.html".
+On iOS, the modale is closed. On Android, localStorage is used to store the latest controller and page options before the cobalt.navigate('modale',...)_. This controller is found back when the _cobalt.navigate('dismiss')_  is called or recreated.
 
-navigationClassId est un identifiant de la classe à afficher après la transition. Ce n'est pas forcément le nom de la classe lui-même, mais un identifiant indépendant de la plateforme. Celui-ci est à spécifier dans nativeBridge.conf. (voir la configuration de nativeBridge.conf)
+There is discussion on the bug tracker about if the modale/dismiss feature should be removed or not.
 
-Exemples d'utilisation :
+### Examples
 
-nativeBridge.navigate("push","user_list.html")
-nativeBridge.navigate("pop")
-nativeBridge.navigate("push","user_list.html","WVWithInfiniteScroll")
-nativeBridge.navigate("modale","user_options.html","XYController")
-nativeBridge.navigate("dismiss")
+Some navigate examples : 
 
-Fonctionnement technique :
-Un appel typique à navigate envoie un JSON comme celui-ci à la partie native :
-{ "type":"typeNavigation", "navigationType":"push", "navigationPageName":"users.html","navigationClassId":"XYZController"}
-
-
-
-### Push
-
-TODO
-
-### Pop
-
-TODO
-
-### Modale
-
-TODO
-
-### Dismiss
-
-TODO
+    //push user_list.html in a default controller
+    cobalt.navigate("push","user_list.html")
+    //pop the current page
+    cobalt.navigate("pop")
+    //push user_list.html in MyCustomControllerName controller (should be defined in cobalt.conf)
+    cobalt.navigate("push","user_list.html","MyCustomControllerName")
+    //open user_options.html in a modal in the  XYZController controller (should be defined in cobalt.conf)
+    cobalt.navigate("modale","user_options.html","XYZController")
+    //close the current modale
+    cobalt.navigate("dismiss")
 
 ## The cobalt.conf file
 
