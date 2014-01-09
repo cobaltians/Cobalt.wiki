@@ -1,7 +1,6 @@
 TODO
 
-
-## Using naviagtion on the web side
+## Using navigation on the web side
 
 ### Push
 
@@ -22,7 +21,6 @@ TODO
 ## The cobalt.conf file
 
 TODO
-
 
 ## Under the hood
 
