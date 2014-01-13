@@ -84,4 +84,27 @@ TODO
 
 ## Receive Events from the web on Android
 
-On the native side, you can catch differents type of event (event, callback, UI). 
+On the native side, you can catch differents type of event (event, callback, UI). All of your Fragment who extends HTMLFragment must override some methods :
+
+        @Override
+	protected void onUnhandledMessage(JSONObject message) {
+		
+	}
+	
+	@Override
+	protected void onUnhandledEvent(String name, JSONObject data,
+			String callback) {
+		
+	}
+
+	@Override
+	protected void onUnhandledUi(String control, JSONObject data,
+			String callback) {
+		
+	}
+
+	@Override
+	protected void onUnhandledCallback(String name, JSONObject data) {
+		
+	}
+
