@@ -85,7 +85,7 @@ TODO
 ## Receive Events from the web on Android
 
 On the native side, you have 2 way to catch the event send by the web.
-The first method consist to use the type define in Cobalt(event, callback or Ui).
+The first method consist to use the type define in Cobalt(event, callback or ui).
 
 A Type Event is define by some params :
 * _**name**_ : the name of your event. Must be a String
@@ -93,25 +93,16 @@ A Type Event is define by some params :
 * _**callback**_ : the callback to send to the web (can be null). Must be a String.
 
 A type Callback is define by :
-* _**name**_ : the name of your event. Must be a String
-* _**callback**_ : the callback to send to the web (can be null). Must be a String.
+* _**name**_ : the name of your callback. Must be a String
+* _**data**_ : the data passed in the callback (can be null). Must be a JSON Object.
 
 A type UI is define by :
 * _**control**_ : the name of your control. Must be a String
 * _**data**_ : the data passed in the event (can be null). Must be a JSONObject.
 * _**callback**_ : the callback to send to the web (can be null). Must be a String.
 
+Your Fragment extends HTMLFragment, for catch one of this predefine type in your app, you must override one of this method :
 
-
-The second way is use when you want to define your own type. You can override the method public boolean handleMessageSentByJavaScript(String message).
-
-
-All of your Fragment who extends HTMLFragment must override some methods :
-
-        @Override
-	protected void onUnhandledMessage(JSONObject message) {
-		
-	}
 	
 	@Override
 	protected void onUnhandledEvent(String name, JSONObject data,
@@ -130,3 +121,22 @@ All of your Fragment who extends HTMLFragment must override some methods :
 		
 	}
 
+Example :
+
+      //Catch an event type callback "callbackIsReturn"
+      @Override
+	protected void onUnhandledCallback(String name, JSONObject data) {
+		if(name.equals("callbackIsReturn")){
+                       doSomething();
+	}
+
+     //Catch the same event with data who contains a key "BoolToCallback" and a boolean  
+     @Override
+     protected void onUnhandledCallback(String name, JSONObject data) {
+		if(name.equals("callbackIsReturn")){
+                       boolean boolInData;
+                       boolInData= data.getBoolean("boolToCallback");
+                       doSomethingWithBoolean(boolInData);
+	}
+
+The second way is use when you want to define your own type. You can override the method public boolean handleMessageSentByJavaScript(String message).
