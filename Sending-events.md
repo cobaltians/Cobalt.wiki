@@ -56,15 +56,15 @@ TODO
 
 ## Sending Events from Android to the web
 
-### _**HTMLFragment.sendEvent(String name, JSONObject data,String callbackId)**_
+### _**HTMLFragment.sendEvent(String name, JSONObject data,String callback)**_
 
 you can send an Event to the web side using this function.
 
-_**name**_ : this is the name of the event. use it on the native side to catch him.
+_**name**_ : this is the name of the event. use it on the web side to catch him.
 
-_**data**_ (optionnal) : Some JSON object to send. For example : { value :"toto"}
+_**data**_ (can be null) : Some JSON object to send. For example : { value :"toto"}
 
-_**callback**_ (optionnal) : A javascript function that will be called once the task have been done on the other side. It can be a javascript function or a function name that will be evaluated later.
+_**callback**_ (can be null) : This is the name of the callback.
 
 Examples :
 
