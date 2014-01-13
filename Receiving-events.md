@@ -84,4 +84,4 @@ TODO
 
 ## Receive Events from the web on Android
 
-TODO
+On the native side, you can catch differents type of event (event, callback, UI). 
