@@ -40,8 +40,24 @@ TODO
 
 ## Using callbacks on Android
 
-TODO
+### _**HTMLFragment.sendCallback(String callback, JSONObject data)**_
 
+you can send an callback to the web side using this function.
+
+_**callback**_ : this is the name of the callback. use it on the web side to catch him.
+
+_**data**_ (can be null) : Some JSON object to send. For example : { value :"toto"}
+
+The web side have to call it back (see below for web sides).
+
+The [Sending events to the other side](Sending-events) page explains the basics of using it.
+Examples :
+
+// Send a callback to the web
+HTMLFragment.sendCallback("callbackIsReturn", null);
+
+// Send the same with data
+HTMLFragment.sendCallback("callbackIsReturn", { myParam : 21154 });
 
 ## under the hood
 
