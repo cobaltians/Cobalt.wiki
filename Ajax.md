@@ -5,7 +5,10 @@ In most of the case, just use your regular $.ajax() stuff, or the other method u
 **but**, there is a "but"...
 
 ## Android security tip
-
+Add a permission in your manifest.xml :
+```
+<uses-permission android:name="android.permission.INTERNET" />
+```
 On Android, there is a domain white list to avoid webviews to do crossdomain ajax without your permission. more precisely without the app permission.
 
 In Cobalt we used a wildcard and all the scripts of your Cobalt webviews can cross-domain as they want. We will provide a way to customise this one day, [I promise](https://github.com/cobaltians/cobalt/issues/2).
