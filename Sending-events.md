@@ -68,4 +68,11 @@ _**callback**_ (can be null) : This is the name of the callback.
 
 Examples :
 
+    // just send a "myEvent" event to the web side
+    HTMLFragment.sendEvent("myEvent", null, null); 
 
+    //send something with the myEvent event
+    HTMLFragment.sendEvent("myEvent",{ something : 2 }, null); 
+
+    //the same with a callback string
+    HTMLFragment.sendEvent("myEvent", { something : 2 }, "myEventIsBack");
