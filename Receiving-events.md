@@ -84,7 +84,29 @@ TODO
 
 ## Receive Events from the web on Android
 
-On the native side, you can catch differents type of event (event, callback, UI). All of your Fragment who extends HTMLFragment must override some methods :
+On the native side, you have 2 way to catch the event send by the web.
+The first method consist to use the type define in Cobalt(event, callback, UI).
+
+A Type Event is define by some params :
+_**name**_ : the name of your event. Must be a String
+_**data**_ : the data passed in the event (can be null). Must be a JSONObject.
+_**callback**_ : the callback to send to the web (can be null). Must be a String.
+
+A type Callback is define by :
+_**name**_ : the name of your event. Must be a String
+_**callback**_ : the callback to send to the web (can be null). Must be a String.
+
+A type UI is define by :
+_**control**_ : the name of your control. Must be a String
+_**data**_ : the data passed in the event (can be null). Must be a JSONObject.
+_**callback**_ : the callback to send to the web (can be null). Must be a String.
+
+
+
+The second way is use when you want to define your own type. You can override the method public boolean handleMessageSentByJavaScript(String message).
+
+
+All of your Fragment who extends HTMLFragment must override some methods :
 
         @Override
 	protected void onUnhandledMessage(JSONObject message) {
