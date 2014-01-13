@@ -59,6 +59,8 @@ Examples :
     // Send the same with data
     HTMLFragment.sendCallback("callbackIsReturn", { myParam : 21154 });
 
+The [Receiving events from the other side](Receiving-events) page explains the basics of using it.
+
 ## under the hood
 
 ### Principle 
