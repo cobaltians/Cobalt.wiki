@@ -85,21 +85,21 @@ TODO
 ## Receive Events from the web on Android
 
 On the native side, you have 2 way to catch the event send by the web.
-The first method consist to use the type define in Cobalt(event, callback or ui).
+The first method consist to use the type defined in Cobalt(event, callback or ui).
 
-A Type Event is define by some params :
-* _**name**_ : the name of your event. Must be a String
-* _**data**_ : the data passed in the event (can be null). Must be a JSONObject.
-* _**callback**_ : the callback to send to the web (can be null). Must be a String.
+A Type Event is defined by some params :
+* _**name**_ (String): the name of your event.
+* _**data**_ (JSONObject): the data passed in the event (can be null).
+* _**callback**_ (String): the callback to send to the web (can be null).
 
-A type Callback is define by :
-* _**name**_ : the name of your callback. Must be a String
-* _**data**_ : the data passed in the callback (can be null). Must be a JSON Object.
+A type Callback is defined by :
+* _**name**_ (String): the name of your callback.
+* _**data**_ (JSONObject): the data passed in the callback (can be null).
 
-A type UI is define by :
-* _**control**_ : the name of your control. Must be a String
-* _**data**_ : the data passed in the event (can be null). Must be a JSONObject.
-* _**callback**_ : the callback to send to the web (can be null). Must be a String.
+A type UI is defined by :
+* _**control**_ (String): the name of your control.
+* _**data**_ (JSONObject): the data passed in the event (can be null).
+* _**callback**_ (String): the callback to send to the web (can be null).
 
 Your Fragment extends HTMLFragment, for catch one of this predefine type in your app, you must override one of this method :
 
@@ -123,7 +123,7 @@ Your Fragment extends HTMLFragment, for catch one of this predefine type in your
 
 Example :
 
-      //Catch an event type callback "callbackIsReturn"
+      //Catch a type callback "callbackIsReturn"
       @Override
 	protected boolean onUnhandledCallback(String name, JSONObject data) {
 		if(name.equals("callbackIsReturn")) {
@@ -133,7 +133,7 @@ Example :
                 return false;
 	}
 
-     //Catch the same event with data who contains a key "BoolToCallback" and a boolean  
+     //Catch the same type with data which contains a key "BoolToCallback" and a boolean  
      @Override
      protected boolean onUnhandledCallback(String name, JSONObject data) {
 		if(name.equals("callbackIsReturn")){
@@ -147,7 +147,8 @@ Example :
 
 The second way is use when you  define your own type on the web side. You can override the method public boolean handleMessageSentByJavaScript(String message).
 
-For example, you have define a type "Location" with params {name="SetGeolocation", data = {setX= 34, setY=76}, callback="setGeolocationIsOk"}, you must parse the message send by javascript like this
+For example, you have defined a type "Location" with params :
+ {type="Location, name="SetGeolocation", data = {setX= 34, setY=76}, callback="setGeolocationIsOk"}, you must parse the message send by javascript like this
 
         @Override
 	@JavascriptInterface
@@ -157,14 +158,17 @@ For example, you have define a type "Location" with params {name="SetGeolocation
 		try {
 			jsonObj = new JSONObject(message);
 			if (jsonObj != null) {
-				String type = jsonObj.getString("Location");
-				if (type.equals("SetGeolocation")) {
+				String type = jsonObj.optString("type"); // you can use the key kJSType which defined in HTMLFragment
+				if (type.equals("Location")) {
+                                        String name = jsonObj.getString("name");
+                                        if (name.equals("SetGeolocation") {
                                         String data = jsonObj.getString("data");
                                         int x = data.getInt("setX");
                                         int y = data.getInt("setY");
                                         String callback = jsonObj.getString("callback");
 					doSomething(x, y, callback);
 					return true;
+                                        }
 					}
 				}
 			}
