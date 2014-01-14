@@ -84,6 +84,14 @@ TODO
 
 ## Receive Events from the web on Android
 
+When you create your Fragment extends HTMLFragment, you must override some methods.
+ * 3 for catch your event send by web :
+ ** onUnhandledEvent;
+ ** onUnhandledCallback;
+ ** onUnhandledUi.
+ * 1 for catch error in the message send by javascript :
+ ** onUnhandledMessage.
+
 On the native side, you have 2 way to catch the event send by the web.
 The first method consist to use the type defined in Cobalt(event, callback or ui).
 
