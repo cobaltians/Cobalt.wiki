@@ -62,7 +62,7 @@ you can send an Event to the web side using this function.
 
 _**name**_ : this is the name of the event. use it on the web side to catch him.
 
-_**data**_ (can be null) : Some JSON object to send. For example : { value :"toto"}
+_**data**_ (can be null) : Some JSON object to send. For example : { "key" = "value"}
 
 _**callback**_ (can be null) : This is the name of the callback.
 
