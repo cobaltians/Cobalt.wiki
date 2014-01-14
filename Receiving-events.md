@@ -169,7 +169,9 @@ example :
         Log.e(getClass().getSimpleName(), "ERROR : CANNOT HANDLE MESSAGE : " + message);	
     }
 
-The second way is use when you  define your own type on the web side. You can override the method public boolean handleMessageSentByJavaScript(String message).
+### _**Advanced solution**_
+
+A second way can be used when you define your own type on the web side. You can override the method public boolean handleMessageSentByJavaScript(String message).
 
 For example, you have defined a type "Location" with params :
  {type="Location, name="SetGeolocation", data = {setX= 34, setY=76}, callback="setGeolocationIsOk"}, you must parse the message send by javascript like this
