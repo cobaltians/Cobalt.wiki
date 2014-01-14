@@ -14,8 +14,8 @@ see each features for details and usage
 | [Navigation Dismiss](navigation#dismiss)   | full | ported | no | no |
 | [Pull-To-Refresh](pulToRefresh)      | full | full | full | no |
 | [Infinite Scroll](infiniteScroll)      | partial | partial  | partial  | partial |
-| Ajax                 | full | full | [fixed](ajax) | full |
-| [Custom alerts](alerts)         | full | full | partial | partial |
+| [Ajax](ajax)                 | full | full | fixed | full |
+| [Custom alerts](alerts)         | full | full | full | full |
 | [Toasts](toasts) | full | full | no | no |
 | [Web Layers](webLayers)| full | full  | no | no |
 | [backButton / backGesture](backEvent) | - | full  | full | full |
