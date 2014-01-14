@@ -78,7 +78,7 @@ Examples :
         cobalt.sendCallback(callback)
     }); 
 
-### calling back native callbacks
+### using callbacks
 
 To call the callback, and warn the native side, use _**cobalt.sendCallback(callback)**_ with the received callback.
 
