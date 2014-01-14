@@ -173,5 +173,5 @@ For example, you have defined a type "Location" with params :
         catch (JSONException exception) {
             exception.printStackTrace();
         }		
-    return super.handleMessageSentByJavaScript(message);
+        return super.handleMessageSentByJavaScript(message);
     }
