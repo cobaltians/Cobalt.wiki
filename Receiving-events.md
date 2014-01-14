@@ -131,48 +131,47 @@ Example :
         return false;
     }
 
-     //Catch the same type with data which contains a key "BoolToCallback" and a boolean  
-     @Override
-     protected boolean onUnhandledCallback(String name, JSONObject data) {
-		if(name.equals("callbackIsReturn")){
-                       boolean boolInData;
-                       boolInData= data.getBoolean("boolToCallback");
-                       doSomethingWithBoolean(boolInData);
-                       return true;
-                }
-                return false;
-	}
+    //Catch the same type with data which contains a key "BoolToCallback" and a boolean  
+    @Override
+    protected boolean onUnhandledCallback(String name, JSONObject data) {
+        if(name.equals("callbackIsReturn")) {
+            boolean boolInData;
+            boolInData = data.getBoolean("boolToCallback");
+            doSomethingWithBoolean(boolInData);
+            return true;
+        }
+        return false;
+    }
 
 The second way is use when you  define your own type on the web side. You can override the method public boolean handleMessageSentByJavaScript(String message).
 
 For example, you have defined a type "Location" with params :
  {type="Location, name="SetGeolocation", data = {setX= 34, setY=76}, callback="setGeolocationIsOk"}, you must parse the message send by javascript like this
 
-        @Override
-	@JavascriptInterface
-	public boolean handleMessageSentByJavaScript(String message) {
-		JSONObject jsonObj;
-		
-		try {
-			jsonObj = new JSONObject(message);
-			if (jsonObj != null) {
-				String type = jsonObj.optString("type"); // you can use the key kJSType which defined in HTMLFragment
-				if (type.equals("Location")) {
-                                        String name = jsonObj.getString("name");
-                                        if (name.equals("SetGeolocation") {
-                                        String data = jsonObj.getString("data");
-                                        int x = data.getInt("setX");
-                                        int y = data.getInt("setY");
-                                        String callback = jsonObj.getString("callback");
-					doSomething(x, y, callback);
-					return true;
-                                        }
-					}
-				}
-			}
-		} 
-		catch (JSONException exception) {
-			exception.printStackTrace();
-		}		
-		return super.handleMessageSentByJavaScript(message);
-	}
+    @Override
+    @JavascriptInterface
+    public boolean handleMessageSentByJavaScript(String message) {
+        JSONObject jsonObj;		
+            try {
+                jsonObj = new JSONObject(message);
+                if (jsonObj != null) {
+                    String type = jsonObj.optString("type"); // you can use the key kJSType which defined in HTMLFragment
+                    if (type.equals("Location")) {
+                        String name = jsonObj.getString("name");
+                        if (name.equals("SetGeolocation") {
+                            String data = jsonObj.getString("data");
+                            int x = data.getInt("setX");
+                            int y = data.getInt("setY");
+                            String callback = jsonObj.getString("callback");
+                            setGeolocation(x, y, callback);
+                            return true;
+                        }
+                    }
+                }
+            }
+        } 
+        catch (JSONException exception) {
+            exception.printStackTrace();
+        }		
+    return super.handleMessageSentByJavaScript(message);
+    }
