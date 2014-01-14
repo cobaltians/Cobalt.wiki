@@ -85,17 +85,17 @@ TODO
 ## Receive Events from the web on Android
 
 When you create your Fragment extends HTMLFragment, you must override some methods for catch event send by javascript.
- * 3 for predefined type :
+ * 2 for predefined type :
      + onUnhandledEvent;
-     + onUnhandledCallback;
-     + onUnhandledUi.
+     + onUnhandledCallback.
+     
  * 1 for get the message contains an error in the parsing of your event :
      + onUnhandledMessage.
 
 ### _**Catch your event with the predefined type**_
 
 On the native side, you have 2 way to catch the event send by the web.
-The first method consist to use the type defined in Cobalt(event, callback or ui).
+The first method consist to use the type defined in Cobalt(event or callback).
 
 A Type Event is defined by some params :
 * _**name**_ (String): the name of your event.
@@ -106,26 +106,16 @@ A type Callback is defined by :
 * _**name**_ (String): the name of your callback.
 * _**data**_ (JSONObject): the data passed in the callback (can be null).
 
-A type UI is defined by :
-* _**control**_ (String): the name of your control.
-* _**data**_ (JSONObject): the data passed in the event (can be null).
-* _**callback**_ (String): the callback to send to the web (can be null).
-
 Your Fragment extends HTMLFragment, for catch one of this predefine type in your app, you must override one of this method :
 
 	
 	@Override
-	protected boolean onUnhandledEvent(String name, JSONObject data, String callback) {
+	protected boolean onUnhandledEvent(String event, JSONObject data, String callback) {
 	     return false;	
 	}
 
 	@Override
-	protected boolean onUnhandledUi(String control, JSONObject data, String callback) {
-	     return false;	
-	}
-
-	@Override
-	protected boolean onUnhandledCallback(String name, JSONObject data) {
+	protected boolean onUnhandledCallback(String callback, JSONObject data) {
 	     return false;
 	}
 
@@ -133,8 +123,8 @@ Example :
 
     //Catch a type callback "callbackIsReturn"
     @Override
-    protected boolean onUnhandledCallback(String name, JSONObject data) {
-        if(name.equals("callbackIsReturn")) {
+    protected boolean onUnhandledCallback(String callback, JSONObject data) {
+        if(callback.equals("callbackIsReturn")) {
             doSomething();
             return true;
         }
@@ -143,8 +133,8 @@ Example :
 
     //Catch the same type with data which contains a key "BoolToCallback" and a boolean  
     @Override
-    protected boolean onUnhandledCallback(String name, JSONObject data) {
-        if(name.equals("callbackIsReturn")) {
+    protected boolean onUnhandledCallback(String callback, JSONObject data) {
+        if(callback.equals("callbackIsReturn")) {
             boolean boolInData;
             boolInData = data.getBoolean("boolToCallback");
             doSomethingWithBoolean(boolInData);
