@@ -63,22 +63,6 @@ Examples :
 
 The [Receiving events from the other side](Receiving-events) page explains the basics of using it.
 
-After the treat side web and the back of your callback, you catch her with the override method onUnhandledCallback(String name, JSONObject data).
-
-Examples :
-
-    @Override
-    protected boolean onUnhandledCallback(String name, JSONObject data) {
-        if (name.equals("callbackIsReturn")) {
-            int myParams = data.getInt("myParams");
-            doSomething(myParams);
-            return true;
-        }
-        return false;
-    }
-
-For more explains, see [Receiving events from the other side](Receiving-events)
-
 ## under the hood
 
 ### Principle 
