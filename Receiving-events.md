@@ -92,6 +92,8 @@ When you create your Fragment extends HTMLFragment, you must override some metho
  * 1 for get the message contains an error in the parsing of your event :
      + onUnhandledMessage.
 
+### _**Catch your event with the predefined type**_
+
 On the native side, you have 2 way to catch the event send by the web.
 The first method consist to use the type defined in Cobalt(event, callback or ui).
 
@@ -149,6 +151,22 @@ Example :
             return true;
         }
         return false;
+    }
+
+### _**Get the error**_
+
+If you have some error in the parsing of the message send by javascript, you can see it by override this method
+
+    @Override
+    protected void onUnhandledMessage(JSONObject message) {
+		
+    }
+
+example :
+
+    @Override
+    protected void onUnhandledMessage(JSONObject message) {
+        Log.e(getClass().getSimpleName(), "ERROR : CANNOT HANDLE MESSAGE : " + message);	
     }
 
 The second way is use when you  define your own type on the web side. You can override the method public boolean handleMessageSentByJavaScript(String message).
