@@ -50,7 +50,7 @@ This other example sends back a result to the native side when the event "multip
 
 
 
-### _**cobalt.addEventHandler(eventName,handlerFunction)**_
+### _**cobalt.addEventListener(eventName,handlerFunction)**_
 
 you can send attach an event handler to receive events sent by the native side with this function.
 
@@ -66,17 +66,21 @@ To call back the callback, use _**cobalt.sendCallback(callback)**_ with the rece
 Examples :
 
     // just send a "myEvent" event to the native side
-    cobalt.addEventHandler('myEvent', function( data ){
+    cobalt.addEventListener('myEvent', function( data ){
         cobalt.log('data sent by native side is ' + JSON.stringify(result) )
     }); 
 
     //the same with a callback
-    cobalt.addEventHandler('myEvent', function( data , callback ){
+    cobalt.addEventListener('myEvent', function( data , callback ){
         cobalt.log('data sent by native side is ' + JSON.stringify(result) )
         //do some stuff here and then
-        cobalt.sendCobalt(callback)
+        cobalt.sendCallback(callback)
     }); 
 
+
+**Warning** : This doesn't really "add" a handler, it sets it. If a handler already exist for the eventName you specified, it will be overwritten.
+
+There is also a _cobalt.removeEventHandler(eventName)_ method if you need it.
 
 ## Receive Events from the web on iOS
 
