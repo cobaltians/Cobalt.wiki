@@ -7,7 +7,7 @@ Previous pages described how to use basic events.
 If you want to go further and create your own JSON message structure you will have to use advanced functions.
 
 
-## advanced cobalt event functions on the web side
+## advanced event functions on the web side
 
 ### _**cobalt.send(data,callback)**_
 
