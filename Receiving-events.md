@@ -177,6 +177,29 @@ example :
         Log.e(getClass().getSimpleName(), "ERROR : CANNOT HANDLE MESSAGE : " + message);	
     }
 
+
+### _**HTMLFragment.sendCallback(String callback, JSONObject data)**_
+
+you can send a callback to the web side using this function.
+
+_**callback**_ : this is the name of the callback. Use it on the web side to catch him.
+
+_**data**_ (can be null) : Some JSON object to send. For example : { value :"toto"}
+
+The web side have to call it back (see below for web sides).
+
+The [Sending events to the other side](Sending-events) page explains the basics of using it.
+Examples :
+
+    // Send a callback to the web
+    HTMLFragment.sendCallback("callbackIsReturn", null);
+
+    // Send the same with data { myParam = 21154 }
+    JSONObject data = new JSONObject();
+    data.put("myParam", 21154);
+    HTMLFragment.sendCallback("callbackIsReturn", data);
+
+The [Receiving events from the other side](Receiving-events) page explains the basics of using it.
 ### _**Advanced solution**_
 
 A second way can be used when you define your own type on the web side. You can override the method public boolean handleMessageSentByJavaScript(String message).
