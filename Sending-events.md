@@ -71,8 +71,11 @@ Examples :
     // just send a "myEvent" event to the web side
     HTMLFragment.sendEvent("myEvent", null, null); 
 
-    //send something with the myEvent event
-    HTMLFragment.sendEvent("myEvent",{ something : 2 }, null); 
+    //send something with the myEvent event with a JSON Object who contains 2 values ("myKeyForData" = "my value for this key" and "secondKey" = 2)
+    JSONObject data = new JSONObject();
+    data.put("myKeyForData","my value for this key");
+    data.put("secondKey", 2); 
+    HTMLFragment.sendEvent("myEvent",data, null); 
 
     //the same with a callback string
-    HTMLFragment.sendEvent("myEvent", { something : 2 }, "myEventIsBack");
+    HTMLFragment.sendEvent("myEvent", data, "myEventIsBack");
