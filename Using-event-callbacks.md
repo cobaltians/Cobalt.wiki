@@ -56,10 +56,28 @@ Examples :
     // Send a callback to the web
     HTMLFragment.sendCallback("callbackIsReturn", null);
 
-    // Send the same with data
-    HTMLFragment.sendCallback("callbackIsReturn", { myParam : 21154 });
+    // Send the same with data { myParam = 21154 }
+    JSONObject data = new JSONObject();
+    data.put("myParam", 21154);
+    HTMLFragment.sendCallback("callbackIsReturn", data);
 
 The [Receiving events from the other side](Receiving-events) page explains the basics of using it.
+
+After the treat side web and the back of your callback, you catch her with the override method onUnhandledCallback(String name, JSONObject data).
+
+Examples :
+
+    @Override
+    protected boolean onUnhandledCallback(String name, JSONObject data) {
+        if (name.equals("callbackIsReturn")) {
+            int myParams = data.getInt("myParams");
+            doSomething(myParams);
+            return true;
+        }
+        return false;
+    }
+
+For more explains, see [Receiving events from the other side](Receiving-events)
 
 ## under the hood
 
