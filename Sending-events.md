@@ -112,6 +112,5 @@ It works exactly the same in the other way (from web to native)
 
 ### When using real functions as callback
 
-The native and web sides are storing thoses functions in memory and send an identifier to the other side.
-
+The web side is storing thoses functions in memory and send an identifier to the other side.
 When receiving this identifier in a callback, it automatically calls the function in memory
