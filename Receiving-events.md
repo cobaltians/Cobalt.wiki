@@ -121,15 +121,15 @@ Your Fragment extends HTMLFragment, for catch one of this predefine type in your
 
 Example :
 
-      //Catch a type callback "callbackIsReturn"
-      @Override
-	protected boolean onUnhandledCallback(String name, JSONObject data) {
-		if(name.equals("callbackIsReturn")) {
-                       doSomething();
-                       return true;
-                }
-                return false;
-	}
+//Catch a type callback "callbackIsReturn"
+@Override
+protected boolean onUnhandledCallback(String name, JSONObject data) {
+    if(name.equals("callbackIsReturn")) {
+        doSomething();
+        return true;
+    }
+    return false;
+}
 
      //Catch the same type with data which contains a key "BoolToCallback" and a boolean  
      @Override
