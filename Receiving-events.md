@@ -78,6 +78,19 @@ Examples :
         cobalt.sendCallback(callback)
     }); 
 
+### calling back native callbacks
+
+To call the callback, and warn the native side, use _**cobalt.sendCallback(callback)**_ with the received callback.
+
+You can also add a _data_ parameter to send values back to the native side.
+
+Here is an example :
+
+    cobalt.addEventListener("multiply", function(data, callback){
+        var result = data.a * data.b
+        cobalt.sendCallback(callback, { result : result })
+    });
+
 
 **Warning** : This doesn't really "add" a handler, it sets it. If a handler already exist for the eventName you specified, it will be overwritten.
 
