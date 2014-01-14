@@ -105,38 +105,44 @@ Your Fragment extends HTMLFragment, for catch one of this predefine type in your
 
 	
 	@Override
-	protected void onUnhandledEvent(String name, JSONObject data,
+	protected boolean onUnhandledEvent(String name, JSONObject data,
 			String callback) {
-		
+	return false;	
 	}
 
 	@Override
-	protected void onUnhandledUi(String control, JSONObject data,
+	protected boolean onUnhandledUi(String control, JSONObject data,
 			String callback) {
-		
+	return false;	
 	}
 
 	@Override
-	protected void onUnhandledCallback(String name, JSONObject data) {
-		
+	protected boolean onUnhandledCallback(String name, JSONObject data) {
+	return false;
 	}
 
 Example :
 
       //Catch an event type callback "callbackIsReturn"
       @Override
-	protected void onUnhandledCallback(String name, JSONObject data) {
-		if(name.equals("callbackIsReturn")){
+	protected boolean onUnhandledCallback(String name, JSONObject data) {
+		if(name.equals("callbackIsReturn")) {
                        doSomething();
+                       return true;
+                }
+                return false;
 	}
 
      //Catch the same event with data who contains a key "BoolToCallback" and a boolean  
      @Override
-     protected void onUnhandledCallback(String name, JSONObject data) {
+     protected boolean onUnhandledCallback(String name, JSONObject data) {
 		if(name.equals("callbackIsReturn")){
                        boolean boolInData;
                        boolInData= data.getBoolean("boolToCallback");
                        doSomethingWithBoolean(boolInData);
+                       return true;
+                }
+                return false;
 	}
 
 The second way is use when you want to define your own type. You can override the method public boolean handleMessageSentByJavaScript(String message).
