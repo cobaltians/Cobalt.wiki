@@ -34,11 +34,6 @@ When a _cobalt.navigate('dismiss')_ is called in a page that has been opened wit
 
 On iOS, the modale is closed. On Android, localStorage is used to store the latest controller and page options before the cobalt.navigate('modale',...)_. This controller is found back when the _cobalt.navigate('dismiss')_  is called or recreated.
 
-An event "onWebLayerDismissed" is fired on the page that was below the webLayer when a webLayer is dismissed.
-This event receive two args :
-* **page** : the filename that was loaded into the webLayer. "myLayer.html" for example.
-* **data** : the data object that was set when calling _cobalt.webLayer('dismiss',data)_ in the webLayer.
-
 There is discussion on the bug tracker about if the modale/dismiss feature should be removed or not.
 
 ### Examples
