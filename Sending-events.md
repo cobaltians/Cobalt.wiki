@@ -73,7 +73,7 @@ Examples :
 
     //send something with the myEvent event with a JSON Object who contains 2 values ("myKeyForData" = "my value for this key" and "secondKey" = 2)
     JSONObject data = new JSONObject();
-    data.put("myKeyForData","my value for this key");
+    data.put("myKeyFInData","my value for this key");
     data.put("secondKey", 2); 
     HTMLFragment.sendEvent("myEvent",data, null); 
 
