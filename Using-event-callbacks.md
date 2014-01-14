@@ -16,23 +16,6 @@ The [Sending events to the other side](Sending-events) page explains the basics 
 
 ### sending back a callback defined by the native 
 
-Each event handler is a function that receive two parameters : _data_ and _callback_
-
-* _data_ is a JSON object of the data sent by the native side. it can be undefined.
-* _callback_ is representing the native callback that should be called. it can be undefined too.
-
-To call the callback, and warn the native side, use _**cobalt.sendCallback(callback)**_ with the received callback.
-
-You can also add a _data_ parameter to send values back to the native side.
-
-Here is an example :
-
-    cobalt.addEventListener("multiply", function(data, callback){
-        var result = data.a * data.b
-        cobalt.sendCallback(callback, { result : result })
-    });
-
-
 
 ## Using callbacks on iOS
 
