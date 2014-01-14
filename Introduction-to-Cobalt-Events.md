@@ -8,7 +8,7 @@ The pages below detail how to use them :
 
 * [sending events to the other side](Sending-events)
 * [receiving events from the other side](Receiving-events)
-* [Using event callbacks](Using-event-callbacks)
+* [Advanced event usage](Advanced-event-usage)
 
 ## JSON powered
 
