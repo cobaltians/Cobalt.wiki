@@ -78,4 +78,20 @@ Examples :
     HTMLFragment.sendEvent("myEvent",data, null); 
 
     //the same with a callback string
-    HTMLFragment.sendEvent("myEvent", data, "myEventIsBack");
+    HTMLFragment.sendEvent("myEvent", data, "taskFinished");
+
+
+If you add a callback, you will have to catch it in your HTMLFragment overiden method onUnhandledCallback(String name, JSONObject data).
+
+For Example :
+
+    @Override
+    protected boolean onUnhandledCallback(String name, JSONObject data) {
+        if (name.equals("taskFinished")) {
+            //Do something once your task is finished
+            int myParam = data.getInt("myParam");
+            doSomething(myParam);
+            return true;
+        }
+        return false;
+    }
