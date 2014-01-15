@@ -115,6 +115,19 @@ and then load the right page.
 		
 		return view;
 }
+
+
+##### debug
+
+to enable debug, add
+
+	@Override
+	public void onCreate(Bundle savedInstanceState) {
+		super.onCreate(savedInstanceState);
+		enableLogging(true);		
+	}
+
+
 	
 ```
 ####Web part
@@ -133,9 +146,9 @@ This is what you will need :
                 
                 cobalt.init({                    	
                     events:{
-                        "pullToRefreshRefresh" : function(event){
+                        "pullToRefresh" : function(data, callback){
                             cobalt.log('Refresh');                           
-                            cobalt.sendCallback(event);
+                            cobalt.sendCallback(callback);
                             var hellos=new Array("Hello !","Refreshing !","Great !","Fast !", ";-)");
                             var elemlength = hellos.length;
                             var randomnum = Math.floor(Math.random()*elemlength);
