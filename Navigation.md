@@ -32,7 +32,7 @@ This uses the real "modale" component on iOS and fakes it on Android.
 
 When a _cobalt.navigate('dismiss')_ is called in a page that has been opened with a _cobalt.navigate('modale',...)_, the user will be driven back to the page that opened the modale on first time.
 
-On iOS, the modale is closed. On Android, localStorage is used to store the latest controller and page options before the cobalt.navigate('modale',...)_. This controller is found back when the _cobalt.navigate('dismiss')_  is called or recreated.
+On iOS, the modale is closed. On Android, localStorage is used to store the latest controller and page options before the _cobalt.navigate('modale',...)_. This controller is found back when the _cobalt.navigate('dismiss')_  is called or recreated.
 
 There is discussion on the bug tracker about if the modale/dismiss feature should be removed or not.
 
