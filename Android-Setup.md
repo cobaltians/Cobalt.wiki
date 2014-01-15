@@ -115,7 +115,7 @@ and then load the right page.
 		
 		return view;
 }
-
+```
 
 ##### debug
 
@@ -128,8 +128,7 @@ to enable debug, add
 	}
 
 
-	
-```
+
 ####Web part
 
 This is what you will need :
