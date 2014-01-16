@@ -12,10 +12,10 @@
  * [iOS Setup](wiki/iOS-Setup) 
  
 * **Cobalt Events Guide**
- * [What are the Cobalts Events ?](wiki/Introduction-to-Cobalt-Events) :
- * [sending events](Sending-events)
- * [receiving events](Receiving-events)
- * [advanced events](Advanced-event-usage)
+ * [Introduction to Cobalt Events](wiki/Introduction-to-Cobalt-Events) :
+ * [Sending events](Sending-events)
+ * [Receiving events](Receiving-events)
+ * [Advanced events](Advanced-event-usage)
 
 ### Contributing
 
