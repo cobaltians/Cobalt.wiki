@@ -1,4 +1,4 @@
-### Project pages
+Welcome to the cobalt documentation !
 
 * [Features list](wiki/Features) 
 * [Roadmap](wiki/Roadmap) 
