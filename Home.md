@@ -5,15 +5,17 @@
 
 ### Using it
 
-* [Create your first app Guide](wiki/Create-your-first-app) :  (TODO)
+* **Startup Guide**
+ * [Creating your first app](wiki/Create-your-first-app) :  (TODO)
  * [Web initialization](wiki/Web-Setup) (TODO)
  * [Android Setup](wiki/Android-Setup) 
  * [iOS Setup](wiki/iOS-Setup) 
  
-* [Cobalt Events Guide](wiki/Introduction-to-Cobalt-Events) :
- * [sending events](Sending-events)
- * [receiving events](Receiving-events)
- * [advanced events](Advanced-event-usage)
+* **Cobalt Events Guide**
+* [What are the Cobalts Events ?](wiki/Introduction-to-Cobalt-Events) :
+* [sending events](Sending-events)
+* [receiving events](Receiving-events)
+* [advanced events](Advanced-event-usage)
 
 ### Contributing
 
