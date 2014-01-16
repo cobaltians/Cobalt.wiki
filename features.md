@@ -6,15 +6,15 @@ see each features for details and usage
 
 | Feature              | iOs  | Android | BlackBerry10 | Tizen | **doc state** |
 | -------------------- | ---- | ------- | ------------ | ----- | ------------- |
-| [JSON event system](Introduction-to-Cobalt-Events)   | full | full | full | full | TODO |
-| [Log](log)      | full | full | full | full | TODO |
-| [Navigation Push](navigation#push)      | full | full | full | full | TODO |
-| [Navigation Pop](navigation#pop)       | full | full | full | full | TODO |
-| [Navigation Modale](navigation#modale)    | full | ported | no | no | TODO |
-| [Navigation Dismiss](navigation#dismiss)   | full | ported | no | no | TODO |
+| [JSON event system](Introduction-to-Cobalt-Events)   | full | full | full | full | Partial |
+| [Log](log)      | full | full | full | full | Ok |
+| [Navigation Push](navigation#push)      | full | full | full | full | Partial |
+| [Navigation Pop](navigation#pop)       | full | full | full | full | Partial |
+| [Navigation Modale](navigation#modale)    | full | ported | no | no | Partial |
+| [Navigation Dismiss](navigation#dismiss)   | full | ported | no | no | Partial |
 | [Pull-To-Refresh](pulToRefresh)      | full | full | full | no | TODO |
 | [Infinite Scroll](infiniteScroll)      | partial | partial  | partial  | partial | TODO |
-| [Ajax](ajax)                 | full | full | fixed | full | TODO |
+| [Ajax](ajax)                 | full | full | fixed | full | Ok |
 | [Custom alerts](alerts)         | full | full | full | full | TODO |
 | [Toasts](toasts) | full | full | no | no | TODO |
 | [Web Layers](webLayers)| full | full  | no | no | TODO |
