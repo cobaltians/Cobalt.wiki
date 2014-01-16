@@ -6,11 +6,11 @@ This page describe how to send events from the web side to the native side and f
 
 ## Sending Events from web to native
 
-### _**cobalt.sendEvent(eventName,data,callback)**_
+### _**cobalt.sendEvent(name,data,callback)**_
 
 you can send an Event to the native side using this function.
 
-_**eventName**_ : this is the name of the event. use it on the native side to catch him.
+_**name**_ : this is the name of the event. use it on the native side to catch him.
 
 _**data**_ (optionnal) : Some JSON object to send. For example : { value :"toto"}
 
@@ -45,26 +45,26 @@ you can send an Event to the web side using this function.
 
 _**name**_ : this is the name of the event. use it on the web side to catch him.
 
-_**data**_ (can be null) : Some JSON object to send. For example : { "key" = "value"}
+_**data**_ (can be null) : Some JSON object to send. For example : { "key" : "value"}
 
-_**callback**_ (can be null) : This is the name of the callback.
+_**callback**_ (can be null) : If you want the web to call you back when the event you sent is over, set a string here, and you will be able to catch this callback in _onUnhandledCallback_ (see below).
 
 Examples :
 
     // just send a "myEvent" event to the web side
     HTMLFragment.sendEvent("myEvent", null, null); 
 
-    //send something with the myEvent event with a JSON Object who contains 2 values ("myKeyForData" = "my value for this key" and "secondKey" = 2)
+    //send a two keys JSON object to the web side in the "myEvent" event
     JSONObject data = new JSONObject();
-    data.put("myKeyFInData","my value for this key");
-    data.put("secondKey", 2); 
+    data.put("myKey","my value for this key");
+    data.put("mySecondKey", 2); 
     HTMLFragment.sendEvent("myEvent",data, null); 
 
-    //the same with a callback string
+    //the same event with a callback string. see below how to use it.
     HTMLFragment.sendEvent("myEvent", data, "taskFinished");
 
 
-If you add a callback, you will have to catch it in your HTMLFragment overiden method onUnhandledCallback(String name, JSONObject data).
+If you add a callback, you will have to catch it in your HTMLFragment overidden method onUnhandledCallback(String name, JSONObject data).
 
 For Example :
 
@@ -83,17 +83,17 @@ For Example :
 
 ### Callback Principle 
 
-If native sends to web this :
+If native sends this to the web :
 
     { type : "event", name : "doSomething", data : { myParam : 21154 } , callback :"taskFinished"}
 
-When web has finished, web is answering with this :
+When the web has finished and the user called sendCallabck, the web is answering with this :
 
     { type : "callback", callback : "taskFinished", data : { myResult : 42 } }
 
 It works exactly the same in the other way (from web to native)
 
-### When using real functions as callback
+### When using real functions as callback 
 
 The web side is storing thoses functions in memory and send an identifier to the other side.
 When receiving this identifier in a callback, it automatically calls the function in memory
