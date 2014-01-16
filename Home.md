@@ -1,5 +1,3 @@
-Welcome to the cobalt wiki!
-
 ### Project pages
 
 * [Features list](wiki/Features) 
@@ -13,7 +11,9 @@ Welcome to the cobalt wiki!
  * [iOS Setup](wiki/iOS-Setup) 
  
 * [Cobalt Events Guide](wiki/Introduction-to-Cobalt-Events) 
-
+ * [sending events](Sending-events)
+ * [receiving events](Receiving-events)
+ * [advanced events](Advanced-event-usage)
 
 ### Contributing
 
