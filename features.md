@@ -4,21 +4,21 @@ An exhanstive list of Cobalt features.
 
 see each features for details and usage
 
-| Feature              | iOs  | Android | BlackBerry10 | Tizen |
-| -------------------- | ---- | ------- | ------------ | ----- |
-| [JSON event system](Introduction-to-Cobalt-Events)   | full | full | full | full |
-| [Log](log)      | full | full | full | full |
-| [Navigation Push](navigation#push)      | full | full | full | full |
-| [Navigation Pop](navigation#pop)       | full | full | full | full |
-| [Navigation Modale](navigation#modale)    | full | ported | no | no |
-| [Navigation Dismiss](navigation#dismiss)   | full | ported | no | no |
-| [Pull-To-Refresh](pulToRefresh)      | full | full | full | no |
-| [Infinite Scroll](infiniteScroll)      | partial | partial  | partial  | partial |
-| [Ajax](ajax)                 | full | full | fixed | full |
-| [Custom alerts](alerts)         | full | full | full | full |
-| [Toasts](toasts) | full | full | no | no |
-| [Web Layers](webLayers)| full | full  | no | no |
-| [backButton / backGesture](backEvent) | - | full  | full | full |
+| Feature              | iOs  | Android | BlackBerry10 | Tizen | **doc state** |
+| -------------------- | ---- | ------- | ------------ | ----- | ------------- |
+| [JSON event system](Introduction-to-Cobalt-Events)   | full | full | full | full | TODO |
+| [Log](log)      | full | full | full | full | TODO |
+| [Navigation Push](navigation#push)      | full | full | full | full | TODO |
+| [Navigation Pop](navigation#pop)       | full | full | full | full | TODO |
+| [Navigation Modale](navigation#modale)    | full | ported | no | no | TODO |
+| [Navigation Dismiss](navigation#dismiss)   | full | ported | no | no | TODO |
+| [Pull-To-Refresh](pulToRefresh)      | full | full | full | no | TODO |
+| [Infinite Scroll](infiniteScroll)      | partial | partial  | partial  | partial | TODO |
+| [Ajax](ajax)                 | full | full | fixed | full | TODO |
+| [Custom alerts](alerts)         | full | full | full | full | TODO |
+| [Toasts](toasts) | full | full | no | no | TODO |
+| [Web Layers](webLayers)| full | full  | no | no | TODO |
+| [backButton / backGesture](backEvent) | - | full  | full | full | TODO |
 
 
 ### Plugins features
