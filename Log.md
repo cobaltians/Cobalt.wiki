@@ -2,7 +2,7 @@ The usual _console.log_ command that you use on web sites do not work in an embe
 
 Cobalt provide a _cobalt.log_ function that send the log message to the native side, to add it to the IDE console.
 
-### _**nativeBridge.log(message, sendToNative)**_
+### _**cobalt.log(message, sendToNative)**_
 
 This function displays a message in a cobalt div and in the IDE console. It is only executed if the _debug_ boolean has been set to true in the _cobalt.init_ function. 
 
