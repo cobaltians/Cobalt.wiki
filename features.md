@@ -23,7 +23,7 @@ see each features for details and usage
 
 ### Plugins features
 
-We also built a set of features we will release as plugins or merge into the core
+We also built a set of features we will release as plugins or merge into the core quite soon
 
 | Feature              | iOs  | Android | BlackBerry10 | Tizen |
 | -------------------- | ---- | ------- | ------------ | ----- |
@@ -32,5 +32,14 @@ We also built a set of features we will release as plugins or merge into the cor
 | getGeoloc            | no | no | full | full |
 | getDeviceInfo        | no | no | partial | partial |
 
-bold stuff will have to be published very soon!
+### Planned features
+
+Those features are just on the paper for now. We will implement them in the next 6 months.
+
+* getContacts (get and filter, delete and create)
+* pageEvents (onPause, onResume, onShow, onDisconnect,  ...)
+* showPhoto (fullscreen)
+* photoGallery (fullscreen photo slideshow)
+* photoPicker (from file or take a picture)
+
 
