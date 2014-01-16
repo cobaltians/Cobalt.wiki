@@ -3,20 +3,26 @@
 * [Features list](wiki/Features) 
 * [Roadmap](wiki/Roadmap) 
 
-### Using it
+### Startup Guide
 
-* **Startup Guide**
- * [Creating your first app](wiki/Create-your-first-app) :  (TODO)
- * [Web initialization](wiki/Web-Setup) (TODO)
- * [Android Setup](wiki/Android-Setup) 
- * [iOS Setup](wiki/iOS-Setup) 
+* [Creating your first app](wiki/Create-your-first-app) :  (TODO)
+* [Web initialization](wiki/Web-Setup) (TODO)
+* [Android Setup](wiki/Android-Setup) 
+* [iOS Setup](wiki/iOS-Setup) 
  
-* **Cobalt Events Guide**
- * [Introduction to Cobalt Events](wiki/Introduction-to-Cobalt-Events) :
- * [Sending events](Sending-events)
- * [Receiving events](Receiving-events)
- * [Advanced events](Advanced-event-usage)
+### Cobalt Events Guide
 
-### Contributing
+* [Introduction to Cobalt Events](wiki/Introduction-to-Cobalt-Events) :
+* [Sending events](Sending-events)
+* [Receiving events](Receiving-events)
+* [Advanced events](Advanced-event-usage)
+
+### Hybrid Views Guide
+
+* Customise your controllers
+* Handle multiple Cobalt webviews on the same screen
+* ...
+
+### Going further
 
 * [Contribute](wiki/Contribute)
