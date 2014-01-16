@@ -12,7 +12,7 @@ see each features for details and usage
 | [Navigation Pop](navigation#pop)       | full | full | full | full | Partial |
 | [Navigation Modale](navigation#modale)    | full | ported | no | no | Partial |
 | [Navigation Dismiss](navigation#dismiss)   | full | ported | no | no | Partial |
-| [Pull-To-Refresh](pulToRefresh)      | full | full | full | no | TODO |
+| [Pull-To-Refresh](pulToRefresh)      | full | full | full | no | Ok |
 | [Infinite Scroll](infiniteScroll)      | partial | partial  | partial  | partial | TODO |
 | [Ajax](ajax)                 | full | full | fixed | full | Ok |
 | [Custom alerts](alerts)         | full | full | full | full | TODO |
