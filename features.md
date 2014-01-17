@@ -16,7 +16,7 @@ see each features for details and usage
 | [Infinite Scroll](infinite-Scroll)      | full | full  | full  | full | Ok |
 | [Ajax](ajax)                 | full | full | fixed | full | Ok |
 | [Custom alerts](alerts)         | full | full | full | full | TODO |
-| [Toasts](toasts) | full | full | no | no | TODO |
+| [Toasts](toasts) | full | full | no | no | Ok |
 | [Web Layers](webLayers)| full | full  | no | no | TODO |
 | [backButton / backGesture](backEvent) | - | full  | full | full | TODO |
 
