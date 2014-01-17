@@ -53,3 +53,11 @@ Check the HelloWorld in the sample directory for a working example.
 The small native view that show 'pull to refresh' and then 'release to refresh' and then 'refreshing' can be customized on iOS, Android and BlackBerry10.
 
 You can see example of this in the Cobalt Catalog app in the samples directory.
+
+
+## not available on Tizen :(
+
+On Tizen we didn't take the time to code this. You can add a refresh button and send the "pullToRefresh" event to the web when the user clicks on it.
+
+If you decide to build it, we would be glad to add it to the core of Cobalt and will send you lots of love !
+
