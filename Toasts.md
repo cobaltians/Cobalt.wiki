@@ -1,8 +1,19 @@
-TODO
+Toast are an elegant way of displaying non-obstructive and non-blocking informations to the user. It's available on Android for a while and we sometimes see this in iOS too.
+
+We love this feature so we decided to make a cobalt component of it.
+
+On Android we use the native component. On iOs we use [iToast](https://www.cocoacontrols.com/controls/itoast) for the moment but we plan to recode this soon.
 
 ## Show a toast from the Web side
 
-TODO
+### cobalt.toast(message)
+
+**message** is the text to show in the toast. If it's a string it is passed by to the native side. If it's an object, JSON.stringify() is applied.
+
+There is no length limit to the string you can display. **But**, toast are shown only a few seconds, so be concise !
+
+Toasts are stacked and displayed one after the other on Android. on iOS, if you mass-toast, only the last toast will be shown. It's the iToast behavior. When we will rewrite this we should do this better.
+
 
 ## Under the hood
 
