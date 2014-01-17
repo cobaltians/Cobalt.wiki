@@ -4,16 +4,16 @@ Here is our (bold) roadmap
 
 **work in progress**
 
-* up to date documentation for web ** in progress **
+* up to date documentation for web **in progress**
 * up to date documentation for ios
-* up to date documentation for android ** in progress **
-* code cleaning ios (memory leaks, dead code) ** OK **
-* code cleaning android (memory leaks, dead code)  ** in progress **
-* simplified communication between web/native (event listeners) for ios   ** in progress **
-* simplified communication between web/native (event listeners) for android   ** OK **
-* simplified communication between web/native (event listeners) for web   ** OK **
+* up to date documentation for android **in progress**
+* code cleaning ios (memory leaks, dead code) **OK**
+* code cleaning android (memory leaks, dead code)  **in progress**
+* simplified communication between web/native (event listeners) for ios   **in progress**
+* simplified communication between web/native (event listeners) for android   **OK**
+* simplified communication between web/native (event listeners) for web   **OK**
 * working and complete catalog for ios
-* working and complete catalog for android    ** OK **
+* working and complete catalog for android    **OK**
 
 ## 0.2.6 tizen and bb10
 
