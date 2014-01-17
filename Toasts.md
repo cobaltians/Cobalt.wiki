@@ -15,6 +15,12 @@ There is no length limit to the string you can display. **But**, toast are shown
 Toasts are stacked and displayed one after the other on Android. on iOS, if you mass-toast, only the last toast will be shown. It's the iToast behavior. When we will rewrite this we should do this better.
 
 
+## Not available on Tizen and Blackberry
+
+On Tizen and BlackBerry10 we didn't take the time to code this. You can catch the message sent by the web yourself and show an alert or anything.
+
+If you decide to build it as it should be, we would be glad to add it to the core of Cobalt and will send you lots of love !
+
 ## Under the hood
 
 This is the message to sent to native to show a toast.
