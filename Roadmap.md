@@ -1,27 +1,22 @@
-Here is our roadmap
-
-The current stable release is 0.2. It needs some technical skills to make it work and documentation does not cover everything.
-
-Here is the plan
+Here is our (bold) roadmap
 
 ## 0.2.5 cleanup ios and android
 
-release : january
+**work in progress**
 
-* up to date documentation for web
+* up to date documentation for web ** in progress **
 * up to date documentation for ios
-* up to date documentation for android
-* code cleaning ios (memory leaks, dead code)
-* code cleaning android (memory leaks, dead code)
-* simplified communication between web/native (event listeners) for ios
-* simplified communication between web/native (event listeners) for android
-* simplified communication between web/native (event listeners) for web
+* up to date documentation for android ** in progress **
+* code cleaning ios (memory leaks, dead code) ** OK **
+* code cleaning android (memory leaks, dead code)  ** in progress **
+* simplified communication between web/native (event listeners) for ios   ** in progress **
+* simplified communication between web/native (event listeners) for android   ** OK **
+* simplified communication between web/native (event listeners) for web   ** OK **
 * working and complete catalog for ios
-* working and complete catalog for android
+* working and complete catalog for android    ** OK **
 
 ## 0.2.6 tizen and bb10
 
-release : february 2014
 
 * tizen refactoring to use nativeBridge.conf
 * documentation for tizen
