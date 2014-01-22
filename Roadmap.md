@@ -7,14 +7,14 @@ Here is our (bold) roadmap
 | Task                                                                | State       |
 | ------------------------------------------------------------------- | ----------- |
 | up to date documentation for web                                    | in progress |  
-| up to date documentation for ios                                    |    |  
+| up to date documentation for ios                                    | in progress |  
 | up to date documentation for android                                | in progress |  
-| code cleaning ios (memory leaks, dead code)                         | in progress |  
+| code cleaning ios (memory leaks, dead code)                         | OK |  
 | code cleaning android (memory leaks, dead code)                     | in progress |  
-| simplified communication between web/native for ios                 | in progress |  
+| simplified communication between web/native for ios                 | OK |  
 | simplified communication between web/native for android             | OK! | 
 | simplified communication between web/native for web                 | OK! | 
-| working and complete catalog for ios                                |     |  
+| working and complete catalog for ios                                | OK! |  
 | working and complete catalog for android                            | OK! | 
 
 ## 0.2.6 tizen and bb10
