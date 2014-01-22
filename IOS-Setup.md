@@ -103,12 +103,14 @@ Then you need to implement methods required by the CobaltDelegate protocol in th
 Finally, you have to declare your web folder's location, and load your ViewController from the AppDelegate:
 
 ```
+#import "Cobalt.h"
+#import "CobaltViewController.h"
+
+@implementation AppDelegate
+
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
-    self.window = [[UIWindow alloc] initWithFrame:[[UIScreen mainScreen] bounds]];
     // Override point for customization after application launch.
-    self.window.backgroundColor = [UIColor whiteColor];
-    
     [Cobalt setResourcePath:myResourcePath];    // default: "/www/"
     UIViewController * viewController = [CobaltViewController getViewControllerForController:@"default" andPage:@"index.html"];
     UINavigationController * navigationController = [[UINavigationController alloc] initWithRootViewController:viewController];
