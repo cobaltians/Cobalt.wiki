@@ -16,8 +16,6 @@ Create a new Xcode project  ( let's start with a single view Application ).
 Drag and drop the cobalt framework folder in your new project's Frameworks folder.
 You are now ready to use Cobalt framework.
 
-
-
 # HelloWorld
 
 This section's goal is to teach you how to make a simple hello world project, feel free to download the source code from github (it is included in the .zip).
@@ -32,21 +30,24 @@ This folder contains the web part of the application, web pages, styles, javascr
 
 Let's start by adding the www folder in the project as our web root folder and some files in.
 
+**TODO: UPDATE THIS SCREENSHOT!**
+
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/tree_project_ios.png?raw=true) 
 
-####nativeBridge.conf
+####cobalt.conf
 
 This file is essential, it's the only configuration file you will need. In this case, this what it contains :
 
 ```
 {          
     "default":{
-                "iosClassName":"ViewController",
-                "androidClassName":"com.example.hello.activities.MainActivity",
+                "iosController":"ViewController",
+                "androidController":"com.example.hello.activities.MainActivity",
                 				"pullToRefresh":true
             }
 }
 ```
+
 It means that the default view controller for IOS is ... ```ViewController.m``` ( for android it's ```MainActivity.java```) and you want the Pull-To-Refresh thing to be activated for the controlled view.
 
 You can add your own controller id like this (without pullToRefresh) :
@@ -54,76 +55,71 @@ You can add your own controller id like this (without pullToRefresh) :
 ```
 {          
     "myControllerId:{
-                "iosClassName":"MyViewController",
-                "androidClassName":"com.example.hello.activities.MyMainActivity"
+                "iosController":"MyViewController",
+                "androidController":"com.example.hello.activities.MyMainActivity"
             }
 }
 ```
+
 #### IOS code
+
 If you want to test the Hello World code sample, just drag and drop the www folder in your xcode project.
 You may have to adjust the controllers name.
-In your controller header file, import "HPNativeBridgePullToRefreshViewController.h" and make the viewController inherit of this special controller made for pull to refresh...
+In your controller header file, import "CobaltViewController.h" and make the ViewController inherit of it and implement CobaltDelegate protocol.
 
 ```
-#import <UIKit/UIKit.h>
-#import "HPNativeBridgePullToRefreshViewController.h"
-@interface ViewController : HPNativeBridgePullToRefreshViewController
+#import "CobaltViewController.h"
+
+@interface ViewController : CobaltViewController<CobaltDelegate>
+
 @end
 ```
 
-Then you need to adjust small things in the view controller : 
-```
+Then you need to implement methods required by the CobaltDelegate protocol in the ViewController: 
 
+```
 #import "ViewController.h"
-
-@interface ViewController ()
-
-@end
 
 @implementation ViewController
 
-
-
-- (void)viewDidLoad
+- (BOOL)onUnhandledMessage:(NSDictionary *)message
 {
-
-    	// Do any additional setup after loading the view, typically from a nib.
-    self.isPullToRefreshActive=YES;
-    self.pageName=@"index.html";
-    
-    [super viewDidLoad];
-
+    return NO;
 }
 
-- (void)didReceiveMemoryWarning
+- (BOOL)onUnhandledEvent:(NSString *)event withData:(NSDictionary *)data andCallback:(NSString *)callback
 {
-    [super didReceiveMemoryWarning];
-    // Dispose of any resources that can be recreated.
+    return NO;
 }
 
-- (NSString *)ressourcePath
+- (BOOL)onUnhandledCallback:(NSString *)callback withData:(NSDictionary *)data
 {
-    return [NSString stringWithFormat:@"%@%@",[[NSBundle mainBundle] resourcePath],@"/www/"];
+    return NO;
 }
 
 @end
 ```
-Declare your web folder's location, you need to override the ressourcePath method :
+
+Finally, you have to declare your web folder's location, and load your ViewController from the AppDelegate:
+
 ```
-- (NSString *)ressourcePath
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
-    return [NSString stringWithFormat:@"%@%@",[[NSBundle mainBundle] resourcePath],@"/www/"];
+    self.window = [[UIWindow alloc] initWithFrame:[[UIScreen mainScreen] bounds]];
+    // Override point for customization after application launch.
+    self.window.backgroundColor = [UIColor whiteColor];
+    
+    [Cobalt setResourcePath:myResourcePath];    // default: "/www/"
+    UIViewController * viewController = [CobaltViewController getViewControllerForController:@"default" andPage:@"index.html"];
+    UINavigationController * navigationController = [[UINavigationController alloc] initWithRootViewController:viewController];
+    self.window.rootViewController = navigationController;
+    
+    [self.window makeKeyAndVisible];
+    return YES;
 }
 ```
-You need to specify you want the pull-to-refresh to be activated at launch...
-```
- self.isPullToRefreshActive=YES;
-```
-... and the page you want to load :
-```
-self.pageName=@"index.html";
-```
-by default index.html should be loaded if you don't specify any page.
+
+By default index.html should be loaded if you don't specify any page.
 
 ####Web part
 
@@ -158,8 +154,8 @@ This is what you will need :
         </script>
      
     </body>
-
 ```
+
 You need to initiate Cobalt with a pull-to-refresh event with this code :
 
 ```
@@ -171,6 +167,7 @@ nativeBridge.init({
 ```
 
 Last but not least, if you want to tell the native side that the action is finished, assign a callback :
+
 ```
 nativeBridge.init({                    	
                     events:{
