@@ -17,6 +17,10 @@ Welcome to the cobalt documentation !
 * [Receiving events](Receiving-events)
 * [Advanced events](Advanced-event-usage)
 
+### Cobalt Navigation Guide
+[Introduction to Cobalt navigation events]()
+
+
 ### Hybrid Views Guide
 
 * Customise your controllers
