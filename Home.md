@@ -18,7 +18,7 @@ Welcome to the cobalt documentation !
 * [Advanced events](Advanced-event-usage)
 
 ### Cobalt Navigation Guide
-[Introduction to Cobalt navigation events]()
+[Introduction to Cobalt navigation]()
 
 
 ### Hybrid Views Guide
