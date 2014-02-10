@@ -31,6 +31,8 @@ We also built a set of features we will release as plugins or merge into the cor
 | **playVideo**        | full | full | full | full |
 | getGeoloc            | no | no | full | full |
 | getDeviceInfo        | no | no | partial | partial |
+| photoPicker (file or library)   | full | full | no | no |
+| actionPicker (alert wth only buttons)    | full | full | no | no |
 
 ### Planned features
 
