@@ -32,7 +32,7 @@ You first have to complete the steps described in the installation section.
 
 This folder contains the web part of the application, web pages, styles, javascript libraries. As it is an essential part of the application, we let you define your own folders hierarchy.
 
-Let's start by adding the www folder in the project assets folder as our web root folder and some files in.
+Let's start by adding the www folder in the project assets folder as our web root folder and add some files.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/project_tree_android.png?raw=true) 
 
