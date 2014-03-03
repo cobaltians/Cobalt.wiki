@@ -19,7 +19,7 @@ Welcome to the cobalt documentation !
 
 ### Cobalt Navigation Guide
 
-* [Introduction to Cobalt navigation](wiki/navigation#push)
+* [Introduction to Cobalt navigation](wiki/navigation)
 
 
 ### Hybrid Views Guide
