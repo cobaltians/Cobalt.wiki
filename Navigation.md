@@ -1,6 +1,6 @@
 Cobalt propose a navigation system based on native transitions. This allow fast and furious performances for your web apps :)
 
-It allow the web side to push any web page and choose in which native controller the page will be shown. A default fullscreen controller is ready with cobalt but you can create your own, and start to mix web and native components on the same view.
+It allows the web side to push any web page and choose in which native controller the page will be shown. A default fullscreen controller is ready with cobalt but you can create your own, and start to mix web and native components on the same view.
 
 ## Using navigation on the web side
 
