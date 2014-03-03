@@ -10,7 +10,7 @@ see each features for details and usage
 | [Log](log)      | full | full | full | full | Ok |
 | [Navigation Push](navigation#push)      | full | full | full | full | Partial |
 | [Navigation Pop](navigation#pop)       | full | full | full | full | Partial |
-| [Navigation Modale](navigation#modale)    | full | ported | no | no | Partial |
+| [Navigation Modal](navigation#modal)    | full | ported | no | no | Partial |
 | [Navigation Dismiss](navigation#dismiss)   | full | ported | no | no | Partial |
 | [Pull-To-Refresh](pulToRefresh)      | full | full | full | no | Ok |
 | [Infinite Scroll](infinite-Scroll)      | full | full  | full  | full | Ok |
