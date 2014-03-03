@@ -25,20 +25,20 @@ This example adds a handler to the "sayHello" event, and display the value sent 
     cobalt.init({
         debug:true,
         events:{
-            "sayHello": function(data){
+            "sayHello": function(data, callback){
                    body.innerHTML="Hello from ios : "+data.value;
             }
         }
     });
 
-To call back the callback, use _**cobalt.sendCallback(callback)**_ with the received callback.
+To send a result to the native side, use _**cobalt.sendCallback(callback)**_ with the received callback identifier.
 
-This other example sends back a result to the native side when the event "multiply" is sent :
+This other example sends a result back to the native side when the event "multiply" is sent :
 
     cobalt.init({
         debug:true,
         events:{
-            "sayHello": function(data){
+            "sayHello": function(data, callback){
                    body.innerHTML="Hello from ios : "+data.value;
             },
             "multiply": function(data, callback){
@@ -66,7 +66,7 @@ To call back the callback, use _**cobalt.sendCallback(callback)**_ with the rece
 Examples :
 
     // just send a "myEvent" event to the native side
-    cobalt.addEventListener('myEvent', function( data ){
+    cobalt.addEventListener('myEvent', function( data , callback ){
         cobalt.log('data sent by native side is ' + JSON.stringify(result) )
     }); 
 
@@ -79,7 +79,7 @@ Examples :
 
 ### using callbacks
 
-To call the callback, and warn the native side, use _**cobalt.sendCallback(callback)**_ with the received callback.
+To use the callback, and warn the native side, use _**cobalt.sendCallback(callback)**_ with the received callback.
 
 You can also add a _data_ parameter to send values back to the native side.
 
@@ -199,37 +199,3 @@ Examples :
     HTMLFragment.sendCallback("callbackIsReturn", data);
 
 The [Receiving events from the other side](Receiving-events) page explains the basics of using it.
-### _**Advanced solution**_
-
-A second way can be used when you define your own type on the web side. You can override the method public boolean handleMessageSentByJavaScript(String message).
-
-For example, you have defined a type "Location" with params :
- {type="Location, name="SetGeolocation", data = {setX= 34, setY=76}, callback="setGeolocationIsOk"}, you must parse the message send by javascript like this
-
-    @Override
-    @JavascriptInterface
-    public boolean handleMessageSentByJavaScript(String message) {
-        JSONObject jsonObj;		
-            try {
-                jsonObj = new JSONObject(message);
-                if (jsonObj != null) {
-                    String type = jsonObj.optString("type"); // you can use the key kJSType which defined in HTMLFragment
-                    if (type.equals("Location")) {
-                        String name = jsonObj.getString("name");
-                        if (name.equals("SetGeolocation") {
-                            String data = jsonObj.getString("data");
-                            int x = data.getInt("setX");
-                            int y = data.getInt("setY");
-                            String callback = jsonObj.getString("callback");
-                            setGeolocation(x, y, callback);
-                            return true;
-                        }
-                    }
-                }
-            }
-        } 
-        catch (JSONException exception) {
-            exception.printStackTrace();
-        }		
-        return super.handleMessageSentByJavaScript(message);
-    }
