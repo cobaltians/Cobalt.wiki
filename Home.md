@@ -7,8 +7,8 @@ Welcome to the cobalt documentation !
 
 * [Creating your first app](wiki/Create-your-first-app)  (TODO)
 * [Web initialization](wiki/Web-Setup) (TODO)
-* [Android Setup](wiki/Android-Setup) 
-* [iOS Setup](wiki/iOS-Setup) 
+* [Android Quick Setup](wiki/Android-Setup) 
+* [iOS  Quick Setup](wiki/iOS-Setup) 
  
 ### Cobalt Events Guide
 
