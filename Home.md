@@ -5,8 +5,8 @@ Welcome to the cobalt documentation !
 
 ### Startup Guide
 
-* [Android Quick Setup](wiki/Android-Setup) 
-* [iOS  Quick Setup](wiki/iOS-Setup) 
+* [Android Quick Setup](wiki/Android-Setup) (WARNING : THIS ARTICLE NEEDS MAJOR UPDATE)
+* [iOS  Quick Setup](wiki/iOS-Setup) (WARNING : THIS ARTICLE NEEDS MAJOR UPDATE)
 * [Web initialization](wiki/Web-Setup)
  
 ### Cobalt Events Guide
