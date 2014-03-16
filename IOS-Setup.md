@@ -10,16 +10,6 @@ Drag and drop the **cobalt/sources/iOS** folder in your new project's Frameworks
 
 TODO : add image
 
-You are now ready to use the Cobalt framework !
-
-### Okay, I'm ready, what next ?
-
-To fullfill your first app setup you will now need to do thoses things :
-
-* adding a www folder
-* initialise the web side
-* load your first html page
-
 ###Adding a www folder
 
 This folder contains the web part of the application : web pages, styles, javascript libraries. As it is an essential part of the application, we let you define your own folders hierarchy.
