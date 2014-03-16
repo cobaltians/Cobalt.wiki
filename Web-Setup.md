@@ -19,7 +19,7 @@ Then, add a cobalt.conf file. The minimal cobalt.conf file should be like this :
 
 The Android classes names should be adapted to your current project ones.
 
-More on the cobalt.conf file in this page.
+More on the cobalt.conf file [in this page](https://github.com/cobaltians/cobalt/wiki/navigation#the-cobaltconf-file).
 
 ### Add your web sources
 
