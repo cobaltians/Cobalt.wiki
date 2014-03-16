@@ -10,6 +10,7 @@ First, create a www folder into a native project. See each OS tutorial to do tha
 ### the cobalt.conf file
 
 Then, add a cobalt.conf file. The minimal cobalt.conf file should be like this :
+
     {
         "default":{
             "iosClassName":"CobaltViewController",
