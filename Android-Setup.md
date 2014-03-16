@@ -16,119 +16,34 @@ Then right click on your Android project and choose properties.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/library_android.png?raw=true)
 
-You should get access to some settings, select Android and click the add button in the library field.
-You are now ready to use Cobalt framework !
+You should get access to some settings, select Android and **click the add button in the library field**.
+Select cobalt and you are now ready to use the Cobalt framework !
 
-# HelloWorld
+# What next ?
 
-This section's goal is to teach you how to make a simple hello world project, feel free to download the source code from github (it is included in the .zip).
+To fullfill your first app setup you will now need to do thoses things :
 
-The app will consist in display a message each time you "pull-to-refresh" the view.
+* adding a www folder
+* initialise the web side
+* load your first html page
 
-You first have to complete the steps described in the installation section.
+###Adding a www folder
 
-
-###The web root folder
-
-This folder contains the web part of the application, web pages, styles, javascript libraries. As it is an essential part of the application, we let you define your own folders hierarchy.
+This folder contains the web part of the application : web pages, styles, javascript libraries. As it is an essential part of the application, we let you define your own folders hierarchy.
 
 Let's start by adding the www folder in the project assets folder as our web root folder and add some files.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/project_tree_android.png?raw=true) 
 
-####cobalt.conf
+###Initialise the web side
 
-This file is essential, it's the only configuration file you will need. In this case, this what it contains :
+Once the www folder is linked to the projet, it is time to make it yours, and initialise cobalt on the web side.
 
-```
-{          
-    "default":{
-                "iosClassName":"ViewController",
-                "androidClassName":"com.example.hello.activities.MainActivity",
-                				"pullToRefresh":true
-            }
-}
-```
-It means that the default view controller for Android id ... ```MainActivity.java``` ( for IOS it's ```ViewController.m```) and you want the Pull-To-Refresh thing to be activated for the controlled view.
+Jump to the [Web Setup](wiki/Web-Setup) page to do this. Don't forget to come back ;)
 
-You can add your own controller id like this (without pullToRefresh) :
+###Load your first html page
 
-```
-{          
-    "myControllerId:{
-                "iosClassName":"MyViewController",
-                "androidClassName":"com.example.hello.activities.MyMainActivity"
-            }
-}
-```
-####Android code
+* Create a Cobalt activity and fragment 
+* Enable debug
+* Load the page you want in the onCreate
 
-You need an activity and a fragment to get the hello world working.
-The activity only job is to call the fragment, it must extends HTMLActivity :
-
-```
-
-public class MainActivity extends HTMLActivity {
-
-	
-	protected HTMLFragment getFragment(){
-		
-		return new MainFragment();
-				
-	}
-
-}
-
-```
-
-All the native intelligence is in the Fragment, it must extends HTMLPullToRefreshFragment.
-######getLayoutToInflate()
-
-Define a layout:
-
-```
-@Override
-	protected int getLayoutToInflate()
-	{
-		return R.layout.activity_main;
-         }
-
-```
-
-       	
-######onCreateView()
-First, you need to define where the web folder (www for instance) is located whith the ressourcePath variable
-and then load the right page.
-
-```
-	@Override
-	public View onCreateView(LayoutInflater inflater, ViewGroup container,
-			Bundle savedInstanceState) {
-
-		View view = super.onCreateView(inflater, container, savedInstanceState);
-		//Getting the first web page from assets
-		this.ressourcePath = "www/";
-		if(!webviewContentHasBeenLoaded)
-		{
-			loadFileContentFromAssets(this.ressourcePath, (this.pageName != null) ? this.pageName : "index.html");
-		}
-		
-		return view;
-}
-```
-
-##### debug
-
-to enable debug, add
-
-	@Override
-	public void onCreate(Bundle savedInstanceState) {
-		super.onCreate(savedInstanceState);
-		enableLogging(true);		
-	}
-
-
-
-####Web part
-
-then, jump to the [web setup page !](https://github.com/cobaltians/cobalt/wiki/Web-Setup)
