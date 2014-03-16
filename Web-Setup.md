@@ -1,6 +1,4 @@
-# How to set up your web app with cobalt
-
-## the www folder
+### How to set up your web app with cobalt
 
 First, create a www folder into a native project. See each OS tutorial to do that.
 
@@ -9,7 +7,7 @@ First, create a www folder into a native project. See each OS tutorial to do tha
 * BlackBerry 10
 * Tizen
 
-## the cobalt.conf file
+### the cobalt.conf file
 
 Then, add a cobalt.conf file. The minimal cobalt.conf file should be like this :
     {
@@ -24,7 +22,7 @@ The Android classes names should be adapted to your current project ones.
 
 More on the cobalt.conf file in this page.
 
-## Add your web sources
+### Add your web sources
 
 Then, add your web source code. There is multiple way to organise your files.
 
@@ -32,7 +30,7 @@ In the helloWorld app (in [cobalt/samples](https://github.com/cobaltians/cobalt/
 
 This parti is totally up to you.
 
-## link to cobalt.js or cobalt.min.js
+### link to cobalt.js or cobalt.min.js
 
 You will then have to include the cobalt.js file corresponding to your current OS.
 Like PhoneGap there is no all-in-one-with-autodection version yet but we think about it :)
@@ -41,7 +39,7 @@ If you use cobalt for a real-world app and have no means to edit anything in cob
 
 **Download the cobalt production files from [cobalt/distribution/web](https://github.com/cobaltians/cobalt/tree/0.3/distribution/web)**
 
-## copy/paste startup page
+### copy/paste startup page
 
 Here is a copy/paste ready HTML page.
 
