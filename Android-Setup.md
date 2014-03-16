@@ -1,25 +1,31 @@
-# Installation
+### Create a new Android Project.
 
-How to create a new Android project ?
+TODO : minimum content here
 
+Create a new Android in eclipse.
+
+### Add Cobalt as a project Library
+
+Once your project is created, import the Cobalt framework in your workspace too by cloning it from github.
+
+From cobaltians/cobalt repo, click the clone in Desktop button.
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/clone_img.png?raw=true)  
 
-Clone the repository in your desktop. From cobaltians/cobalt repo, click the clone in Desktop button.
+Then, import the *cobalt/*sources/Android/Cobalt** project to your workspace. There will be a compiled jar in cobalt/distribution/Android one day.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/Import_existing_code_android.png?raw=true)
 
-Create a new Android in eclipse.  Once your project is created, import the Cobalt framework in your workspace.
+Then right click on your Android project and choose properties.  
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/properties_android.png?raw=true)
 
-Then right click on your Android project and choose properties.
+You should get access to some settings, select Android and **click the add button in the library field**.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/library_android.png?raw=true)
 
-You should get access to some settings, select Android and **click the add button in the library field**.
 Select cobalt and you are now ready to use the Cobalt framework !
 
-# What next ?
+### Okay, I'm ready, what next ?
 
 To fullfill your first app setup you will now need to do thoses things :
 
