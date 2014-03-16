@@ -27,7 +27,7 @@ Then, add your web source code. There is multiple way to organise your files.
 
 In the helloWorld app (in [cobalt/samples](https://github.com/cobaltians/cobalt/tree/0.3/samples) folder), html files are at the www root, scripts are in js folder, css are in a css folder, etc
 
-This parti is totally up to you.
+This part is totally up to you.
 
 ### link to cobalt.js or cobalt.min.js
 
