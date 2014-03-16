@@ -8,9 +8,6 @@ Create a new Android in eclipse.
 
 Once your project is created, import the Cobalt framework in your workspace too by cloning it from github.
 
-From cobaltians/cobalt repo, click the clone in Desktop button.
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/clone_img.png?raw=true)  
-
 Then, import the *cobalt/*sources/Android/Cobalt** project to your workspace. There will be a compiled jar in cobalt/distribution/Android one day.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/Import_existing_code_android.png?raw=true)
