@@ -16,19 +16,9 @@ Then right click on your Android project and choose properties.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/properties_android.png?raw=true)
 
-You should get access to some settings, select Android and **click the add button in the library field**.
+You should get access to some settings, select Android and **click the add button in the library field**. Select cobalt and you should be ready to go.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/library_android.png?raw=true)
-
-Select cobalt and you are now ready to use the Cobalt framework !
-
-### Okay, I'm ready, what next ?
-
-To fullfill your first app setup you will now need to do thoses things :
-
-* adding a www folder
-* initialise the web side
-* load your first html page
 
 ###Adding a www folder
 
@@ -46,10 +36,17 @@ Jump to the [Web Setup](wiki/Web-Setup) page to do this. Don't forget to come ba
 
 ###Load your first html page
 
+
+
+####Create a Cobalt activity and fragment
+
 TODO
 
-* Create a Cobalt activity and fragment  TODO
-* Enable debug TODO
-* Load the page you want in the onCreate TODO
+####Load the page you want in the onCreate
 
+TODO
+
+####Enable debug
+
+TODO
 
