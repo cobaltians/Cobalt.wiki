@@ -46,7 +46,10 @@ Jump to the [Web Setup](wiki/Web-Setup) page to do this. Don't forget to come ba
 
 ###Load your first html page
 
-* Create a Cobalt activity and fragment 
-* Enable debug
-* Load the page you want in the onCreate
+TODO
+
+* Create a Cobalt activity and fragment  TODO
+* Enable debug TODO
+* Load the page you want in the onCreate TODO
+
 
