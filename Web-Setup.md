@@ -2,10 +2,8 @@
 
 First, create a www folder into a native project. See each OS tutorial to do that.
 
-* [Android](wiki/Android-Setup)
-* [Android](wiki/iOS-Setup)
-* BlackBerry 10
-* Tizen
+* [Android Setup](wiki/Android-Setup)
+* [iOS Setup](wiki/iOS-Setup)
 
 ### the cobalt.conf file
 
