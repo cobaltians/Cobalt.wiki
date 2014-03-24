@@ -19,6 +19,7 @@ see each features for details and usage
 | [Toasts](toasts) | full | full | no | no | Ok |
 | [Web Layers](webLayers)| full | full  | no | no | TODO |
 | [backButton / backGesture](backEvent) | - | full  | full | full | TODO |
+| [openExternalUrl](openExternalUrl) | full | full  | no | no | Ok |
 
 
 ### Plugins features
