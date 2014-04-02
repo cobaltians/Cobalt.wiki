@@ -38,6 +38,14 @@ If you use cobalt for a real-world app and have no means to edit anything in cob
 
 **Download the cobalt production files from [cobalt/distribution/web](https://github.com/cobaltians/cobalt/tree/0.3/distribution/web)**
 
+### initialise cobalt.js in your web page
+
+When the page is loaded, use cobalt.init() to initialize the communication between web and native.
+
+You can pass options such as "debug", "events" or "debugInBrowser" to set some debugging or catching events.
+
+See [here](cobalt.init) (TODO) for _cobalt.init_ documentation, or copy/paste the code in the next section.
+
 ### copy/paste startup page
 
 Here is a copy/paste ready HTML page.
