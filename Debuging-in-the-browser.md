@@ -2,7 +2,7 @@ When you create an hybrid app, you probably won't test every line of code on a r
 
 Here is how to build a cobalt app in the browser and test your code.
 
-### enable debugInBrowser
+### Enable debugInBrowser
 
 The [cobalt.init](cobalt.init) function has a boolean to simplify most of the debugging job.
 
