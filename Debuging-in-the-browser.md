@@ -19,7 +19,7 @@ Everything you send to the native side will now be logged in the javascript cons
 
 ** Don't forget to set back this boolean to false when testing on the device!** I written it bold but I'm sure you will ;)
 
-## Test an event handler
+### Test an event handler
 
 Let say you have set a nice event handler in your web page and you want to test it.
 
