@@ -8,7 +8,7 @@ Welcome to the cobalt documentation !
 * [Android Setup](wiki/Android-Setup) (Work in progress)
 * [iOS Setup](wiki/iOS-Setup) (Work in progress)
 * [Web initialization](wiki/Web-Setup)
-* Debuging in the browser
+* [Debuging in the browser](Debuging in the browser)
  
 ### Cobalt Events Guide
 
