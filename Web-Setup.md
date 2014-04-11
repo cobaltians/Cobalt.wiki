@@ -22,31 +22,23 @@ The Android classes names must be adapted to your current project package name.
 
 cobalt.conf must be in your www root.
 
-### Add your web sources
+### Add your web sources and use cobalt.js 
 
-This part is totally up to you. Organize it the way you want.
+Organize your sources the way you want. If you need some examples, check out the [cobalt/samples](https://github.com/cobaltians/cobalt/tree/0.3/samples) folder. Just keep in mind that each page is a html file and use localStorage to keep a context between them.
 
-If you need some examples, check out the [cobalt/samples](https://github.com/cobaltians/cobalt/tree/0.3/samples) folder.
-
-Keep in mind that each page is a html file and use localStorage to keep a context between them.
-
-### Add and use cobalt.js
-
-Your html pages will have to load the the cobalt.js file corresponding to your current OS.
+All your html pages will have to load the the cobalt.js file corresponding to your current OS.
 
 * **Download the cobalt production files from [cobalt/distribution/web](https://github.com/cobaltians/cobalt/tree/0.3/distribution/web)**
-
-Like PhoneGap there is no all-in-one-with-autodection version yet but we think about it :)
 
 If you use cobalt for a real-world app and have no means to edit anything in cobalt, use the minified version.
 
 ### initialise cobalt.js in your web page
 
-When the page is loaded, use cobalt.init() to initialize the communication between web and native.
+When the page is loaded, use [cobalt.init](cobalt.init)() to initialize the communication between web and native.
 
 You can pass options such as "debug", "events" or "debugInBrowser" to set some debugging or catching events.
 
-See [cobalt.init](cobalt.init) for _cobalt.init_ documentation, or copy/paste the code in the next section.
+See [cobalt.init](cobalt.init) for documentation, or copy/paste the code in the next section.
 
 ### copy/paste startup page
 
