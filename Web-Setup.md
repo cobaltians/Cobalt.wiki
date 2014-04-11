@@ -14,8 +14,7 @@ The minimal cobalt.conf file should be like this :
     {
         "default":{
             "iosClassName":"CobaltViewController",
-            "androidClassName":"com.example.hello.activities.MainActivity",
-            "pullToRefresh":true
+            "androidClassName":"com.example.hello.activities.MainActivity"
         }
     }
 
