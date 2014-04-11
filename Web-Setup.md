@@ -46,7 +46,7 @@ When the page is loaded, use cobalt.init() to initialize the communication betwe
 
 You can pass options such as "debug", "events" or "debugInBrowser" to set some debugging or catching events.
 
-See [here](cobalt.init) (TODO) for _cobalt.init_ documentation, or copy/paste the code in the next section.
+See [cobalt.init](cobalt.init) for _cobalt.init_ documentation, or copy/paste the code in the next section.
 
 ### copy/paste startup page
 
