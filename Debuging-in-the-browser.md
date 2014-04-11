@@ -15,4 +15,7 @@ Add this magic in cobalt.init :
         debugInBrowser : true,
     });
 
-Logs should the appears in
+Everything you send to the native side will now be logged in the javascript console.
+
+** Don't forget to set back this boolean to false when testing on the device!** I written it bold but I'm sure you will ;)
+
