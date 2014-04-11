@@ -8,7 +8,7 @@ This page describe how to receive events from the web side or from the native si
 
 There is two way of receiving events on the web side :
 
-* during the cobalt init step, with the init function
+* during the cobalt init step, with the [cobalt.init](cobalt.init) function
 * by attaching an event handler after it, whenever you like
 
 ### _**cobalt.init(options)**_
@@ -47,7 +47,6 @@ This other example sends a result back to the native side when the event "multip
             }
         }
     });
-
 
 
 ### _**cobalt.addEventListener(eventName,handlerFunction)**_
