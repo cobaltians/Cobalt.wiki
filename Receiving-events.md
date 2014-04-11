@@ -15,7 +15,7 @@ There is two way of receiving events on the web side :
 
 When calling cobalt.init, you can add the _events_ option to automatically bind multiple events handlers.
 
-_**events**_ is a key/value object where each key is the event name and each value should be the function to call when the event is received. this function takes two arguments : _data_ and _callback_
+_**options.events**_ is a key/value object where each key is the event name and each value should be the function to call when the event is received. this function takes two arguments : _data_ and _callback_
 
 * _data_ is a JSON object of the data sent by the native side. it can be undefined.
 * _callback_ is representing the native callback that should be called. it can be undefined too.
