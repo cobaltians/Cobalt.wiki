@@ -39,7 +39,7 @@ Cobalt events are added to the cobalt.userEvents object. Open your console and t
 
 Here it is :)
 
-## Some things won't work
+### Some things won't work
 
 All the navigation is disabled in debugInBrowser mode. Maybe we will add a href change to allow faster debugging. Before that you will have to open the html page yourself when you call cobalt.navigate("push","foo.html") or cobalt.webLayer("show","bar.html")
 
