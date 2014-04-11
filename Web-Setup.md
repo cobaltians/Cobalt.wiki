@@ -1,13 +1,15 @@
 ### How to set up your web app with cobalt
 
-First, create a www folder into a native project. See each OS tutorial to do that.
+First, create a **www** folder into a native project. See each OS tutorial to do that :
 
 * [Android Setup](wiki/Android-Setup)
 * [iOS Setup](wiki/iOS-Setup)
 
-### the cobalt.conf file
+### Add the cobalt.conf file
 
-Then, add a cobalt.conf file. The minimal cobalt.conf file should be like this :
+The [cobalt.conf](navigation#the-cobaltconf-file) file is used to set up the native controller you will use for each cobalt view.
+
+The minimal cobalt.conf file should be like this :
 
     {
         "default":{
@@ -17,26 +19,25 @@ Then, add a cobalt.conf file. The minimal cobalt.conf file should be like this :
         }
     }
 
-The Android classes names should be adapted to your current project ones.
-
-More on the cobalt.conf file [in this page](https://github.com/cobaltians/cobalt/wiki/navigation#the-cobaltconf-file).
+The Android classes names must be adapted to your current project package name.
 
 ### Add your web sources
 
-Then, add your web source code. There is multiple way to organise your files.
+This part is totally up to you. Organize it the way you want.
 
-In the helloWorld app (in [cobalt/samples](https://github.com/cobaltians/cobalt/tree/0.3/samples) folder), html files are at the www root, scripts are in js folder, css are in a css folder, etc
+If you need some examples, check out the [cobalt/samples](https://github.com/cobaltians/cobalt/tree/0.3/samples) folder.
 
-This part is totally up to you.
+Keep in mind that each page is a html file and use localStorage to keep a context between them.
 
-### link to cobalt.js or cobalt.min.js
+### Add and use cobalt.js
 
-You will then have to include the cobalt.js file corresponding to your current OS.
+Your html pages will have to load the the cobalt.js file corresponding to your current OS.
+
+* **Download the cobalt production files from [cobalt/distribution/web](https://github.com/cobaltians/cobalt/tree/0.3/distribution/web)**
+
 Like PhoneGap there is no all-in-one-with-autodection version yet but we think about it :)
 
 If you use cobalt for a real-world app and have no means to edit anything in cobalt, use the minified version.
-
-**Download the cobalt production files from [cobalt/distribution/web](https://github.com/cobaltians/cobalt/tree/0.3/distribution/web)**
 
 ### initialise cobalt.js in your web page
 
@@ -52,6 +53,8 @@ Here is a copy/paste ready HTML page.
 
 If you correctly installed the javascript files at the good place it should work. If you have trouble, refers to the HelloWorld or Catalog apps in the samples directory.
 
+In this example we used Zepto, you can use your own lib. Cobalt is $()-dépendant only for some extreme debugging options.
+
     <!DOCTYPE html>
     <html>
         <head>
@@ -62,7 +65,7 @@ If you correctly installed the javascript files at the good place it should work
         <body>
             <p>Hello Cobaltian !</p>
             <script type="text/javascript" src="js/zepto.js"></script>
-            <script type="text/javascript" src="js/cobalt/cobalt.js"></script>
+            <script type="text/javascript" src="js/cobalt/cobalt.min.js"></script>
             
             <script>
                 Zepto(function($){
