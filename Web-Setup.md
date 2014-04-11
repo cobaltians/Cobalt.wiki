@@ -20,6 +20,8 @@ The minimal cobalt.conf file should be like this :
 
 The Android classes names must be adapted to your current project package name.
 
+cobalt.conf must be in your www root.
+
 ### Add your web sources
 
 This part is totally up to you. Organize it the way you want.
