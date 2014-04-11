@@ -36,17 +36,7 @@ If you use cobalt for a real-world app and have no means to edit anything in cob
 
 When the page is loaded, use [cobalt.init](cobalt.init)() to initialize the communication between web and native.
 
-You can pass options such as "debug", "events" or "debugInBrowser" to set some debugging or catching events.
-
-See [cobalt.init](cobalt.init) for documentation, or copy/paste the code in the next section.
-
-### copy/paste startup page
-
-Here is a copy/paste ready HTML page.
-
-If you correctly installed the javascript files at the good place it should work. If you have trouble, refers to the HelloWorld or Catalog apps in the samples directory.
-
-In this example we used Zepto, you can use your own lib. Cobalt is $()-dépendant only for some extreme debugging options.
+See [cobalt.init](cobalt.init) for documentation, or copy/paste the code below
 
     <!DOCTYPE html>
     <html>
@@ -65,7 +55,9 @@ In this example we used Zepto, you can use your own lib. Cobalt is $()-dépendan
                     
                     cobalt.init({
                         debug : true
+                        //debugInBrowser : true
                         events : {
+                            //add your own handlers here, if any
                             "pullToRefresh" : function(data,callback){
                                 cobalt.log('pullToRefresh received');
                                 cobalt.sendCallback(callback);
@@ -77,3 +69,8 @@ In this example we used Zepto, you can use your own lib. Cobalt is $()-dépendan
             </script>
         </body>
     </html>
+
+
+If you correctly installed the javascript files at the good place it should work. If you have troubles, refers to the HelloWorld or Catalog apps in the samples directory. Or take a look again at the [cobalt.init](cobalt.init) page.
+
+In this example we used Zepto.js to know when DOM is loaded, you can use your own lib. Cobalt is only $()-dépendant for some extreme debugging options you probably won't need (debugInLogDiv).
