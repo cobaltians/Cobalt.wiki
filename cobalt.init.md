@@ -14,7 +14,7 @@ _**debug**_ : Boolean that allows [cobalt.log](log) to send logs to the native c
 
 _**events**_ : A key/value javascript object to set a first set of handlers to catch events from the native side. See the [receiving events](Receiving-events) page for more details.
 
-_**debugInBrowser**_ : Boolean to disable native calls and log everything in the web console instead. Use this to debug your app in the browser and don't forget it when you deploy on a device ;). Default is false. More about [Debuging-in-the-browser](browser debuging)
+_**debugInBrowser**_ : Boolean to disable native calls and log everything in the web console instead. Use this to debug your app in the browser and don't forget it when you deploy on a device ;). Default is false. More about [browser debuging](Debuging-in-the-browser)
 
 _**debugInLogDiv**_ : Boolean to add a cobalt log div at the end of the body. This div will contains every exchanges between the web and the native. It can be usefull in very extreme debugging cases. We hope you won't need this often.
 
