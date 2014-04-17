@@ -17,7 +17,7 @@ see each features for details and usage
 | [Ajax](ajax)                 | full | full | fixed | full | Ok |
 | [Custom alerts](alerts)         | full | full | full | full | Ok |
 | [Toasts](toasts) | full | full | no | no | Ok |
-| [Web Layers](webLayers)| full | full  | no | no | TODO |
+| [Web Layers](Web-layers)| full | full  | no | no | Partial |
 | [backButton / backGesture](backEvent) | - | full  | full | full | TODO |
 | [openExternalUrl](openExternalUrl) | full | full  | no | no | Ok |
 
