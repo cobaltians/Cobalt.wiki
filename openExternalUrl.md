@@ -1,6 +1,6 @@
 OpenExternal Url allows you to open an url into the device browser, instead of the current page.
 
-For the moment, cobalt doesn't do it automatically on links with target=_blank because we think you may want to open them in the app. If you disagree, please create a discussion on the bug tracker !
+For the moment, cobalt doesn't automatically open links with target=_blank because we think you may want to open them in the app. If you disagree, please create a discussion on the bug tracker !
 
 ### cobalt.openExternalUrl(url)
 
