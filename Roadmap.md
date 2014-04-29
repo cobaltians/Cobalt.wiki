@@ -24,6 +24,7 @@ Here is our (bold) roadmap
 
 ## 0.2.7 plugins
 
+* page events
 * videoPlayer plugin
 * galery pluggin
 * photoPicker pluggins
