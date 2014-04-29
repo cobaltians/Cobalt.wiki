@@ -17,8 +17,21 @@ Here is our (bold) roadmap
 | working and complete catalog for ios                                | OK! |  
 | working and complete catalog for android                            | OK! | 
 
-## 0.2.6 tizen and bb10
+## 0.2.6 emancipation
 
+* plugin system with example
+* no more external libs for core functionnalities (toast/pull to refresh)
+
+## 0.2.7 plugins
+
+* videoPlayer plugin
+* galery pluggin
+* photoPicker pluggins
+* Geoloc plugin
+* Device Info plugin
+
+
+## 0.2.8 tizen and bb10
 
 * tizen refactoring to use nativeBridge.conf
 * documentation for tizen
@@ -26,13 +39,9 @@ Here is our (bold) roadmap
 * working and complete catalog for tizen
 * working and complete catalog for blackberry10
 
-## 0.3 plugins
+## 0.2.9
 
-* basic plugin system
-* public repository for plugins
-* videoPlayer plugin
-* Geoloc plugin
-* Device Info plugin
+...
 
 ## 1.0
 
