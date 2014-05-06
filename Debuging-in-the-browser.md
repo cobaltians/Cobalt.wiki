@@ -46,3 +46,5 @@ All the navigation is disabled in debugInBrowser mode. Maybe we will add a href 
 Toasts will be logged instead. Alerts won't be shown at all but you will see options sent in the console.
 
 Don't event dream of a pullToRefresh web fallback for debugInBrowser mode, our goal is the device, not websites. :)
+
+More debug boolean in [cobalt.init](cobalt.init).
