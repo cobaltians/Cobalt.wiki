@@ -33,6 +33,7 @@ Examples :
     // same thing with a fadeIn transition of 1.5 seconds
     cobalt.webLayer("show","weblayer_content_1.html", 1.5);
 
+in the webLayer page itself :
 
     //close the current webLayer
     cobalt.webLayer("dismiss");
