@@ -18,7 +18,12 @@ Then, add a reference to the Cobalt library project in your Android project by f
 
 [Referencing a Library Project | Android Developers](http://developer.android.com/tools/projects/projects-eclipse.html#ReferencingLibraryProject)
 
-Note: there will be a JAR in `<cobalt>/distribution/Android` one day.
+At this time, Cobalt uses a third-party library for the **Pull-to-refresh** feature: [Android-PullToRefresh](https://github.com/chrisbanes/Android-PullToRefresh) by [Chris Banes](https://github.com/chrisbanes).
+
+So, you have to import the Android-PullToRefresh library project `<android-pulltorefresh>/library/` into your workspace and add a reference to it in the Cobalt project.
+
+
+**Note:** there will be a JAR in `<cobalt>/distribution/Android` one day.
 
 ### Adding a www folder
 
