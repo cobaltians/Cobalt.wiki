@@ -37,7 +37,7 @@ Let's start by adding the www folder in the project assets folder as our web roo
 
 Once the www folder is linked to the projet, it is time to make it yours, and initialise cobalt on the web side.
 
-Jump to the [Web Setup](wiki/Web-Setup) page to do this. Don't forget to come back ;)
+Jump to the [Web Setup](Web-Setup) page to do this. Don't forget to come back ;)
 
 ###Load your first html page
 
