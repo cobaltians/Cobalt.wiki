@@ -30,21 +30,20 @@ TODO
 
 ## advanced events on Android
 
-TODO
+###catching message
 
-A second way can be used when you define your own type on the web side. You can override the method public boolean handleMessageSentByJavaScript(String message).
+When the web is sending you a message, you will catch it in onUnhandledMessage.
 
+onUnhandledMessage receive only one parameter, a JSONObject message.
+When you define your own type on the web side, you must use this function to catch it.
 For example, you have defined a type "Location" with params :
- {type="Location, name="SetGeolocation", data = {setX= 34, setY=76}, callback="setGeolocationIsOk"}, you must parse the message send by javascript like this
+ {type="Location, name="SetGeolocation", data = {setX= 34, setY=76}, callback="setGeolocationIsOk"}, you must parse the message sent by javascript like this
 
     @Override
-    @JavascriptInterface
-    public boolean handleMessageSentByJavaScript(String message) {
-        JSONObject jsonObj;		
+    protected void onUnhandledMessage(JSONObject message) {		
             try {
-                jsonObj = new JSONObject(message);
-                if (jsonObj != null) {
-                    String type = jsonObj.optString("type"); // you can use the key kJSType which defined in HTMLFragment
+                if (message != null) {
+                    String type = jsonObj.optString("type"); // you can use the key Cobalt.kJSType which defined in Cobalt
                     if (type.equals("Location")) {
                         String name = jsonObj.getString("name");
                         if (name.equals("SetGeolocation") {
@@ -62,8 +61,9 @@ For example, you have defined a type "Location" with params :
         catch (JSONException exception) {
             exception.printStackTrace();
         }		
-        return super.handleMessageSentByJavaScript(message);
     }
+
+Every events that aren't caught in CobaltFragment, are received in this function.
 
 
 ## advanced events on iOS
