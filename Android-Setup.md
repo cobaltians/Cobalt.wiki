@@ -2,7 +2,7 @@
 
 We will not teach you how to create an Android project, Google does it better than us ;)
 
-[Creating an Android project | Android Developers](http://developer.android.com/training/basics/firstapp/creating-project.html)
+* [Creating an Android project | Android Developers](http://developer.android.com/training/basics/firstapp/creating-project.html)
 
 Just keep in mind that Cobalt supports Android 2.2+ only.
 
@@ -11,12 +11,12 @@ Just keep in mind that Cobalt supports Android 2.2+ only.
 Once your Android project is created, import the Cobalt project into your workspace:
 * Select **File > Import**.
 * Select **Android > Existing Android Code Into Workspace** and click **Next**.
-* Browse to the Cobalt repository clone directory and then to the Android sources folder `<cobalt>/sources/Android/Cobalt/`.
+* Browse to the Cobalt directory and then to the Android sources folder `<cobalt>/sources/Android/Cobalt/`.
 * Click **Finish** to import the project.
 
 Then, add a reference to the Cobalt library project in your Android project by following these steps:
 
-[Referencing a Library Project | Android Developers](http://developer.android.com/tools/projects/projects-eclipse.html#ReferencingLibraryProject)
+* [Referencing a Library Project | Android Developers](http://developer.android.com/tools/projects/projects-eclipse.html#ReferencingLibraryProject)
 
 At this time, Cobalt uses a third-party library for the **Pull-to-refresh** feature: [Android-PullToRefresh](https://github.com/chrisbanes/Android-PullToRefresh) by [Chris Banes](https://github.com/chrisbanes).
 
