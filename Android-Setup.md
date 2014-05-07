@@ -1,6 +1,6 @@
 ### Creating an Android Project
 
-We will not teach you how to create an Android project, Google does is better than us ;)
+We will not teach you how to create an Android project, Google does it better than us ;)
 
 [Creating an Android project | Android Developers](http://developer.android.com/training/basics/firstapp/creating-project.html)
 
