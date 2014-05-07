@@ -35,7 +35,9 @@ TODO
 When the web is sending you a message, you will catch it in onUnhandledMessage.
 
 onUnhandledMessage receive only one parameter, a JSONObject message.
+
 When you define your own type on the web side, you must use this function to catch it.
+
 For example, you have defined a type "Location" with params :
  {type="Location, name="SetGeolocation", data = {setX= 34, setY=76}, callback="setGeolocationIsOk"}, you must parse the message sent by javascript like this
 
