@@ -4,6 +4,8 @@ We will not teach you how to create an Android project, Google does it better th
 
 [Creating an Android project | Android Developers](http://developer.android.com/training/basics/firstapp/creating-project.html)
 
+Just keep in mind that Cobalt supports only Android 2.2+.
+
 ### Add Cobalt as a project Library
 
 Once your project is created, import the Cobalt framework in your workspace too by cloning it from github.
