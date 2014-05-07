@@ -22,6 +22,7 @@ Here is our (bold) roadmap
 
 * plugin system with example
 * no more external libs for core functionnalities (toast/pull to refresh)
+* no more $ dependency in web code
 
 ## 0.2.7 plugins
 
