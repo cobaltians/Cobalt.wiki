@@ -1,4 +1,4 @@
-webLayer are a convenient way of showing content behind content. It's another webview placed over the first one, with a transparent background.
+webLayers are a convenient way of showing content behind content. It's another webview placed over the first one, with a transparent background.
 
 You can use this to change a setting, add a comment, display tutorials... Having another webview for this simplify a lot your html/css design.
 
