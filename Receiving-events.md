@@ -108,7 +108,7 @@ When you create your Fragment that extends HTMLFragment, you must override some 
 
 The first two are for common use. The last is explained in [Advanced event usage](Advanced-event-usage) page.
 
-### events and callbacks
+### catching events
 
 When the web is sending you an event, you will catch it in onUnhandledEvent.
 
@@ -128,6 +128,7 @@ Here is a simple event catching example :
 	     return false;	
 	}
 
+### catching callbacks
 
 When you send an event to the web, you will sometimes want to know when the web finished. In this case you generally give a callback string to the event you send. And catch it back in onUnhandledCallback
 
@@ -160,17 +161,17 @@ Example :
     }
 
 
-
-
-### _**HTMLFragment.sendCallback(String callback, JSONObject data)**_
+### sending a callback
 
 When the web ask you to do something and call a callback when it's over, you will have to use this function.
+
+#### _**HTMLFragment.sendCallback(String callback, JSONObject data)**_
 
 _**callback**_ : this is the name of the callback the web gave to you. 
 
 _**data**_ (can be null) : Some JSON object to send. For example : { value :"toto"}
 
-This example show how to catch an event an call its callback :
+This example shows how to catch an event an call its callback :
 
 	@Override
 	protected boolean onUnhandledEvent(String event, JSONObject data, String callback) {
