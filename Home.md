@@ -24,7 +24,6 @@ Welcome to the cobalt documentation !
 
 ### Hybrid Views Guide
 
-* Customise your controllers
 * Handle multiple Cobalt webviews on the same screen
 * ...
 
