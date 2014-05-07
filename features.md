@@ -18,7 +18,7 @@ see each features for details and usage
 | [Custom alerts](alerts)         | full | full | full | full | Ok |
 | [Toasts](toasts) | full | full | no | no | Ok |
 | [Web Layers](webLayers)| full | full  | no | no | Partial |
-| [backButton / backGesture](backEvent) | - | full  | full | full | TODO |
+| [backButton / backGesture](backEvent) | - | full  | full | full | Ok |
 | [openExternalUrl](openExternalUrl) | full | full  | no | no | Ok |
 
 
