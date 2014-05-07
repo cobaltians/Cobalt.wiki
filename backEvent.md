@@ -29,7 +29,7 @@ Notice the callback call. **To allow or disable the native back button action, y
 
 If you don't catch the "onBackButtonPressed" event, Cobalt is catching it for you and allow the back action.
 
-## complete exemple
+### Ask before quit example
 
 In the Catalog sample app, on index.html page, we ask the user to confirm before quitting the app. Here is the code :
 
