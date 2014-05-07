@@ -47,7 +47,7 @@ _**name**_ : this is the name of the event. use it on the web side to catch him.
 
 _**data**_ (can be null) : Some JSON object to send. For example : { "key" : "value"}
 
-_**callback**_ (can be null) : If you want the web to call you back when the event you sent is over, set a string here, and you will be able to catch this callback in _onUnhandledCallback_ (see below).
+_**callback**_ (can be null) : If you want the web to call you back when the event you sent is over, set a string here, and you will be able to catch this callback in _onUnhandledCallback_ (see [receiving events page](Receiving-events)).
 
 Examples :
 
