@@ -76,11 +76,16 @@ Examples :
         cobalt.sendCallback(callback)
     }); 
 
+**Warning** : This doesn't really "add" a handler, it sets it. If a handler already exist for the eventName you specified, it will be overwritten.
+
+There is also a _**cobalt.removeEventHandler(eventName)**_ method if you need it. it should work the way you think it is.
+
+
 ### using callbacks
 
 To use the callback, and warn the native side, use _**cobalt.sendCallback(callback)**_ with the received callback.
 
-You can also add a _data_ parameter to send values back to the native side.
+You can also add an optionnal _data_ parameter to send values back to the native side.
 
 Here is an example :
 
@@ -89,10 +94,6 @@ Here is an example :
         cobalt.sendCallback(callback, { result : result })
     });
 
-
-**Warning** : This doesn't really "add" a handler, it sets it. If a handler already exist for the eventName you specified, it will be overwritten.
-
-There is also a _cobalt.removeEventHandler(eventName)_ method if you need it. it should work the way you think it is.
 
 ## Receive Events from the web on iOS
 
