@@ -100,47 +100,47 @@ TODO
 
 ## Receive Events from the web on Android
 
-When you create your Fragment extends HTMLFragment, you must override some methods for catch event send by javascript.
- * 2 for predefined type :
-     + onUnhandledEvent;
-     + onUnhandledCallback.
-     
- * 1 for get the message contains an error in the parsing of your event :
-     + onUnhandledMessage.
+When you create your Fragment that extends HTMLFragment, you must override some methods that catch events sent by javascript.
 
-### _**Catch your event with the predefined type**_
+* onUnhandledEvent
+* onUnhandledCallback
+* onUnhandledMessage
 
-On the native side, you have 2 way to catch the event send by the web.
-The first method consist to use the type defined in Cobalt(event or callback).
+The first two are for common use. The last is explained in [Advanced event usage](Advanced-event-usage) page.
 
-A Type Event is defined by some params :
-* _**name**_ (String): the name of your event.
+### events and callbacks
+
+When the web is sending you an event, you will catch it in onUnhandledEvent.
+
+onUnhandledEvent receive 3 parameters :
+* _**name**_ (String): the name of the event sent by the web.
 * _**data**_ (JSONObject): the data passed in the event (can be null).
 * _**callback**_ (String): the callback to send to the web (can be null).
 
-A type Callback is defined by :
-* _**name**_ (String): the name of your callback.
-* _**data**_ (JSONObject): the data passed in the callback (can be null).
+Here is a simple event catching example :
 
-Your Fragment extends HTMLFragment, for catch one of this predefine type in your app, you must override one of this method :
-
-	
 	@Override
 	protected boolean onUnhandledEvent(String event, JSONObject data, String callback) {
+	    if(event.equals("doSomething")) {
+                doSomething();
+                return true;
+	     }
 	     return false;	
 	}
 
-	@Override
-	protected boolean onUnhandledCallback(String callback, JSONObject data) {
-	     return false;
-	}
+
+When you send an event to the web, you will sometimes want to know when the web finished. In this case you generally give a callback string to the event you send. And catch it back in onUnhandledCallback
+
+onUnhandledCallback receive 2 parameters :
+* _**name**_ (String): the name of the callback you defined.
+* _**data**_ (JSONObject): the data passed in the callback (can be null).
 
 Example :
 
-    //Catch a type callback "callbackIsReturn"
+    //Catch a "myWorkIsOver" callback
     @Override
     protected boolean onUnhandledCallback(String callback, JSONObject data) {
-        if(callback.equals("callbackIsReturn")) {
+        if(callback.equals("myWorkIsOver")) {
             doSomething();
             return true;
         }
@@ -150,7 +150,7 @@ Example :
     //Catch the same type with data which contains a key "BoolToCallback" and a boolean  
     @Override
     protected boolean onUnhandledCallback(String callback, JSONObject data) {
-        if(callback.equals("callbackIsReturn")) {
+        if(callback.equals("myWorkIsOver")) {
             boolean boolInData;
             boolInData = data.getBoolean("boolToCallback");
             doSomethingWithBoolean(boolInData);
@@ -159,42 +159,33 @@ Example :
         return false;
     }
 
-### _**Get the error**_
 
-If you have some error in the parsing of the message send by javascript, you can see it by override this method
-
-    @Override
-    protected void onUnhandledMessage(JSONObject message) {
-		
-    }
-
-example :
-
-    @Override
-    protected void onUnhandledMessage(JSONObject message) {
-        Log.e(getClass().getSimpleName(), "ERROR : CANNOT HANDLE MESSAGE : " + message);	
-    }
 
 
 ### _**HTMLFragment.sendCallback(String callback, JSONObject data)**_
 
-you can send a callback to the web side using this function.
+When the web ask you to do something and call a callback when it's over, you will have to use this function.
 
-_**callback**_ : this is the name of the callback. Use it on the web side to catch him.
+_**callback**_ : this is the name of the callback the web gave to you. 
 
 _**data**_ (can be null) : Some JSON object to send. For example : { value :"toto"}
 
-The web side have to call it back (see below for web sides).
+This example show how to catch an event an call its callback :
 
-The [Sending events to the other side](Sending-events) page explains the basics of using it.
-Examples :
+	@Override
+	protected boolean onUnhandledEvent(String event, JSONObject data, String callback) {
+	    if(event.equals("doSomething")) {
+                String result = doSomething();
 
-    // Send a callback to the web
-    HTMLFragment.sendCallback("callbackIsReturn", null);
+                // Reply with the result in key myResult
+                JSONObject data = new JSONObject();
+                data.put("myResult", result);
+                HTMLFragment.sendCallback(callback, data);
 
-    // Send the same with data { myParam = 21154 }
-    JSONObject data = new JSONObject();
-    data.put("myParam", 21154);
-    HTMLFragment.sendCallback("callbackIsReturn", data);
+                return true;
+	     }
+	     return false;	
+	}
 
-The [Receiving events from the other side](Receiving-events) page explains the basics of using it.
+
+
