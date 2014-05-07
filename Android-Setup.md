@@ -6,23 +6,21 @@ We will not teach you how to create an Android project, Google does it better th
 
 Just keep in mind that Cobalt supports Android 2.2+ only.
 
-### Add Cobalt as a project Library
+### Adding Cobalt as a project library
 
-Once your project is created, import the Cobalt framework in your workspace too by cloning it from github.
+Once your Android project is created, import the Cobalt project into your workspace:
+* Select **File > Import**.
+* Select **Android > Existing Android Code Into Workspace** and click **Next**.
+* Browse to the Cobalt repository clone directory and then to the Android sources folder `<cobalt>/sources/Android/Cobalt/`.
+* Click **Finish** to import the project.
 
-Then, import the **cobalt/sources/Android/Cobalt** project to your workspace. There will be a compiled jar in cobalt/distribution/Android one day.
+Then, add a reference to the Cobalt library project in your Android project by following these steps:
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/Import_existing_code_android.png?raw=true)
+[Referencing a Library Project | Android Developers](http://developer.android.com/tools/projects/projects-eclipse.html#ReferencingLibraryProject)
 
-Then right click on your Android project and choose properties.  
+Note: there will be a JAR in `<cobalt>/distribution/Android` one day.
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/properties_android.png?raw=true)
-
-You should get access to some settings, select Android and **click the add button in the library field**. Select cobalt and you should be ready to go.
-
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/library_android.png?raw=true)
-
-###Adding a www folder
+### Adding a www folder
 
 This folder contains the web part of the application : web pages, styles, javascript libraries. As it is an essential part of the application, we let you define your own folders hierarchy.
 
@@ -51,4 +49,3 @@ TODO
 ####Enable debug
 
 TODO
-
