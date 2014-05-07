@@ -8,16 +8,16 @@ see each features for details and usage
 | -------------------- | ---- | ------- | ------------ | ----- | ------------- |
 | [JSON event system](Introduction-to-Cobalt-Events)   | full | full | full | full | Partial |
 | [Log](log)      | full | full | full | full | Ok |
-| [Navigation Push](navigation#push)      | full | full | full | full | Partial |
-| [Navigation Pop](navigation#pop)       | full | full | full | full | Partial |
-| [Navigation Modal](navigation#modal)    | full | ported | no | no | Partial |
-| [Navigation Dismiss](navigation#dismiss)   | full | ported | no | no | Partial |
+| [Navigation Push](navigation#push)      | full | full | full | full | Ok |
+| [Navigation Pop](navigation#pop)       | full | full | full | full | Ok |
+| [Navigation Modal](navigation#modal)    | full | ported | no | no | Ok |
+| [Navigation Dismiss](navigation#dismiss)   | full | ported | no | no | Ok |
 | [Pull-To-Refresh](pulToRefresh)      | full | full | full | no | Ok |
 | [Infinite Scroll](infinite-Scroll)      | full | full  | full  | full | Ok |
 | [Ajax](ajax)                 | full | full | fixed | full | Ok |
 | [Custom alerts](alerts)         | full | full | full | full | Ok |
 | [Toasts](toasts) | full | full | no | no | Ok |
-| [Web Layers](Web-layers)| full | full  | no | no | Partial |
+| [Web Layers](webLayers)| full | full  | no | no | Partial |
 | [backButton / backGesture](backEvent) | - | full  | full | full | TODO |
 | [openExternalUrl](openExternalUrl) | full | full  | no | no | Ok |
 
