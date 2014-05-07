@@ -28,11 +28,12 @@ We also built a set of features we will release as plugins or merge into the cor
 
 | Feature              | iOs  | Android | BlackBerry10 | Tizen |
 | -------------------- | ---- | ------- | ------------ | ----- |
-| **openExternalUrl**  | full | full | full | full |
-| **playVideo**        | full | full | full | full |
+| [datePicker](datePicker) | full | full  | no | no |
+| playVideo        | full | full | full | full |
 | getGeoloc            | no | no | full | full |
 | getDeviceInfo        | no | no | partial | partial |
 | photoPicker (file or library)   | full | full | no | no |
+| multiple photoPicker (from library)   | full | full | no | no |
 | actionPicker (alert wth only buttons)    | full | full | no | no |
 
 ### Planned features
@@ -41,8 +42,7 @@ Those features are just on the paper for now. We will implement them in the next
 
 * getContacts (get and filter, delete and create)
 * pageEvents (onPause, onResume, onShow, onDisconnect,  ...)
-* showPhoto (fullscreen)
+* notification/messages between pages
 * photoGallery (fullscreen photo slideshow)
-* photoPicker (from file or take a picture)
 
 
