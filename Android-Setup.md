@@ -1,8 +1,8 @@
-### Create a new Android Project.
+### Creating an Android Project.
 
-TODO : minimum content here
+We will not teach you how to create an Android project, Google is better than us for this ;)
 
-Create a new Android in eclipse.
+http://developer.android.com/training/basics/firstapp/creating-project.html
 
 ### Add Cobalt as a project Library
 
