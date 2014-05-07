@@ -15,7 +15,8 @@ Here is our (bold) roadmap
 | simplified communication between web/native for android             | OK! | 
 | simplified communication between web/native for web                 | OK! | 
 | working and complete catalog for ios                                | OK! |  
-| working and complete catalog for android                            | OK! | 
+| working and complete catalog for android                            | OK! |
+| simplified and translated Catalog for ios/android                   | in progress | 
 
 ## 0.2.6 emancipation
 
