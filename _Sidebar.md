@@ -1,6 +1,6 @@
 ### Quick links
 
-* [Home](/) 
+* [Home](home) 
 * [Features list](Features) 
 * [Roadmap](Roadmap) 
 * [Contribute](Contribute)
