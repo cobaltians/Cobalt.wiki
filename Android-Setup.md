@@ -1,8 +1,8 @@
-### Creating an Android Project.
+### Creating an Android Project
 
 We will not teach you how to create an Android project, Google is better than us for this ;)
 
-http://developer.android.com/training/basics/firstapp/creating-project.html
+[Creating an Android project | Android Developers](http://developer.android.com/training/basics/firstapp/creating-project.html)
 
 ### Add Cobalt as a project Library
 
