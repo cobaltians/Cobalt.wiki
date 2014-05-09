@@ -149,7 +149,7 @@ Example :
 
 When the web ask you to do something and call a callback when it's over, you will have to use this function.
 
-#### _**[self sendEvent:@"event" withData:data andCallback:@"callback"];**_
+#### _**[self sendCallback:@"callback" withData:data];**_
 
 _**callback**_ : this is the name of the callback the web gave to you. 
 
@@ -259,5 +259,4 @@ This example shows how to catch an event an call its callback :
 	     }
 	     return false;	
 	}
-
 
