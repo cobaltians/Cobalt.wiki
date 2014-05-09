@@ -35,7 +35,47 @@ Examples :
 
 ## Sending Events from iOS to the web
 
-TODO
+### _**HTMLFragment.sendEvent(String name, JSONObject data,String callback)**_
+
+you can send an Event to the web side using this function.
+
+_**name**_ : this is the name of the event. use it on the web side to catch him.
+
+_**data**_ (can be null) : Some JSON object to send. For example : { "key" : "value"}
+
+_**callback**_ (can be null) : If you want the web to call you back when the event you sent is over, set a string here, and you will be able to catch this callback in _onUnhandledCallback_ (see below).
+
+Examples :
+
+    // just send a "myEvent" event to the web side
+    [self sendEvent:"myEvent" withData:nil andCallback:nil];
+
+    //send a two keys JSON object to the web side in the "myEvent" event
+    NSArray * data = [NSArray arrayWithObjects:
+                     "myKey","my value for this key",
+                     "mySecondKey", 2,
+                     nil];
+    [self sendEvent:"myEvent" withData:data andCallback:nil];
+
+    //the same event with a callback string. see below how to use it.
+    [self sendEvent:"myEvent" withData:data andCallback:"taskFinished"];
+
+If you add a callback, you will have to catch it in your method onUnhandledCallback:(NSString *)callback withData:(NSDictionary *)data
+
+For Example :
+
+    - (BOOL)onUnhandledEvent:(NSString *)event withData:(NSDictionary *)data andCallback:(NSString *)callback
+    {
+        if ([event isEqualToString:"taskFinished"]) {
+             //Do something once your task is finished
+            if (callback && callback.length > 0) {
+                //send in callback the data for make an echo
+                [self sendCallback:callback withData:data];
+            }
+            return YES;
+        }
+        return NO;
+    }
 
 ## Sending Events from Android to the web
 
