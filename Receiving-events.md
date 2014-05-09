@@ -145,7 +145,30 @@ Example :
         return NO;
     }
 
-TODO
+### sending a callback
+
+When the web ask you to do something and call a callback when it's over, you will have to use this function.
+
+#### _**[self sendEvent:@"event" withData:data andCallback:@"callback"];**_
+
+_**callback**_ : this is the name of the callback the web gave to you. 
+
+_**data**_ (can be null) : Some JSON object to send. For example : { value :"toto"}
+
+This example shows how to catch an event an call its callback :
+
+    - (BOOL)onUnhandledEvent:(NSString *)event withData:(NSDictionary *)data andCallback:(NSString *)callback
+    {
+        if ([event isEqualToString:@"doSomething"]) {
+             //Do something 
+            if (callback && callback.length > 0) {
+                //send in callback the data for make an echo
+                [self sendCallback:@"callback" withData:data];
+            }
+            return YES;
+        }
+        return NO;
+    }
 
 ## Receive Events from the web on Android
 
@@ -236,6 +259,5 @@ This example shows how to catch an event an call its callback :
 	     }
 	     return false;	
 	}
-
 
 
