@@ -64,16 +64,12 @@ If you add a callback, you will have to catch it in your method onUnhandledCallb
 
 For Example :
 
-    - (BOOL)onUnhandledEvent:(NSString *)event withData:(NSDictionary *)data andCallback:(NSString *)callback
+    - (BOOL)onUnhandledCallback:(NSString *)callback withData:(NSDictionary *)data
     {
-        if ([event isEqualToString:@"taskFinished"]) {
-             //Do something once your task is finished
-            if (callback && callback.length > 0) {
-                //send in callback the data for make an echo
-                [self sendCallback:@"callback" withData:data];
-            }
+        if ([callback isEqualToString:@"taskFinished"]) {
+            //do something
             return YES;
-        }
+        }    
         return NO;
     }
 
