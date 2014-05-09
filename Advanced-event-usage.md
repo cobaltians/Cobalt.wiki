@@ -70,4 +70,22 @@ Every events that aren't caught in CobaltFragment, are received in this function
 
 ## advanced events on iOS
 
-TODO
+###catching message
+
+When the web is sending you a message, you will catch it in onUnhandledMessage.
+
+onUnhandledMessage receive only one parameter, a JSONObject message.
+
+When you define your own type on the web side, you must use this function to catch it.
+
+
+
+    - (BOOL)onUnhandledMessage:(NSDictionary *)message
+    {
+        if([message isEqualToString:@"myMessage"]){
+            //do something who is not defined in Cobalt yet
+        }
+        return NO;
+    }
+
+Every events that aren't caught in CobaltFragment, are received in this function.
