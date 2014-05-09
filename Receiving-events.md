@@ -97,6 +97,54 @@ Here is an example :
 
 ## Receive Events from the web on iOS
 
+When you create your Fragment that extends HTMLFragment, you must override some methods that catch events sent by javascript.
+
+* onUnhandledEvent
+* onUnhandledCallback
+* onUnhandledMessage
+
+The first two are for common use. The last is explained in [Advanced event usage](Advanced-event-usage) page.
+
+### catching events
+
+When the web is sending you an event, you will catch it in onUnhandledEvent.
+
+onUnhandledEvent receive 3 parameters :
+* _**name**_ (String): the name of the event sent by the web.
+* _**data**_ (JSONObject): the data passed in the event (can be null).
+* _**callback**_ (String): the callback to send to the web (can be null).
+
+Here is a simple event catching example :
+
+    - (BOOL)onUnhandledEvent:(NSString *)event withData:(NSDictionary *)data andCallback:(NSString *)callback
+    {
+       if ([event isEqualToString:"doSomething"]) {
+           //Do something
+            return YES;
+        }
+        return NO;
+    }
+
+### catching callbacks
+
+When you send an event to the web, you will sometimes want to know when the web finished. In this case you generally give a callback string to the event you send. And catch it back in onUnhandledCallback
+
+onUnhandledCallback receive 2 parameters :
+* _**name**_ (String): the name of the callback you defined.
+* _**data**_ (JSONObject): the data passed in the callback (can be null).
+
+Example :
+
+    //Catch a "myWorkIsOver" callback
+    - (BOOL)onUnhandledCallback:(NSString *)callback withData:(NSDictionary *)data
+    {
+        if ([callback isEqualToString:"myWorkIsOver"]) {
+            //Do something
+            return YES;
+        }    
+        return NO;
+    }
+
 TODO
 
 ## Receive Events from the web on Android
