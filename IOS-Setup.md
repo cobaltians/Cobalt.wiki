@@ -18,7 +18,7 @@ Let's start by adding the www folder in the project and add some files.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import_www_IOS.png?raw=true)
 
-Notice that we ticked folder reference to keep files organization. The created group will appear in blue in Xcode Project Navigator
+Notice that we ticked folder reference to keep files organisation within the bundle file. The created group will appear in blue in Xcode Project Navigator
 
 ###Initialise the web side
 
