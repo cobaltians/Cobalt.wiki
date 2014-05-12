@@ -10,7 +10,7 @@ Drag and drop the **cobalt/sources/iOS/Cobalt** folder in your new project's Fra
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import_Cobalt_IOS.png?raw=true)
 
-Do not tick the "copy files" stuff if you are using an under-development version of Cobalt and want your Cobalt code within your Xcode project to be updated as you update Cobalt.
+Do not tick the "copy items[...]" option if you are using an under-development version of Cobalt and want your Cobalt code within your Xcode project to be updated as you update Cobalt.
 
 ###Adding a www folder
 
