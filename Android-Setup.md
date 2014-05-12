@@ -26,7 +26,7 @@ So, you have to import the Android-PullToRefresh library project `<android-pullt
 
 ### Adding the Web resources folder
 
-This folder contains the Web side of your application: Web pages, styles, javascript libraries and so on. As it is an essential part of the application, we let you define your own folders hierarchy but keep in mind that all your **Web pages and the Cobalt configuration file must be at its root**!
+This folder contains the Web side of your app: Web pages, styles, javascript libraries and so on. As it is an essential part of the app, we let you define your own folders hierarchy but keep in mind that all your **Web pages and the Cobalt configuration file must be at its root**!
 
 By default, this folder is located at `<hello>/assets/www`, but you can override its path this way:
 * Create an Application class inheriting from android.app.Application,
@@ -41,12 +41,16 @@ Jump to the [Web Setup](Web-Setup) page and come back later ;-).
 
 ### Loading your first HTML page
 
-TODO
+Welcome back! Now you have configured Cobalt and added your Web resources, you must create all your Activity classes referenced in the `cobalt.conf` file, and inherits them from `CobaltActivity` if they are meant to be hybrid.
 
-#### Creating a Cobalt activity and fragment
+Then, you must declare them in your `AndroidManifest.xml` file in the `application` element (see below).
 
-TODO
+    <activity android:name="com.example.Hello.MainActivity" />
 
-#### Loading the page you want in the onCreate
+For the activity started at app launch, you must add these lines in the `activity` element:
 
-TODO
+    <intent-filter>
+        <action android:name="android.intent.action.MAIN" />
+        <category android:name="android.intent.category.LAUNCHER" />
+    </intent-filter>
+
