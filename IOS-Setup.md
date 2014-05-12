@@ -8,7 +8,7 @@ Once your project is created, import the Cobalt framework in your workspace too 
 
 Drag and drop the **cobalt/sources/iOS/Cobalt** folder in your new project's Frameworks folder.
 
-TODO : add image
+![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import_Cobalt_IOS.png?raw=true)
 
 ###Adding a www folder
 
@@ -16,7 +16,7 @@ This folder contains the web part of the application : web pages, styles, javasc
 
 Let's start by adding the www folder in the project and add some files.
 
-TODO: add image
+![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import_www_IOS.png?raw=true)
 
 Notice that we ticked folder reference to keep files organization. The created group will appear in blue in Xcode Project Navigator
 
