@@ -41,7 +41,26 @@ Jump to the [Web Setup](Web-Setup) page and come back later ;-).
 
 ### Loading your first HTML page
 
-Welcome back! Now you have configured Cobalt and added your Web resources, you must create all your Activity classes referenced in the `cobalt.conf` file, and inherits them from `CobaltActivity` if they are meant to be hybrid.
+Welcome back! Now you have configured Cobalt and added your Web resources, you must create all your Activity classes referenced in the `cobalt.conf` file. 
+
+For each activity meant to be hybrid:
+* Inherit it from `CobaltActivity`, 
+* Create the attached Fragment class inheriting from `CobaltFragment`, 
+* Override the `getFragment()` method of the activity to return a new instance of the attached fragment (see below).
+
+For common activities: 
+
+    @Override
+    protected CobaltFragment getFragment() {
+        return new MainFragment();
+    }
+
+For the activity started at app launch:
+
+    @Override
+    protected CobaltFragment getFragment() {
+        return Cobalt.getInstance(this).getFragmentForController(MainFragment.class, "default", "index.html");
+    }
 
 Then, you must declare them in your `AndroidManifest.xml` file in the `application` element (see below).
 
@@ -53,4 +72,3 @@ For the activity started at app launch, you must add these lines in the `activit
         <action android:name="android.intent.action.MAIN" />
         <category android:name="android.intent.category.LAUNCHER" />
     </intent-filter>
-
