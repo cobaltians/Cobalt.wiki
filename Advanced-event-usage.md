@@ -32,11 +32,9 @@ TODO
 
 ###catching message
 
-When the web is sending you a message, you will catch it in onUnhandledMessage.
+When the web is sending you a message that is not an event nor a callback, you will catch it here, in onUnhandledMessage.
 
 onUnhandledMessage receive only one parameter, a JSONObject message.
-
-When you define your own type on the web side, you must use this function to catch it.
 
 For example, you have defined a type "Location" with params :
  {type="Location, name="SetGeolocation", data = {setX= 34, setY=76}, callback="setGeolocationIsOk"}, you must parse the message sent by javascript like this
@@ -67,18 +65,19 @@ For example, you have defined a type "Location" with params :
 
 Every events that aren't caught in CobaltFragment, are received in this function.
 
+###sending message
+
+To send something weird to the web you can use this function :
+
+TODO
 
 ## advanced events on iOS
 
 ###catching message
 
-When the web is sending you a message, you will catch it in onUnhandledMessage.
+When the web is sending you a message that is not an event nor a callback, you will catch it here, in onUnhandledMessage.
 
 onUnhandledMessage receive only one parameter, a NSDictionary message.
-
-When you define your own type on the web side, you must use this function to catch it.
-
-
 
     - (BOOL)onUnhandledMessage:(NSDictionary *)message
     {
@@ -89,3 +88,9 @@ When you define your own type on the web side, you must use this function to cat
     }
 
 Every events that aren't caught in onUnhandledEvent and onUnhandledCallback, are received in this function.
+
+###sending message
+
+To send something weird to the web you can use this function :
+
+TODO
