@@ -16,8 +16,9 @@ This folder contains the web part of the application : web pages, styles, javasc
 
 Let's start by adding the www folder in the project and add some files.
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/create_group_added_folders_IOS.png?raw=true) 
+TODO: add image
 
+Notice that we ticked folder reference to keep files organization. The created group will appear in blue in Xcode Project Navigator
 
 ###Initialise the web side
 
