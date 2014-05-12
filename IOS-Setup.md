@@ -6,7 +6,7 @@
 
 Once your project is created, import the Cobalt framework in your workspace too by cloning it from github.
 
-Drag and drop the **cobalt/sources/iOS** folder in your new project's Frameworks folder.
+Drag and drop the **cobalt/sources/iOS/Cobalt** folder in your new project's Frameworks folder.
 
 TODO : add image
 
