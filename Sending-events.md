@@ -88,16 +88,16 @@ _**callback**_ (can be null) : If you want the web to call you back when the eve
 Examples :
 
     // just send a "myEvent" event to the web side
-    Cobalt.sendEvent("myEvent", null, null); 
+    sendEvent("myEvent", null, null); 
 
     //send a two keys JSON object to the web side in the "myEvent" event
     JSONObject data = new JSONObject();
     data.put("myKey","my value for this key");
     data.put("mySecondKey", 2); 
-    Cobalt.sendEvent("myEvent",data, null); 
+    sendEvent("myEvent",data, null); 
 
     //the same event with a callback string. see below how to use it.
-    Cobalt.sendEvent("myEvent", data, "taskFinished");
+    sendEvent("myEvent", data, "taskFinished");
 
 
 If you add a callback, you will have to catch it in your CobaltFragment overidden method onUnhandledCallback(String name, JSONObject data).
