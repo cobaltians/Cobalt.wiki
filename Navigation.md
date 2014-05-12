@@ -85,7 +85,7 @@ Each option is described below :
 
 * _**iosNib**_ (for iOs, optionnal): The name of the .xib file to use with the class name defined in _iosController'_. Default is the same name as the iosController
 
-* _**androidController**_ (mandotory for Android apps): full package name of the controller class to use.
+* _**androidController**_ (mandatory for Android apps): full package name of the controller class to use.
 
 * _**pullToRefresh**_ (optionnal): If set to true, a pullToRefresh is added to the webview. Default is false. Read more about pull to refresh [here](pulToRefresh)
 
