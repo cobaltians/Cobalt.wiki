@@ -77,7 +77,7 @@ Finally, you have to declare your web folder's location, and load your ViewContr
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
     // Override point for customization after application launch.
-    [Cobalt setResourcePath:myResourcePath];    // default: "/www/"
+    [Cobalt setResourcePath:myResourcePath];    // default: [[NSBundle mainBundle] resourcePath], @"/www/"]
     UIViewController * viewController = [CobaltViewController getViewControllerForController:@"default" andPage:@"index.html"];
     UINavigationController * navigationController = [[UINavigationController alloc] initWithRootViewController:viewController];
     self.window.rootViewController = navigationController;
