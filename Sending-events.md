@@ -51,10 +51,7 @@ Examples :
     [self sendEvent:@"myEvent" withData:nil andCallback:nil];
 
     //send a two keys JSON object to the web side in the "myEvent" event
-    NSArray * data = [NSArray arrayWithObjects:
-                     "myKey","my value for this key",
-                     "mySecondKey", 2,
-                     nil];
+    NSDictionary *data = @{@"myKey" : @"my value of this key", @"mySecondKey" : @2};
     [self sendEvent:@"myEvent" withData:data andCallback:nil];
 
     //the same event with a callback string. see below how to use it.
