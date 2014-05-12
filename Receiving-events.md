@@ -110,9 +110,9 @@ The first two are for common use. The last is explained in [Advanced event usage
 When the web is sending you an event, you will catch it in onUnhandledEvent.
 
 onUnhandledEvent receive 3 parameters :
-* _**name**_ (String): the name of the event sent by the web.
-* _**data**_ (JSONObject): the data passed in the event (can be null).
-* _**callback**_ (String): the callback to send to the web (can be null).
+* _**name**_ (NSString): the name of the event sent by the web.
+* _**data**_ (NSDictionary): the data passed in the event (can be null).
+* _**callback**_ (NSString): the callback to send to the web (can be null).
 
 Here is a simple event catching example :
 
@@ -130,8 +130,8 @@ Here is a simple event catching example :
 When you send an event to the web, you will sometimes want to know when the web finished. In this case you generally give a callback string to the event you send. And catch it back in onUnhandledCallback
 
 onUnhandledCallback receive 2 parameters :
-* _**name**_ (String): the name of the callback you defined.
-* _**data**_ (JSONObject): the data passed in the callback (can be null).
+* _**name**_ (NSString): the name of the callback you defined.
+* _**data**_ (NSDictionary): the data passed in the callback (can be null).
 
 Example :
 
@@ -259,4 +259,3 @@ This example shows how to catch an event an call its callback :
 	     }
 	     return false;	
 	}
-
