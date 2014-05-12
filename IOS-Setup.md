@@ -24,7 +24,7 @@ Notice that we ticked folder reference to keep files organisation within the bun
 
 Once the www folder is linked to the projet, it is time to make it yours, and initialise cobalt on the web side.
 
-Jump to the [Web Setup](wiki/Web-Setup) page to do this. Don't forget to come back ;)
+Jump to the [Web Setup](Web-Setup) page to do this. Don't forget to come back ;)
 
 ###Load your first html page
 
