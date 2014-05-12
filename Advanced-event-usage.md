@@ -88,4 +88,4 @@ When you define your own type on the web side, you must use this function to cat
         return NO;
     }
 
-Every events that aren't caught in CobaltFragment, are received in this function.
+Every events that aren't caught in onUnhandledEvent and onUnhandledCallback, are received in this function.
