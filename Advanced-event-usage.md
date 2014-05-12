@@ -90,7 +90,7 @@ Example :
     message.put("key2","value2");
     sendMessage(message);
 
-Be careful about the key's name. Cobalt use already some key like type, event, data or callback.
+Be careful about the key's name. Cobal already use some key like type, event, data or callback.
 
 ## advanced events on iOS
 
