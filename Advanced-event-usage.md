@@ -102,9 +102,7 @@ onUnhandledMessage receive only one parameter, a NSDictionary message.
 
     - (BOOL)onUnhandledMessage:(NSDictionary *)message
     {
-        if([message isEqualToString:@"myMessage"]){
-            //do something who is not defined in Cobalt yet
-        }
+        //do something who is not defined in Cobalt yet
         return NO;
     }
 
