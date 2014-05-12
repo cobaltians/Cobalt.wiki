@@ -26,7 +26,16 @@ The nativeSide will catch this in the "onUnhandledMessage function (see below fo
 
 ### to handle custom types on the web side
 
-TODO
+For the moment, the only way to catch unhandled events or unknown messages sent by the native side is to override the `cobalt.adapter.handleUnknown` method which by default only logs the received JSON or string.
+
+Add this after cobalt.init call.
+
+    cobalt.adapter.handleUnknown=function(stuff){ 
+        //handle custom stuff sent by native here.
+        //it can be anything : a string, a json, an array, ... 
+    }
+
+Most of the time, using events is better and simpler.
 
 ## advanced events on Android
 
