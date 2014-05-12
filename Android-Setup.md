@@ -26,7 +26,7 @@ So, you have to import the Android-PullToRefresh library project `<android-pullt
 
 ### Adding the Web resources folder
 
-This folder contains the Web side of your application: Web pages, styles, javascript libraries and so on. As it is an essential part of the application, we let you define your own folders hierarchy but keep in mind that all your **Web pages and the Cobalt configuration files must be at its root**!
+This folder contains the Web side of your application: Web pages, styles, javascript libraries and so on. As it is an essential part of the application, we let you define your own folders hierarchy but keep in mind that all your **Web pages and the Cobalt configuration file must be at its root**!
 
 By default, this folder is located at `<hello>/assets/www`, but you can override its path this way:
 * Create an Application class inheriting from android.app.Application,
@@ -35,9 +35,9 @@ By default, this folder is located at `<hello>/assets/www`, but you can override
 
 ### Initializing the Web side
 
-Once the www folder is linked to the projet, it is time to make it yours, and initialise cobalt on the web side.
+Once the Web resources folder is added to your project, it is time to make it yours.
 
-Jump to the [Web Setup](Web-Setup) page to do this. Don't forget to come back ;)
+Jump to the [Web Setup](Web-Setup) page and come back later ;-).
 
 ### Loading your first HTML page
 
