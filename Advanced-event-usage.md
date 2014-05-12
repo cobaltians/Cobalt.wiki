@@ -74,7 +74,7 @@ Every events that aren't caught in CobaltFragment, are received in this function
 
 When the web is sending you a message, you will catch it in onUnhandledMessage.
 
-onUnhandledMessage receive only one parameter, a JSONObject message.
+onUnhandledMessage receive only one parameter, a NSDictionary message.
 
 When you define your own type on the web side, you must use this function to catch it.
 
