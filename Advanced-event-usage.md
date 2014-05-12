@@ -78,7 +78,19 @@ Every events that aren't caught in CobaltFragment, are received in this function
 
 To send something weird to the web you can use this function :
 
-TODO
+#### _**CobaltFragment.sendMessage(JSONObject jsonObj)**_
+You can send a message that contains a JSONObject to the web with this function.
+
+_**jsonObj**_ : This is a JSONObject to send.
+
+Example : 
+
+    JSONObject message = new JSONObject();
+    message.put("key1","value1");
+    message.put("key2","value2");
+    sendMessage(message);
+
+Be careful about the key's name. Cobalt use already some key like type, event, data or callback.
 
 ## advanced events on iOS
 
