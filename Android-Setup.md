@@ -46,7 +46,7 @@ Welcome back! Now you have configured Cobalt and added your Web resources, you m
 For each activity meant to be hybrid:
 * Inherit it from `CobaltActivity`, 
 * Create the attached Fragment class inheriting from `CobaltFragment`, 
-* Override the `getFragment()` method of the activity to return a new instance of the attached fragment (see below).
+* Update the overriden `getFragment()` method of the activity to return a new instance of the attached fragment (see below).
 
 For common activities: 
 
@@ -62,7 +62,7 @@ For the activity started at app launch:
         return Cobalt.getInstance(this).getFragmentForController(MainFragment.class, "default", "index.html");
     }
 
-Then, you must declare them in your `AndroidManifest.xml` file in the `application` element (see below).
+Then, you must declare these activities in your `AndroidManifest.xml` file in the `application` element (see below).
 
     <activity android:name="com.example.Hello.MainActivity" />
 
