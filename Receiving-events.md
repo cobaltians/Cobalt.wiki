@@ -172,7 +172,7 @@ This example shows how to catch an event an call its callback :
 
 ## Receive Events from the web on Android
 
-When you create your Fragment that extends HTMLFragment, you must override some methods that catch events sent by javascript.
+When you create your Fragment that extends CobaltFragment, you must override some methods that catch events sent by javascript.
 
 * onUnhandledEvent
 * onUnhandledCallback
@@ -237,7 +237,7 @@ Example :
 
 When the web ask you to do something and call a callback when it's over, you will have to use this function.
 
-#### _**HTMLFragment.sendCallback(String callback, JSONObject data)**_
+#### _**CobaltFragment.sendCallback(String callback, JSONObject data)**_
 
 _**callback**_ : this is the name of the callback the web gave to you. 
 
@@ -253,7 +253,7 @@ This example shows how to catch an event an call its callback :
                 // Reply with the result in key myResult
                 JSONObject data = new JSONObject();
                 data.put("myResult", result);
-                HTMLFragment.sendCallback(callback, data);
+                sendCallback(callback, data);
 
                 return true;
 	     }
