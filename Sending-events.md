@@ -75,7 +75,7 @@ For Example :
 
 ## Sending Events from Android to the web
 
-### _**Cobalt.sendEvent(String name, JSONObject data,String callback)**_
+### _**CobaltFragment.sendEvent(String name, JSONObject data,String callback)**_
 
 you can send an Event to the web side using this function.
 
