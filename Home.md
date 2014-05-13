@@ -24,6 +24,9 @@ Welcome to the cobalt documentation !
 
 ### Hybrid Views Guide
 
+* Customise your hybrid layouts
+  * Using Cobalt in Android Layout
+  * Using Cobalt in iOS xib files
 * Handle multiple Cobalt webviews on the same screen
 * ...
 
