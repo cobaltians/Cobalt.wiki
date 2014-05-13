@@ -16,11 +16,11 @@ Do not tick the "copy items[...]" option if you are using an under-development v
 
 This folder contains the web part of the application : web pages, styles, javascript libraries. As it is an essential part of the application, we let you define your own folders hierarchy.
 
-Let's start by adding the www folder in the project and add some files.
+Let's start by creating a www folder in your app directory and add it to the project by drag & drop.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import_www_IOS.png?raw=true)
 
-Notice that we ticked folder reference to keep files organisation within the bundle file. The created group will appear in blue in Xcode Project Navigator
+Notice that we ticked folder reference to keep files organisation within the bundle file. Do not tick "copy items[...]" option if you want the content to be automatically updated. The created group will appear in blue in Xcode Project Navigator
 
 ###Initialise the web side
 
