@@ -1,4 +1,4 @@
-### Creating an Android Project
+## Creating an Android Project
 
 We will not teach you how to create an Android project, Google does it better than us ;)
 
@@ -6,7 +6,13 @@ We will not teach you how to create an Android project, Google does it better th
 
 Just keep in mind that Cobalt supports Android 2.2+ only.
 
-### Adding Cobalt as a project library
+## Adding Cobalt 
+
+### As a private library
+
+Copy / paste the JAR from `<cobalt>/distribution/Android` in the `libs` folder of your Android project and it's done!
+
+### As a project library
 
 Once your Android project is created, import the Cobalt project into your workspace:
 * Select **File > Import**.
@@ -22,9 +28,7 @@ At this time, Cobalt uses a third-party library for the **Pull-to-refresh** feat
 
 So, you have to import the Android-PullToRefresh library project `<android-pulltorefresh>/library/` into your workspace and add a reference to it in the Cobalt project.
 
-**Note:** there will be a JAR in `<cobalt>/distribution/Android` one day.
-
-### Adding the Web resources folder
+## Adding the Web resources folder
 
 This folder contains the Web side of your app: Web pages, styles, javascript libraries and so on. As it is an essential part of the app, we let you define your own folders hierarchy but keep in mind that all your **Web pages and the Cobalt configuration file must be at its root**!
 
@@ -33,13 +37,13 @@ By default, this folder is located at `<hello>/assets/www`, but you can override
 * Override the onCreate method and call `Cobalt.getInstance(this).setResourcePath("www/")`,
 * Update the `android:name` attribute of the `application` element of your `AndroidManifest.xml` file to match your Application class name.
 
-### Initializing the Web side
+## Initializing the Web side
 
 Once the Web resources folder is added to your project, it is time to make it yours.
 
 Jump to the [Web Setup](Web-Setup) page and come back later ;-).
 
-### Loading your first HTML page
+## Loading your first HTML page
 
 Welcome back! Now you have configured Cobalt and added your Web resources, you must create all your Activity classes referenced in the `cobalt.conf` file. 
 
