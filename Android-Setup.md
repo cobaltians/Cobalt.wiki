@@ -39,7 +39,7 @@ By default, this folder is located at `<hello>/assets/www`, but you can override
 
 ## Initializing the Web side
 
-Once the Web resources folder is added to your project, it is time to make it yours.
+Once the Web resources folder is created and added to your project, it is time to make it yours.
 
 Jump to the [Web Setup](Web-Setup) page and come back later ;-).
 
