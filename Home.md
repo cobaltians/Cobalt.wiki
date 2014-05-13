@@ -5,8 +5,8 @@ Welcome to the cobalt documentation !
 
 ### Startup Guide
 
-* [Android Setup](wiki/Android-Setup) (Work in progress)
-* [iOS Setup](wiki/iOS-Setup) (Work in progress)
+* [Android Setup](wiki/Android-Setup)
+* [iOS Setup](wiki/iOS-Setup)
 * [Web initialization](wiki/Web-Setup)
 * [Debuging in the browser](Debuging in the browser)
  
