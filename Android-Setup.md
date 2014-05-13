@@ -76,3 +76,7 @@ For the activity started at app launch, you must add these lines in the `activit
         <action android:name="android.intent.action.MAIN" />
         <category android:name="android.intent.category.LAUNCHER" />
     </intent-filter>
+
+## Enabling logging
+
+If you want to enable logging, you just have to set `Cobalt.DEBUG` to `true` which is set to `false` by default. 
