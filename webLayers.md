@@ -70,7 +70,10 @@ Be ready cause that's a bit messy...
 
 ### on Android
 
-TODO handling and sending events
+By default, you are only able to show / dismiss a Web layer and get back data.
+If you want more, you have to implement your own Web layer inheriting from `CobaltWebLayerFragment` but keep calm, it works exactly like a `CobaltFragment`, so you will not be desoriented ;-).
+
+TODO: override getWebLayerFragment
 
 ### on iOS
 
