@@ -90,8 +90,9 @@ _**data**_ (can be null) : (NSObject *) Some JSON object to send. For example : 
 _**callback**_ (can be null) : (NSString *) If you want the web to call you back when the event you sent is over, set a string here, and you will be able to catch this callback in _onUnhandledCallback_.  
 
 Exemples : 
-     NSDictionary *data = @{@"myKey" : @"my value of this key", @"mySecondKey" : @2};
-     [self sendEventToWebLayer:@"myEventToTheWebLayer" withData:data andCallback:@"myCallbackFromTheWebLayer"];
+
+    NSDictionary *data = @{@"myKey" : @"my value of this key", @"mySecondKey" : @2};
+    [self sendEventToWebLayer:@"myEventToTheWebLayer" withData:data andCallback:@"myCallbackFromTheWebLayer"];
 
 ## Under the hood
 
