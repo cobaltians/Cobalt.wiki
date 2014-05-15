@@ -81,8 +81,17 @@ Then, you must override the `getWebLayerFragment` method of the `CobaltFragment`
 
 ### on iOS
 
-TODO handling and sending events
+If you need to send an event to the Web Layer, you can, as the send event method.You need for that three arguments : 
 
+**name**_ : (NSString *)this is the name of the event. use it on the web side to catch him.
+
+_**data**_ (can be null) : (NSObject *) Some JSON object to send. For example : { "key" : "value"}
+
+_**callback**_ (can be null) : (NSString *) If you want the web to call you back when the event you sent is over, set a string here, and you will be able to catch this callback in _onUnhandledCallback_.  
+
+Exemples : 
+    NSDictionary *data = @{@"myKey" : @"my value of this key", @"mySecondKey" : @2};
+    [self sendEventToWebLayer:@"myEventToTheWebLayer" withData:data andCallback:@"myCallbackFromTheWebLayer"];
 
 ## Under the hood
 
