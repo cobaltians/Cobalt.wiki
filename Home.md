@@ -26,9 +26,9 @@ Welcome to the cobalt documentation !
 
 * [Removing the top bar](wiki/Removing-the-top-bar)
 * Using a Cobalt view in a part of your native app
-* Customise your hybrid layouts
-  * [Using Cobalt in Android Layout](wiki/Customizing-your-hybrid-views-on-Android)
-  * Using Cobalt in iOS xib files
+* Customizing your hybrid views
+  * [On Android](wiki/Customizing-your-hybrid-views-on-Android)
+  * On iOS
 * Handle multiple Cobalt webviews on the same screen
 * ...
 
