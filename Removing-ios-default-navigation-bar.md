@@ -1,4 +1,12 @@
-In you want to remove the default navigation bar of your view, you have to write some native code. Locate the viewDidLoad function of the view controller and add the bolded line at the end of the function.
+In you want to remove the default navigation bar of your view, you have to write some native code.
+
+Locate the viewDidLoad function of the view controller and add the following line of code at the end of the function
+
+```
+[self.navigationController setNavigationBarHidden:YES];
+```
+
+in order to make it look like something like that
 
 ```
 - (void)viewDidLoad
@@ -6,7 +14,7 @@ In you want to remove the default navigation bar of your view, you have to write
     [super viewDidLoad];
     // Do any additional setup after loading the view from its nib.
     
-    **[self.navigationController setNavigationBarHidden:YES];**
+    [self.navigationController setNavigationBarHidden:YES];
 }
 ```
 
