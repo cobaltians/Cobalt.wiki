@@ -25,6 +25,7 @@ Welcome to the cobalt documentation !
 ### Hybrid Views Guide
 
 * Removing default navigation bar
+* Using a Cobalt view in a part of your native app
 * Customise your hybrid layouts
   * Using Cobalt in Android Layout
   * Using Cobalt in iOS xib files
