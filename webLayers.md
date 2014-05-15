@@ -71,9 +71,10 @@ Be ready cause that's a bit messy...
 ### on Android
 
 By default, you are only able to show / dismiss a Web layer and get back data.
-If you want more, you have to implement your own Web layer inheriting from `CobaltWebLayerFragment` but keep calm, it works exactly like a `CobaltFragment`, so you will not be desoriented ;-).
 
-TODO: override getWebLayerFragment
+If you want more, you have to implement your own Web layer fragment inheriting from `CobaltWebLayerFragment` but keep calm, it works exactly like a `CobaltFragment`, so you will not be desoriented ;-).
+
+Then, you must override the `getWebLayerFragment` method of the `CobaltFragment` hosting the Web page which will show the Web layer, and return a new instance of your new Web layer fragment. 
 
 ### on iOS
 
