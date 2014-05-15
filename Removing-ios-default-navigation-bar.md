@@ -10,4 +10,4 @@ In you want to remove the default navigation bar of your view, you have to write
 }
 ```
 
-## This will be configurable in the cobalt.conf file in a next release.
+### This will be configurable in the cobalt.conf file in a next release.
