@@ -6,14 +6,14 @@ By default, `CobaltFragment` inflates a minimalist XML layout named `fragment_co
         android:layout_height="match_parent"
         android:background="@android:color/transparent" />
 
-But you can also create your own and override the `getLayoutToInflate` method of your `CobaltFragment` to let Cobalt inflate it: 
+You can also create your own and override the `getLayoutToInflate` method of your `CobaltFragment` to let Cobalt inflate it: 
 
     @Override
     protected int getLayoutToInflate() {
         return R.layout.fragment_my;
     }
 
-However, you must define a Web view container in your XML layout with id `web_view_container` or use whatever name you want and override the `getWebViewContainerId` method of your `CobaltFragment`.
+If you create your own XML layout, you must define a Web view container with id `web_view_container`. You can also use any name and override the `getWebViewContainerId` method of your `CobaltFragment`.
 
     @Override
     protected int getWebViewContainerId() {
