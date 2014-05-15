@@ -1,5 +1,7 @@
 In you want to remove the default navigation bar of your view, you have to write some native code.
 
+##On iOs
+
 Locate the viewDidLoad function of the view controller and add the following line of code at the end of the function
 
 ```
@@ -19,3 +21,7 @@ in order to make it look like something like that
 ```
 
 This will be configurable in the cobalt.conf file in a next release.
+
+##On Android
+
+TODO
