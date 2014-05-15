@@ -112,4 +112,13 @@ Every events that aren't caught in onUnhandledEvent and onUnhandledCallback, are
 
 To send something weird to the web you can use this function :
 
-TODO
+#### _**[self sendMessage:(NSDictionary *)];**_
+
+You can send a message that contains a NSDictionary containing JSON to the web with this function.
+
+Example : 
+
+    NSDictionary *myMessage = @{@"key1" : @"value1", @"key2" : @"value2"};
+    [self sendMessage:myMessage];
+
+Be careful about the key's name in NSDictionary. Cobal already use some key like type, event, data or callback.
