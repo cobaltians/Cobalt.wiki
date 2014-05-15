@@ -1,6 +1,6 @@
-In you want to remove the default navigation bar of your view, you have to write some native code.
+If you want to remove the top bar from your view, you have to write some native code.
 
-##On iOs
+##On iOS
 
 Locate the viewDidLoad function of the view controller and add the following line of code at the end of the function
 
