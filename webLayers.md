@@ -81,7 +81,7 @@ Then, you must override the `getWebLayerFragment` method of the `CobaltFragment`
 
 ### on iOS
 
-If you need to send an event to the Web Layer, you can, as the send event method.You need for that three arguments : 
+If you need to send an event to the Web Layer, you can do, as the sendEvent method. You need for that, the sendEventToWebLayer method and three arguments : 
 
 **name**_ : (NSString *)this is the name of the event. use it on the web side to catch him.
 
@@ -93,6 +93,8 @@ Exemples :
 
     NSDictionary *data = @{@"myKey" : @"my value of this key", @"mySecondKey" : @2};
     [self sendEventToWebLayer:@"myEventToTheWebLayer" withData:data andCallback:@"myCallbackFromTheWebLayer"];
+
+The only difference with the sendEvent method is that this event was catch only in a Web Layer.
 
 ## Under the hood
 
