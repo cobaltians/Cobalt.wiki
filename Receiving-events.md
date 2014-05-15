@@ -163,7 +163,7 @@ This example shows how to catch an event an call its callback :
             //Do something ...
             //sending back some data to the web
             NSDictionary *data = @{@"myKey" : @"my value of this key", @"mySecondKey" : @2};
-            [self sendCallback:@"callback" withData:data];
+            [self sendCallback:@callback withData:data];
             return YES;
         }
         return NO;
