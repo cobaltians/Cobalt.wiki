@@ -66,8 +66,6 @@ Example :
 
 webLayers events are not sent to the parent page. They are catched in another fragment/controller. You should create your own and inherit from cobalt to catch them.
 
-Be ready cause that's a bit messy...
-
 ### on Android
 
 By default, you are only able to show / dismiss a Web layer and get back data.
@@ -75,6 +73,11 @@ By default, you are only able to show / dismiss a Web layer and get back data.
 If you want more, you have to implement your own Web layer fragment inheriting from `CobaltWebLayerFragment` but keep calm, it works exactly like a `CobaltFragment`, so you will not be desoriented ;-).
 
 Then, you must override the `getWebLayerFragment` method of the `CobaltFragment` hosting the Web page which will show the Web layer, and return a new instance of your new Web layer fragment. 
+
+    @Override
+    protected CobaltWebLayerFragment getWebLayerFragment() {
+        return new MyWebLayerFragment();
+    }
 
 ### on iOS
 
