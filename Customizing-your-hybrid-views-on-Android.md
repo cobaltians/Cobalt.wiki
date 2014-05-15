@@ -20,4 +20,4 @@ However, you must define a Web view container in your XML layout with id `web_vi
         return R.id.web_view_container_my;
     }
 
-Moreover, you can override `setUpViews` and `setUpListeners` methods to bind UI elements defined in your XML layout with your `CobaltFragment` code.
+Moreover, you can override `setUpViews` and `setUpListeners` methods to bind UI elements defined in your XML layout with your `CobaltFragment` code and add listeners to them.
