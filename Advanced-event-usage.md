@@ -90,7 +90,7 @@ Example :
     message.put("key2","value2");
     sendMessage(message);
 
-Be careful about the key's name. Cobal already use some key like type, event, data or callback.
+Be careful about the key's name. Cobalt already use some key like type, event, data or callback.
 
 ## advanced events on iOS
 
@@ -121,4 +121,4 @@ Example :
     NSDictionary *myMessage = @{@"key1" : @"value1", @"key2" : @"value2"};
     [self sendMessage:myMessage];
 
-Be careful about the key's name in NSDictionary. Cobal already use some key like type, event, data or callback.
+Be careful about the key's name in NSDictionary. Cobalt already use some key like type, event, data or callback.
