@@ -6,7 +6,7 @@ By default, `CobaltFragment` inflates a minimalist XML layout named `fragment_co
         android:layout_height="match_parent"
         android:background="@android:color/transparent" />
 
-But you can also create your own and override the `getLayoutToInflate` method of your `CobaltFragment` to let Cobalt inflate it : 
+But you can also create your own and override the `getLayoutToInflate` method of your `CobaltFragment` to let Cobalt inflate it: 
 
     @Override
     protected int getLayoutToInflate() {
