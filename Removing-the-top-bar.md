@@ -1,4 +1,5 @@
 If you want to remove the top bar from your view, you have to write some native code.
+This will be configurable in `cobalt.conf` file in a next release.
 
 ##On iOS
 
@@ -20,8 +21,14 @@ in order to make it look like something like that
 }
 ```
 
-This will be configurable in the cobalt.conf file in a next release.
-
 ##On Android
 
-TODO
+Override the `onCreate` method of your `CobaltActivity`, get the ActionBar and hide it this way : 
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        ActionBar actionBar = getActionBar();
+        if (actionBar != null) actionBar.hide();
+    }
