@@ -20,7 +20,7 @@ see each features for details and usage
 | [Web Layers](webLayers)| full | full  | no | no | In Progress |
 | [backButton / backGesture](backEvent) | - | full  | full | full | Ok |
 | [openExternalUrl](openExternalUrl) | full | full  | no | no | Ok |
-
+| [datePicker](datePicker) | full | full  | no | no | TODO |
 
 ### Plugins features
 
@@ -28,7 +28,6 @@ We also built a set of features we will release as plugins or merge into the cor
 
 | Feature              | iOs  | Android | BlackBerry10 | Tizen |
 | -------------------- | ---- | ------- | ------------ | ----- |
-| [datePicker](datePicker) | full | full  | no | no |
 | playVideo        | full | full | full | full |
 | getGeoloc            | no | no | full | full |
 | getDeviceInfo        | no | no | partial | partial |
@@ -44,5 +43,4 @@ Those features are just on the paper for now. We will implement them in the next
 * pageEvents (onPause, onResume, onShow, onDisconnect,  ...)
 * notification/messages between pages
 * photoGallery (fullscreen photo slideshow)
-
 
