@@ -10,7 +10,11 @@ Just keep in mind that Cobalt supports Android 2.2+ only.
 
 ### As a private library
 
-Copy / paste the JAR from `<cobalt>/distribution/Android` in the `libs` folder of your Android project and it's done!
+Unfortunately, we can't provide an easy-to-integrate private library yet as Android library projects can't be exported into a JAR with their resources and Cobalt rely on an external Android library project.
+
+[Source](https://developer.android.com/tools/projects/index.html#considerations)
+
+In a next dev session, we will emancipate Cobalt from this Android library project in order to provide a JAR.
 
 ### As a project library
 
