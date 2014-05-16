@@ -35,9 +35,6 @@ Here are the options available :
 
 With the format option, you can change the display format of the input. format function receive a string representing the date value with format `yyyy-mm-dd`. Return an other string to have a localized string on Android too.
 
-TODO TEST THIS
-
-
 Example : 
 
     cobalt.init({
@@ -54,6 +51,11 @@ Example :
         }
     });
 
+**placeholderStyles** : (iOS) a string containing placeholder default styles.
+
+default is `"width:100%; color:#AAA;"`. You may want to adjust color or line-height according to your input styles.
+
+
 
 ## Retrieving the value
 
@@ -64,5 +66,13 @@ If you changed the format function the value of the input does not match the rea
 You can use a function to get the real value like this : 
 
     cobalt.datePicker.val(myInput)
+
+This value is a JSON object like this one : 
+
+    {
+        day : 14,
+        month : 4,
+        year : 2016
+    }
 
 See working example in catalog app.
