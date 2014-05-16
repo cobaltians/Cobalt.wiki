@@ -6,7 +6,7 @@ see each features for details and usage
 
 | Feature              | iOs  | Android | BlackBerry10 | Tizen | **doc state** |
 | -------------------- | ---- | ------- | ------------ | ----- | ------------- |
-| [JSON event system](Introduction-to-Cobalt-Events)   | full | full | full | full | In Progress |
+| [JSON event system](Introduction-to-Cobalt-Events)   | full | full | full | full | Ok |
 | [Log](log)      | full | full | full | full | Ok |
 | [Navigation Push](navigation#push)      | full | full | full | full | Ok |
 | [Navigation Pop](navigation#pop)       | full | full | full | full | Ok |
