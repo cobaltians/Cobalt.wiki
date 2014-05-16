@@ -28,7 +28,7 @@ Welcome to the cobalt documentation !
 * Using a Cobalt view in a part of your native app
 * Customizing your hybrid views
   * [On Android](wiki/Customizing-your-hybrid-views-on-Android)
-  * [On iOS](Wiki/Customizing-your-hybrid-views-on-iOS)
+  * [On iOS](wiki/Customizing-your-hybrid-views-on-iOS)
 * Handle multiple Cobalt webviews on the same screen
 * ...
 
