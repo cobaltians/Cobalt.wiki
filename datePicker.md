@@ -43,10 +43,7 @@ Example :
             format:function(value){
                 //from yyyy-mm-dd to dd/mm/yyyy
                 var values=value.split('-');
-                if (values.length==3){
-                    return [values[2],values[1],values[0]].join('/')
-                }
-                return value
+                return (values.length==3) ? values.reverse().join('/') : value;
             }
         }
     });
@@ -61,18 +58,12 @@ default is `"width:100%; color:#AAA;"`. You may want to adjust color or line-hei
 
 If you didn't changed the format function, you can use the value as usual with myInput.value or your favorite framework $(myInput).val() function.
 
-If you changed the format function the value of the input does not match the real value anymore.
+If you changed the format function **the value of the input does not match the real value anymore**.
 
 You can use a function to get the real value like this : 
 
     cobalt.datePicker.val(myInput)
 
-This value is a JSON object like this one : 
-
-    {
-        day : 14,
-        month : 4,
-        year : 2016
-    }
+This value returns the standard `yyyy-mm-dd` formated string value.
 
 See working example in catalog app.
