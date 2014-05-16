@@ -20,7 +20,7 @@ see each features for details and usage
 | [Web Layers](webLayers)| full | full  | no | no | In Progress |
 | [backButton / backGesture](backEvent) | - | full  | full | full | Ok |
 | [openExternalUrl](openExternalUrl) | full | full  | no | no | Ok |
-| [datePicker](datePicker) | full | full  | no | no | TODO |
+| [datePicker](datePicker) | full | full  | no | no | Ok |
 
 ### Plugins features
 
@@ -43,4 +43,3 @@ Those features are just on the paper for now. We will implement them in the next
 * pageEvents (onPause, onResume, onShow, onDisconnect,  ...)
 * notification/messages between pages
 * photoGallery (fullscreen photo slideshow)
-
