@@ -2,7 +2,7 @@
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/newProject_ios.png?raw=true)  
 
-### Add Cobalt as a project Library
+### Add Cobalt using source files
 
 Once your project is created, import the Cobalt framework in your workspace too by cloning it from github.
 
@@ -11,6 +11,14 @@ Drag and drop the **cobalt/sources/iOS/Cobalt** folder in your new project's Fra
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import_Cobalt_IOS.png?raw=true)
 
 Do not tick the "copy items[...]" option if you are using an under-development version of Cobalt and want your Cobalt code within your Xcode project to be updated as you update Cobalt.
+
+### Add Cobalt as library
+
+Once your project is created, get the last release, unzip it and import it in your workspace.
+
+![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import-cobalt-as-library.png?raw=true)
+
+That's it.
 
 ###Adding a www folder
 
