@@ -10,7 +10,7 @@ Here is our (bold) roadmap
 | up to date documentation for ios                                    | in progress |  
 | up to date documentation for android                                | OK |  
 | code cleaning ios (memory leaks, dead code)                         | OK |  
-| code cleaning android (memory leaks, dead code)                     | in progress |  
+| code cleaning android (memory leaks, dead code)                     | OK |  
 | simplified communication between web/native for ios                 | OK |  
 | simplified communication between web/native for android             | OK | 
 | simplified communication between web/native for web                 | OK | 
