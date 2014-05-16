@@ -1,4 +1,4 @@
-### Creating an Android Project
+## Creating an Android Project
 
 We will not teach you how to create an Android project, Google does it better than us ;)
 
@@ -6,7 +6,9 @@ We will not teach you how to create an Android project, Google does it better th
 
 Just keep in mind that Cobalt supports Android 2.2+ only.
 
-### Adding Cobalt as a project library
+## Adding Cobalt 
+
+### As a project library
 
 Once your Android project is created, import the Cobalt project into your workspace:
 * Select **File > Import**.
@@ -22,9 +24,13 @@ At this time, Cobalt uses a third-party library for the **Pull-to-refresh** feat
 
 So, you have to import the Android-PullToRefresh library project `<android-pulltorefresh>/library/` into your workspace and add a reference to it in the Cobalt project.
 
-**Note:** there will be a JAR in `<cobalt>/distribution/Android` one day.
+### As a private library
 
-### Adding the Web resources folder
+Unfortunately, we can't provide an easy-to-integrate private library yet as Android library projects can't be exported into a JAR with their resources and Cobalt rely on a third-party Android library project [(Source)](https://developer.android.com/tools/projects/index.html#considerations).
+
+In a next dev session, we will emancipate Cobalt from this Android library project in order to provide a JAR.
+
+## Adding the Web resources folder
 
 This folder contains the Web side of your app: Web pages, styles, javascript libraries and so on. As it is an essential part of the app, we let you define your own folders hierarchy but keep in mind that all your **Web pages and the Cobalt configuration file must be at its root**!
 
@@ -33,13 +39,13 @@ By default, this folder is located at `<hello>/assets/www`, but you can override
 * Override the onCreate method and call `Cobalt.getInstance(this).setResourcePath("www/")`,
 * Update the `android:name` attribute of the `application` element of your `AndroidManifest.xml` file to match your Application class name.
 
-### Initializing the Web side
+## Initializing the Web side
 
-Once the Web resources folder is added to your project, it is time to make it yours.
+Once the Web resources folder is created and added to your project, it is time to make it yours.
 
 Jump to the [Web Setup](Web-Setup) page and come back later ;-).
 
-### Loading your first HTML page
+## Loading your first HTML page
 
 Welcome back! Now you have configured Cobalt and added your Web resources, you must create all your Activity classes referenced in the `cobalt.conf` file. 
 
@@ -72,3 +78,7 @@ For the activity started at app launch, you must add these lines in the `activit
         <action android:name="android.intent.action.MAIN" />
         <category android:name="android.intent.category.LAUNCHER" />
     </intent-filter>
+
+## Enabling logging
+
+If you want to enable logging, you just have to set `Cobalt.DEBUG` to `true` which is set to `false` by default. 

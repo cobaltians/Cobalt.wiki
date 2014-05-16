@@ -2,8 +2,8 @@
 
 First, create a **www** folder into a native project. See each OS tutorial to do that :
 
-* [Android Setup](wiki/Android-Setup)
-* [iOS Setup](wiki/iOS-Setup)
+* [Android Setup](Android-Setup)
+* [iOS Setup](iOS-Setup)
 
 ### Add the cobalt.conf file
 

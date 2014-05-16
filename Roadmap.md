@@ -6,17 +6,17 @@ Here is our (bold) roadmap
 
 | Task                                                                | State       |
 | ------------------------------------------------------------------- | ----------- |
-| up to date documentation for web                                    | in progress |  
+| up to date documentation for web                                    | OK |  
 | up to date documentation for ios                                    | in progress |  
-| up to date documentation for android                                | in progress |  
+| up to date documentation for android                                | OK |  
 | code cleaning ios (memory leaks, dead code)                         | OK |  
-| code cleaning android (memory leaks, dead code)                     | in progress |  
+| code cleaning android (memory leaks, dead code)                     | OK |  
 | simplified communication between web/native for ios                 | OK |  
-| simplified communication between web/native for android             | OK! | 
-| simplified communication between web/native for web                 | OK! | 
-| working and complete catalog for ios                                | OK! |  
-| working and complete catalog for android                            | OK! |
-| simplified and translated Catalog for ios/android                   | in progress | 
+| simplified communication between web/native for android             | OK | 
+| simplified communication between web/native for web                 | OK | 
+| working and complete catalog for ios                                | OK |  
+| working and complete catalog for android                            | OK |
+| simplified and translated Catalog for ios/android                   | OK | 
 
 ## 0.2.6 emancipation
 

@@ -5,8 +5,8 @@ Welcome to the cobalt documentation !
 
 ### Startup Guide
 
-* [Android Setup](wiki/Android-Setup) (Work in progress)
-* [iOS Setup](wiki/iOS-Setup) (Work in progress)
+* [Android Setup](wiki/Android-Setup)
+* [iOS Setup](wiki/iOS-Setup)
 * [Web initialization](wiki/Web-Setup)
 * [Debuging in the browser](Debuging in the browser)
  
@@ -24,6 +24,11 @@ Welcome to the cobalt documentation !
 
 ### Hybrid Views Guide
 
+* [Removing the top bar](wiki/Removing-the-top-bar)
+* Using a Cobalt view in a part of your native app
+* Customizing your hybrid views
+  * [On Android](wiki/Customizing-your-hybrid-views-on-Android)
+  * On iOS
 * Handle multiple Cobalt webviews on the same screen
 * ...
 

@@ -6,7 +6,7 @@ see each features for details and usage
 
 | Feature              | iOs  | Android | BlackBerry10 | Tizen | **doc state** |
 | -------------------- | ---- | ------- | ------------ | ----- | ------------- |
-| [JSON event system](Introduction-to-Cobalt-Events)   | full | full | full | full | Partial |
+| [JSON event system](Introduction-to-Cobalt-Events)   | full | full | full | full | Ok |
 | [Log](log)      | full | full | full | full | Ok |
 | [Navigation Push](navigation#push)      | full | full | full | full | Ok |
 | [Navigation Pop](navigation#pop)       | full | full | full | full | Ok |
@@ -17,10 +17,10 @@ see each features for details and usage
 | [Ajax](ajax)                 | full | full | fixed | full | Ok |
 | [Custom alerts](alerts)         | full | full | full | full | Ok |
 | [Toasts](toasts) | full | full | no | no | Ok |
-| [Web Layers](webLayers)| full | full  | no | no | Partial |
+| [Web Layers](webLayers)| full | full  | no | no | In Progress |
 | [backButton / backGesture](backEvent) | - | full  | full | full | Ok |
 | [openExternalUrl](openExternalUrl) | full | full  | no | no | Ok |
-
+| [datePicker](datePicker) | full | full  | no | no | Ok |
 
 ### Plugins features
 
@@ -28,7 +28,6 @@ We also built a set of features we will release as plugins or merge into the cor
 
 | Feature              | iOs  | Android | BlackBerry10 | Tizen |
 | -------------------- | ---- | ------- | ------------ | ----- |
-| [datePicker](datePicker) | full | full  | no | no |
 | playVideo        | full | full | full | full |
 | getGeoloc            | no | no | full | full |
 | getDeviceInfo        | no | no | partial | partial |
@@ -44,5 +43,3 @@ Those features are just on the paper for now. We will implement them in the next
 * pageEvents (onPause, onResume, onShow, onDisconnect,  ...)
 * notification/messages between pages
 * photoGallery (fullscreen photo slideshow)
-
-

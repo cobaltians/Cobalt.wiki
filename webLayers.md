@@ -66,15 +66,52 @@ Example :
 
 webLayers events are not sent to the parent page. They are catched in another fragment/controller. You should create your own and inherit from cobalt to catch them.
 
-Be ready cause that's a bit messy...
-
 ### on Android
 
-TODO handling and sending events
+By default, you are only able to show / dismiss a Web layer and get back data.
+
+If you want to catch events form this webLayer or send some, you will have to implement your own Web layer fragment inheriting from `CobaltWebLayerFragment`. But keep calm, it works exactly like a `CobaltFragment`, so you will not be disoriented ;-).
+
+Then, you must override the `getWebLayerFragment` method of the `CobaltFragment` hosting the Web page which will show the Web layer, and return a new instance of your new Web layer fragment. So that the fragment used as the webLayer is your own, and not the default cobalt one.
+
+    @Override
+    protected CobaltWebLayerFragment getWebLayerFragment() {
+        return new MyWebLayerFragment();
+    }
+
+Catching and sending event to this fragment then works the same as usual.
 
 ### on iOS
 
-TODO handling and sending events
+#### catching events
+
+webLayers events are sent directly to the controller that host the webLayer and the page below. Catch them in `onUnhandledEvent` as usual.
+
+#### sending events
+
+If you want to send an event to the webLayer, you will have to use the **sendEventToWebLayer** method witch works exactly the same as **sendEvent**. (see [doc](Sending-events#sending-events-from-ios-to-the-web))
+
+Example :
+
+    NSDictionary *data = @{@"myKey" : @"my value of this key", @"mySecondKey" : @2};
+    [self sendEventToWebLayer:@"myEventToTheWebLayer" withData:data andCallback:@"myCallbackFromTheWebLayer"];
+
+
+There is also a **sendCallbackToWebLayer** counterpart for **sendCallback**, if you want to reply to an event sent from a webLayer.
+
+Example :
+
+	- (BOOL)onUnhandledEvent:(NSString *)event withData:(NSDictionary *)data andCallback:(NSString *)callback
+	{
+	    if ([event isEqualToString:@"webLayerAskingForSomething"]) {
+	        //sending back some data to the webLayer
+	        NSDictionary *data = @{@"myKey" : @"my value of this key", @"mySecondKey" : @2};
+	        [self sendCallbackToWebLayer:callback withData:data];
+
+	        return YES;
+	    }
+	    return NO;
+	}
 
 
 ## Under the hood

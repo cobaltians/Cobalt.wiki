@@ -160,11 +160,10 @@ This example shows how to catch an event an call its callback :
     - (BOOL)onUnhandledEvent:(NSString *)event withData:(NSDictionary *)data andCallback:(NSString *)callback
     {
         if ([event isEqualToString:@"doSomething"]) {
-             //Do something 
-            if (callback && callback.length > 0) {
-                //send in callback the data for make an echo
-                [self sendCallback:@"callback" withData:data];
-            }
+            //Do something ...
+            //sending back some data to the web
+            NSDictionary *data = @{@"myKey" : @"my value of this key", @"mySecondKey" : @2};
+            [self sendCallback:@callback withData:data];
             return YES;
         }
         return NO;
