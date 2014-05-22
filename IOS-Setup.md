@@ -16,7 +16,7 @@ Do not tick the "copy items[...]" option if you are using an under-development v
 
 ### As library
 
-Once your project is created, get the last release, unzip it and import it in your workspace.
+Once your project is created, get the last release, import the `distribution/iOS/Cobalt` folder into your workspace frameworks.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import-cobalt-as-library.png?raw=true)
 
