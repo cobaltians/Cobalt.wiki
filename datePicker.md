@@ -28,7 +28,7 @@ Here are the options available :
         texts:{
             validate : "Ok",
             cancel : "Cancel",
-            delete : "Clear"
+            clear : "Clear"
         },
 
 **format** : (Android) On iOs the date value is formatted by the device language. On Android you may want to have a pretty input value as well. Default value is formated this way : `yyyy-mm-dd`
