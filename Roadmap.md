@@ -3,13 +3,13 @@ Here is our (bold) roadmap
 Current stable release is 0.2.5.
 
 
-## 0.2.6 emancipation (this summer)
+## 0.2.6 emancipation
 
 * plugin system with example
 * no more external libs for core functionnalities (toast/pull to refresh)
 * no more $ dependency in web code
 
-## 0.2.7 plugins (september)
+## 0.2.7 plugins
 
 * page events
 * videoPlayer plugin
