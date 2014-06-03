@@ -5,6 +5,8 @@ Current stable release is 0.2.5.
 
 ## 0.2.6 emancipation
 
+-> this summer
+
 * plugin system with example
 * no more external libs for core functionnalities (toast/pull to refresh)
 * no more $ dependency in web code
