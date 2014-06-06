@@ -15,8 +15,8 @@ Current stable release is 0.2.5.
 
 * page events
 * videoPlayer plugin
-* galery pluggin
-* photoPicker pluggins
+* galery plugin
+* photoPicker plugin
 * Geoloc plugin
 * Device Info plugin
 
