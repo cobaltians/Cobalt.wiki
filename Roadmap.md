@@ -7,7 +7,7 @@ Current stable release is 0.2.5.
 
 -> this summer
 
-* plugin system with example
+* plugin system with example (géoloc)
 * no more external libs for core functionnalities (toast/pull to refresh)
 * no more $ dependency in web code
 
@@ -15,9 +15,8 @@ Current stable release is 0.2.5.
 
 * page events
 * videoPlayer plugin
-* galery plugin
+* slideshow plugin
 * photoPicker plugin
-* Geoloc plugin
 * Device Info plugin
 
 
