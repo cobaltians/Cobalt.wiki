@@ -22,11 +22,11 @@ Then, add a reference to the Cobalt library project in your Android project by f
 
 At this time, Cobalt uses a third-party library for the **Pull-to-refresh** feature: [Android-PullToRefresh](https://github.com/chrisbanes/Android-PullToRefresh) by [Chris Banes](https://github.com/chrisbanes).
 
-So, you have to import the Android-PullToRefresh library project `<android-pulltorefresh>/library/` into your workspace and add a reference to it in the Cobalt project.
+So, you have to import the Android-PullToRefresh library project `<android-pulltorefresh>/library/` into your workspace and add a reference in the Cobalt project.
 
 ### As a private library
 
-Unfortunately, we can't provide an easy-to-integrate private library yet as Android library projects can't be exported into a JAR with their resources and Cobalt rely on a third-party Android library project [(Source)](https://developer.android.com/tools/projects/index.html#considerations).
+Unfortunately, we can't provide an easy-to-integrate private library yet as Android library projects can't be exported into a JAR with their resources and Cobalt relies on a third-party Android library project [(Source)](https://developer.android.com/tools/projects/index.html#considerations).
 
 In a next dev session, we will emancipate Cobalt from this Android library project in order to provide a JAR.
 
@@ -47,7 +47,7 @@ Jump to the [Web Setup](Web-Setup) page and come back later ;-).
 
 ## Loading your first HTML page
 
-Welcome back! Now you have configured Cobalt and added your Web resources, you must create all your Activity classes referenced in the `cobalt.conf` file. 
+Welcome back! Now that you have configured Cobalt and added your Web resources, you have to create all your Activity classes referenced in the `cobalt.conf` file. 
 
 For each activity meant to be hybrid:
 * Inherit it from `CobaltActivity`, 
