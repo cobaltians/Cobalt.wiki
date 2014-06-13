@@ -1,4 +1,4 @@
-This page describe how to send events from the web side to the native side and from the differents native sides to the web side.
+This page describes how to send events from the web side to the native side and from the differents native sides to the web side.
 
 * [Introduction to Cobalt Events](Introduction-to-Cobalt-Events)
 * [receiving events from the other side](Receiving-events)
@@ -10,11 +10,11 @@ This page describe how to send events from the web side to the native side and f
 
 you can send an Event to the native side using this function.
 
-_**name**_ : this is the name of the event. use it on the native side to catch him.
+_**name**_ : this is the name of the event. Use it on the native side to catch it.
 
-_**data**_ (optionnal) : Some JSON object to send. For example : { value :"toto"}
+_**data**_ (optional) : Some JSON object to send. For example : { value :"toto"}
 
-_**callback**_ (optionnal) : A javascript function that will be called once the task have been done on the other side. It can be a javascript function or a function name that will be evaluated later.
+_**callback**_ (optional) : A javascript function that will be called once the task has been done on the other side. It can be a javascript function or a function name that will be evaluated later.
 
 Examples :
 
@@ -39,7 +39,7 @@ Examples :
 
 you can send an Event to the web side using this function.
 
-_**name**_ : this is the name of the event. use it on the web side to catch him.
+_**name**_ : this is the name of the event. Use it on the web side to catch him.
 
 _**data**_ (can be null) : Some JSON object to send. For example : { "key" : "value"}
 
@@ -76,7 +76,7 @@ For Example :
 
 you can send an Event to the web side using this function.
 
-_**name**_ : this is the name of the event. use it on the web side to catch him.
+_**name**_ : this is the name of the event. Use it on the web side to catch him.
 
 _**data**_ (can be null) : Some JSON object to send. For example : { "key" : "value"}
 
@@ -120,13 +120,13 @@ If native sends this to the web :
 
     { type : "event", name : "doSomething", data : { myParam : 21154 } , callback :"taskFinished"}
 
-When the web has finished and the user called sendCallabck, the web is answering with this :
+When the web has finished and the user called sendCallabck, the web answers with this :
 
     { type : "callback", callback : "taskFinished", data : { myResult : 42 } }
 
-It works exactly the same in the other way (from web to native)
+It works exactly the same in the other way (from web to native).
 
 ### When using real functions as callback 
 
-The web side is storing thoses functions in memory and send an identifier to the other side.
-When receiving this identifier in a callback, it automatically calls the function in memory
+The web side stores thoses functions in memory and sends an identifier to the other side.
+When receiving this identifier in a callback, it automatically calls the function in memory.
