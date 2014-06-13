@@ -1,6 +1,6 @@
 cobalt.init is the only mandatory function you will need to call to create a cobalt app.
 
-It should be executed as soon as the dom is ready. Every cobalt function called before the cobalt.init won't work.
+It should be executed as soon as the dom is ready. All cobalt functions called before the cobalt.init won't work.
 
 See the [web setup](Web-Setup) page for where to call it.
 
