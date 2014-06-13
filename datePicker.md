@@ -58,7 +58,7 @@ default is `"width:100%; color:#AAA;"`. You may want to adjust color or line-hei
 
 If you didn't change the format function, you can use the value as usual with myInput.value or your favorite framework $(myInput).val() function.
 
-If you change the format function **the value of the input will not match the real value anymore**.
+If you change the format function, **the value of the input will not match the real value anymore**.
 
 You can use a function to get the real value like this : 
 
