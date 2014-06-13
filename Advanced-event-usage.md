@@ -4,7 +4,7 @@ Previous pages described how to use basic events.
 * [Sending events to the other side](Sending-events)
 * [receiving events from the other side](Receiving-events)
 
-If you want to go further and create your own JSON message structure you will have to use advanced functions.
+If you want to go further and create your own JSON message structure, you will have to use advanced functions.
 
 
 ## advanced event functions on the web side
