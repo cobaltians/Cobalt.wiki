@@ -7,7 +7,7 @@ Current stable release is 0.2.5.
 
 -> this summer
 
-* plugin system with example (géoloc)
+* plugin system with example (geoloc)
 * no more external libs for core functionnalities (toast/pull to refresh)
 * no more $ dependency in web code
 
