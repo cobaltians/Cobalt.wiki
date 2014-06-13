@@ -1,4 +1,4 @@
-datePicker is the ability to use **<input type="date" ... />** in your web pages and have a native date picker.
+datePicker is the ability to use **`<input type="date" ... />`** in your web pages and have a native date picker.
 
 On iOs this feature works well without any changes but the placeholder text of the input is never shown. On Android the input appears as a basic text input before kitkat, and we experienced crashs on kitkat.
 
