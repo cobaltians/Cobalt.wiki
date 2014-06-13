@@ -6,9 +6,9 @@
 
 ### Using source files
 
-Once your project is created, import the Cobalt framework in your workspace too by cloning it from github.
+Once your project is created, import the Cobalt framework in your workspace too by cloning it from Github.
 
-Drag and drop the **cobalt/sources/iOS/Cobalt** folder in your new project's Frameworks folder.
+Drag and drop the **cobalt/sources/iOS/Cobalt** folder in your new project Frameworks folder.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import_Cobalt_IOS.png?raw=true)
 
@@ -16,7 +16,7 @@ Do not tick the "copy items[...]" option if you are using an under-development v
 
 ### As library
 
-Once your project is created, get the last release, import the `distribution/iOS/Cobalt` folder into your workspace frameworks.
+Once your project is created, get the last release, then import the `distribution/iOS/Cobalt` folder into your workspace frameworks.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import-cobalt-as-library.png?raw=true)
 
@@ -30,11 +30,11 @@ Let's start by creating a www folder in your app directory and add it to the pro
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import_www_IOS.png?raw=true)
 
-Notice that we ticked folder reference to keep files organisation within the bundle file. Do not tick "copy items[...]" option if you want the content to be automatically updated. The created group will appear in blue in Xcode Project Navigator
+Notice that we have ticked folder reference to keep files organisation within the bundle file. Do not tick "copy items[...]" option if you want the content to be automatically updated. The created group will appear in blue in Xcode Project Navigator
 
 ## Initialise the web side
 
-Once the www folder is linked to the projet, it is time to make it yours, and initialise cobalt on the web side.
+Once the www folder is linked to the projet, it is time to make it yours and initialise cobalt on the web side.
 
 Jump to the [Web Setup](Web-Setup) page to do this. Don't forget to come back ;)
 
@@ -79,7 +79,7 @@ Then you need to implement methods required by the CobaltDelegate protocol in th
 
 ### Load the page you want in the didFinishLaunchingWithOptions method
 
-Finally, you have to declare your web folder's location, and load your ViewController from the AppDelegate:
+Finally, you have to declare your web folder location and load your ViewController from the AppDelegate:
 
 ```
 #import "Cobalt.h"
