@@ -1,12 +1,12 @@
 cobalt.init is the only mandatory function you will need to call to create a cobalt app.
 
-It should be executed as soon as the dom is ready. All cobalt functions called before the cobalt.init won't work.
+It should be executed as soon as the dom is ready. Not all cobalt functions called before the cobalt.init will work.
 
 See the [web setup](Web-Setup) page for where to call it.
 
 ### _**cobalt.init(options)**_
 
-**options** is an optional key/value javascript object where every key is optionnal. That's why it is called "options". great.
+**options** is an optional key/value javascript object where every key is optional. That's why it is called "options". great.
 
 Here is what you can add into **options** :
 
@@ -16,7 +16,7 @@ _**events**_ : A key/value javascript object to set a first set of handlers to c
 
 _**debugInBrowser**_ : Boolean to disable native calls and log everything in the web console instead. Use this to debug your app in the browser and don't forget it when you deploy on a device ;). Default is false. More about [browser debuging](Debuging-in-the-browser)
 
-_**debugInDiv**_ : Boolean to add a cobalt log div at the end of the body. This div will contains every exchanges between the web and the native. It can be useful in very extreme debugging cases. We hope you won't need this often.
+_**debugInDiv**_ : Boolean to add a cobalt log div at the end of the body. This div will contain every exchange between the web and the native. It can be useful in very extreme debugging cases. We hope you won't need this often.
 
 Example :
 
