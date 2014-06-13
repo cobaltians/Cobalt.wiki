@@ -1,6 +1,6 @@
-We think Pull-To-Refresh is now accepted as a common tool to refresh content. Sure, there has been fighting about whether pull-to-refresh should be accepted on Android or not. But it's over now, it's time to refresh, and accept it.
+We think Pull-To-Refresh is now accepted as a common tool to refresh content. Sure, there has been fights about whether pull-to-refresh should be accepted on Android or not. But it's over now, it's time to refresh, and accept it.
 
-Cobalt provide an easy way to enable pull-to-refresh on your webviews. The gesture and the pull-to-refresh small header is done on the native side so it is smooth as you like, it is prepackaged and it can be customized.
+Cobalt provides an easy way to enable pull-to-refresh on your webviews. The gesture and the pull-to-refresh small header is done on the native side so it is smooth as you like, it is prepackaged and it can be customized.
 
 ## Enable Pull-to-Refresh in cobalt.conf
 
@@ -16,16 +16,16 @@ Here is an example :
     	}
     }
 
-For more details on cobalt.conf, read the [navigation](navigation) doc
+For more details on cobalt.conf, read the [navigation](navigation) doc.
 
 ## Handle the event on the web side
 
-Once you enabled the pull-to-refresh in the config file, the webview will receive an event when the user pulls the webview.
+Once you enable the pull-to-refresh in the config file, the webview will receive an event when the user pulls the webview.
 
 You will have to :
-* catch this event
-* refresh your content (call a webservice or anything)
-* call the event callback to release
+* catch this event,
+* refresh your content (call a webservice or anything),
+* call the event callback to release.
 
 If you don't do this last step, the pull-to-refresh control will stay deployed, with the "refreshing..." text.
 
@@ -44,20 +44,20 @@ Here is how you do that, in javascript :
 
 If your app is calling a webservice to refresh its content, be sure to send the callback only when it's over. It will feel more natural for your user, they will see the loading message and be happy to have feedback when it's done.
 
-that's all ! If you are satisfied with the default pull-to-refresh we implemented you can jump to the next functionality of your app.
+that's all ! If you are satisfied with the default pull-to-refresh we implemented, you can jump to the next functionality of your app.
 
 Check the HelloWorld in the sample directory for a working example.
 
 ## Customize the Pull-To-Refresh header view
 
-The small native view that show 'pull to refresh' and then 'release to refresh' and then 'refreshing' can be customized on iOS, Android and BlackBerry10.
+The small native view that shows 'pull to refresh' and then 'release to refresh' and then 'refreshing' can be customized on iOS, Android and BlackBerry10.
 
 You can see example of this in the Cobalt Catalog app in the samples directory.
 
 
 ## not available on Tizen :(
 
-On Tizen we didn't take the time to code this. You can add a refresh button and send the "pullToRefresh" event to the web when the user clicks on it.
+On Tizen, we didn't take the time to code this. You can add a refresh button and send the "pullToRefresh" event to the web when the user clicks on it.
 
 If you decide to build it, we would be glad to add it to the core of Cobalt and will send you lots of love !
 
