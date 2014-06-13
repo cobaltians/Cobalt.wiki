@@ -1,8 +1,8 @@
-An exhanstive list of Cobalt features.
+An exhaustive list of Cobalt features.
 
 ### Core features
 
-see each features for details and usage
+see each feature for details and usage.
 
 | Feature              | iOs  | Android | BlackBerry10 | Tizen | **doc state** |
 | -------------------- | ---- | ------- | ------------ | ----- | ------------- |
@@ -24,7 +24,7 @@ see each features for details and usage
 
 ### Plugins features
 
-We also built a set of features we will release as plugins or merge into the core quite soon
+We have also built a set of features we will release as plugins or merge into the core quite soon.
 
 | Feature              | iOs  | Android | BlackBerry10 | Tizen |
 | -------------------- | ---- | ------- | ------------ | ----- |
