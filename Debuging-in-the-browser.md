@@ -17,7 +17,7 @@ Add this magic in cobalt.init :
 
 Everything you send to the native side will now be logged in the javascript console.
 
-**Don't forget to set back this boolean to false when testing on the device!** I written this in bold but I'm sure you will ;)
+**Don't forget to set back this boolean to false when testing on the device!** I have written this in bold but I'm sure you will ;)
 
 ### Test an event handler
 
@@ -41,10 +41,10 @@ Here it is :)
 
 ### Some things won't work
 
-All the navigation is disabled in debugInBrowser mode. Maybe we will add a href change to allow faster debugging. Before that you will have to open the html page yourself when you call cobalt.navigate("push","foo.html") or cobalt.webLayer("show","bar.html")
+All the navigation is disabled in debugInBrowser mode. Maybe we will add a href change to allow faster debugging. Before that, you will have to open the html page yourself when you call cobalt.navigate("push","foo.html") or cobalt.webLayer("show","bar.html").
 
 Toasts will be logged instead. Alerts won't be shown at all but you will see options sent in the console.
 
-Don't event dream of a pullToRefresh web fallback for debugInBrowser mode, our goal is the device, not websites. :)
+Don't even dream of a pullToRefresh web fallback for debugInBrowser mode! Our goal is the device, not websites. :)
 
 More debug boolean in [cobalt.init](cobalt.init).
