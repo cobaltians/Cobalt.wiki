@@ -1,8 +1,8 @@
 datePicker is the ability to use **`<input type="date" ... />`** in your web pages and have a native date picker.
 
-On iOs this feature works well without any changes but the placeholder text of the input is never shown. On Android the input appears as a basic text input before kitkat, and we experienced crashs on kitkat.
+On iOS, this feature works well without any change but the placeholder text of the input is never shown. On Android, the input appears as a basic text input before kitkat, and we experienced crashs on kitkat.
 
-We fixed this all.
+We have fixed this all.
 
 ## How to use in your HTML page ?
 
@@ -10,7 +10,7 @@ Simply add an input type=date in your web page. Cobalt will automatically grab t
 
 ## Options
 
-There is some datePicker options. Add them in the cobalt.init call :
+There are some datePicker options. Add them in the cobalt.init call :
 
     cobalt.init({
         debug:true,
@@ -31,9 +31,9 @@ Here are the options available :
             clear : "Clear"
         },
 
-**format** : (Android) On iOs the date value is formatted by the device language. On Android you may want to have a pretty input value as well. Default value is formated this way : `yyyy-mm-dd`
+**format** : (Android) On iOS, the date value is formatted by the device language. On Android, you may want to have a pretty input value as well. Default value is formatted this way : `yyyy-mm-dd`
 
-With the format option, you can change the display format of the input. format function receive a string representing the date value with format `yyyy-mm-dd`. Return an other string to have a localized string on Android too.
+With the format option, you can change the display format of the input. format function receives a string representing the date value with format `yyyy-mm-dd`. Return an other string to have a localized string on Android too.
 
 Example : 
 
@@ -58,12 +58,12 @@ default is `"width:100%; color:#AAA;"`. You may want to adjust color or line-hei
 
 If you didn't change the format function, you can use the value as usual with myInput.value or your favorite framework $(myInput).val() function.
 
-If you changed the format function **the value of the input does not match the real value anymore**.
+If you change the format function **the value of the input will not match the real value anymore**.
 
 You can use a function to get the real value like this : 
 
     cobalt.datePicker.val(myInput)
 
-This value returns the standard `yyyy-mm-dd` formated string value.
+This value returns the standard `yyyy-mm-dd` formatted string value.
 
 See working example in catalog app.
