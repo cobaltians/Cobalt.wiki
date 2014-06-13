@@ -1,18 +1,18 @@
-On some platform and devices, a back button allow you to go to the previous page.
+On some platforms and devices, a back button allows you to go to the previous page.
 
-Android is the most popular but there is also a "swipe back" gesture on BlackBerry 10 and a back button on Tizen. In fact, iOs is the exception.
+Android is the most popular but there is also a "swipe back" gesture on BlackBerry 10 and a back button on Tizen. In fact, iOS is the exception.
 
-Anyway, sometimes you will need to : 
+Anyway, sometimes, you will need to : 
 
 * **disable this back button**, 
 * ask the user before quitting an app,
 * allow usage on a condition.
 
-We provided an event and a callback system to handle this.
+We provide an event and a callback system to handle this.
 
 ## onBackButtonPressed
 
-To know when the back button is pressed (or when the blackberry10 swipe back gesture is done) you will have to catch the onBackButtonPressed event 
+To know when the back button is pressed (or when the blackberry10 swipe back gesture is done), you will have to catch the onBackButtonPressed event.
 
 	cobalt.init({
 	    debug : true,
@@ -27,7 +27,7 @@ To know when the back button is pressed (or when the blackberry10 swipe back ges
 
 Notice the callback call. **To allow or disable the native back button action, you will have to reply true or false to the native side.**
 
-If you don't catch the "onBackButtonPressed" event, Cobalt is catching it for you and allow the back action.
+If you don't catch the "onBackButtonPressed" event, Cobalt catches it for you and allows the back action.
 
 ### Ask before quit example
 
