@@ -13,7 +13,7 @@ example
 
 ## Not available on Tizen and Blackberry
 
-On Tizen and BlackBerry10 we didn't take the time to code this. You can still catch the message sent by the web yourself ( see "Under the hood" section for message JSON ).
+On Tizen and BlackBerry10, we didn't take the time to code this. You can still catch the message sent by the web yourself ( see "Under the hood" section for message JSON ).
 
 If you decide to code it, we would be glad to add it to the core of Cobalt and will send you lots of love !
 
