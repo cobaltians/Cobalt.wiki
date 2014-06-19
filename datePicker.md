@@ -67,3 +67,13 @@ You can use a function to get the real value like this :
 This value returns the standard `yyyy-mm-dd` formatted string value.
 
 See working example in catalog app.
+
+
+## dynamic content
+
+If your web form is added after the HTML page loaded, the date input won't be found at Cobalt startup. So you will have to init the datePicker by hand, after you inserted it into the body.
+
+To enhance a date input after page load, use :
+
+    cobalt.datePicker.init();
+
