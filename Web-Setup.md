@@ -26,7 +26,7 @@ cobalt.conf must be in your www root.
 
 Organize your sources the way you want. If you need some examples, check out the [cobalt/samples](https://github.com/cobaltians/cobalt/tree/0.3/samples) folder. Just keep in mind that each page is a html file and use localStorage to keep a context between them.
 
-All your html pages will have to load the the cobalt.js file corresponding to your current OS.
+All your html pages will have to load the cobalt.js file corresponding to your current OS.
 
 * **Download the cobalt production files from [cobalt/distribution/web](https://github.com/cobaltians/cobalt/tree/0.3/distribution/web)**
 
@@ -71,6 +71,6 @@ See [cobalt.init](cobalt.init) for documentation, or copy/paste the code below
     </html>
 
 
-If you correctly installed the javascript files at the good place it should work. If you have troubles, refers to the HelloWorld or Catalog apps in the samples directory. Or take a look again at the [cobalt.init](cobalt.init) page.
+If you have correctly installed the javascript files at the good place, it should work. If you have troubles, refer to the HelloWorld or Catalog apps in the samples directory or take a look again at the [cobalt.init](cobalt.init) page.
 
-In this example we used Zepto.js to know when DOM is loaded, you can use your own lib. Cobalt is only $()-dépendant for some extreme debugging options you probably won't need (debugInDiv).
+In this example, we used Zepto.js to know when DOM is loaded. You can use your own lib. Cobalt is only $()-dependant for some extreme debugging options you probably won't need (debugInDiv).
