@@ -42,7 +42,7 @@ Here is how you do that, in javascript :
 	    }
 	});
 
-If your app is calling a webservice to refresh its content, be sure to send the callback only when it's over. It will feel more natural for your user, they will see the loading message and be happy to have feedback when it's done.
+If your app calls a webservice to refresh its content, be sure to send the callback only once it's over. It will seem more natural for your users. They will see the loading message and be happy to have a feedback when it's done.
 
 that's all ! If you are satisfied with the default pull-to-refresh we implemented, you can jump to the next functionality of your app.
 
@@ -57,7 +57,7 @@ You can see example of this in the Cobalt Catalog app in the samples directory.
 
 ## not available on Tizen :(
 
-On Tizen, we didn't take the time to code this. You can add a refresh button and send the "pullToRefresh" event to the web when the user clicks on it.
+On Tizen, we haven't take the time yet to code this. You can add a refresh button and send the "pullToRefresh" event to the web when the user clicks on it.
 
 If you decide to build it, we would be glad to add it to the core of Cobalt and will send you lots of love !
 
