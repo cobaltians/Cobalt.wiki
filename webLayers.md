@@ -1,6 +1,6 @@
 webLayers are a convenient way of showing content behind content. It's another webview placed over the first one, with a transparent background.
 
-You can use this to change a setting, add a comment, display tutorials... Having another webview for this simplify a lot your html/css design.
+You can use this to change a setting, add a comment, display tutorials... Having another webview for this simplifies a lot your html/css design.
 
 ## Using webLayer on the Web side
 
@@ -44,7 +44,7 @@ in the webLayer page itself :
 ### be warned when a webLayer is closed
 
 An event "onWebLayerDismissed" is fired on the page that was below the webLayer when a webLayer is dismissed.
-This event receive two args :
+This event receives two args :
 * **page** : the filename that was loaded into the webLayer. "myLayer.html" for example.
 * **data** : the data object that was set when calling _cobalt.webLayer('dismiss',data)_ in the webLayer.
 
@@ -79,7 +79,7 @@ Then, you must override the `getWebLayerFragment` method of the `CobaltFragment`
         return new MyWebLayerFragment();
     }
 
-Catching and sending event to this fragment then works the same as usual.
+Catch and send event to this fragment then work the same as usual.
 
 ### on iOS
 
@@ -89,7 +89,7 @@ webLayers events are sent directly to the controller that host the webLayer and 
 
 #### sending events
 
-If you want to send an event to the webLayer, you will have to use the **sendEventToWebLayer** method witch works exactly the same as **sendEvent**. (see [doc](Sending-events#sending-events-from-ios-to-the-web))
+If you want to send an event to the webLayer, you will have to use the **sendEventToWebLayer** method which works exactly the same as **sendEvent**. (see [doc](Sending-events#sending-events-from-ios-to-the-web))
 
 Example :
 
