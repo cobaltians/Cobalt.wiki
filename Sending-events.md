@@ -39,7 +39,7 @@ Examples :
 
 you can send an Event to the web side using this function.
 
-_**name**_ : this is the name of the event. Use it on the web side to catch him.
+_**name**_ : this is the name of the event. Use it on the web side to catch it.
 
 _**data**_ (can be null) : Some JSON object to send. For example : { "key" : "value"}
 
@@ -76,7 +76,7 @@ For Example :
 
 you can send an Event to the web side using this function.
 
-_**name**_ : this is the name of the event. Use it on the web side to catch him.
+_**name**_ : this is the name of the event. Use it on the web side to catch it.
 
 _**data**_ (can be null) : Some JSON object to send. For example : { "key" : "value"}
 
@@ -120,13 +120,13 @@ If native sends this to the web :
 
     { type : "event", name : "doSomething", data : { myParam : 21154 } , callback :"taskFinished"}
 
-When the web has finished and the user called sendCallabck, the web answers with this :
+When the web has finished and the user calls sendCallback, the web answers with this :
 
     { type : "callback", callback : "taskFinished", data : { myResult : 42 } }
 
 It works exactly the same in the other way (from web to native).
 
-### When using real functions as callback 
+### When using real functions as callback
 
-The web side stores thoses functions in memory and sends an identifier to the other side.
+The web side stores those functions in memory and sends an identifier to the other side.
 When receiving this identifier in a callback, it automatically calls the function in memory.
