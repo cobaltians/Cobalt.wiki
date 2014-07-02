@@ -6,7 +6,7 @@ This page describes how to receive events from the web side or from the native s
 
 ## Receiving Events on the web side
 
-There is two ways to receive events on the web side :
+There are two ways to receive events on the web side :
 
 * during the cobalt init step, with the [cobalt.init](cobalt.init) function,
 * by attaching an event handler after it, whenever you like.
@@ -15,10 +15,10 @@ There is two ways to receive events on the web side :
 
 When calling cobalt.init, you can add the _events_ option to automatically bind multiple events handlers.
 
-_**options.events**_ is a key/value object where each key is the event name and each value should be the function to call when the event is received. this function takes two arguments : _data_ and _callback_
+_**options.events**_ is a key/value object where each key is the event name and each value should be the function to call when the event is received. This function takes two arguments : _data_ and _callback_
 
-* _data_ is a JSON object of the data sent by the native side. it can be undefined.
-* _callback_ is representing the native callback that should be called. it can be undefined too.
+* _data_ is a JSON object of the data sent by the native side. It can be undefined.
+* _callback_ is representing the native callback that should be called. It can be undefined too.
 
 This example adds a handler to the "sayHello" event, and display the value sent in data :
 
@@ -51,14 +51,14 @@ This other example sends a result back to the native side when the event "multip
 
 ### _**cobalt.addEventListener(eventName,handlerFunction)**_
 
-you can send attach an event handler to receive events sent by the native side with this function.
+You can attach an event handler to receive events sent by the native side with this function.
 
 _**eventName**_ : this is the name of the event used to send the event on the native side.
 
-_**handlerFunction**_ : A javascript function that will be called each time the event is received. It takes two arguments : _data_ and _callback_
+_**handlerFunction**_ : This is a javascript function that will be called each time the event is received. It takes two arguments : _data_ and _callback_
 
-* _data_ is a JSON object of the data sent by the native side. it can be undefined.
-* _callback_ is representing the native callback that should be called. it can be undefined too.
+* _data_ is a JSON object of the data sent by the native side. It can be undefined.
+* _callback_ is representing the native callback that should be called. It can be undefined too.
 
 To call back the callback, use _**cobalt.sendCallback(callback)**_ with the received callback.
 
@@ -234,7 +234,7 @@ Example :
 
 ### sending a callback
 
-When the web asks you to do something and call a callback when it's over, you will have to use this function.
+When the web asks you to do something and call a callback once it's over, you will have to use this function.
 
 #### _**CobaltFragment.sendCallback(String callback, JSONObject data)**_
 
