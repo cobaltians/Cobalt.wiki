@@ -9,7 +9,7 @@ Locate the viewDidLoad function of the view controller and add the following lin
 [self.navigationController setNavigationBarHidden:YES];
 ```
 
-in order to make it look like something like that
+in order to make it looks like something like that
 
 ```
 - (void)viewDidLoad
