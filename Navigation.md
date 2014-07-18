@@ -17,7 +17,7 @@ This function allows you to do different kind of navigation actions.
 ### push
 
 With this action, cobalt will push the page you want. On Android, a new Activity is started. 
-On iOS, the new view slide-in from the right of the screen.
+On iOS, the new view slides-in from the right of the screen.
 
 ### pop
 
