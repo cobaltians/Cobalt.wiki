@@ -32,7 +32,7 @@ In a next dev session, we will emancipate Cobalt from this Android library proje
 
 ## Adding the Web resources folder
 
-This folder contains the Web side of your app: Web pages, styles, javascript libraries and so on. As it is an essential part of the app, we let you define your own folders hierarchy but keep in mind that all your **Web pages and the Cobalt configuration file must be at its root**!
+This folder contains the Web side of your app: Web pages, styles, javascript libraries and so on. 
 
 By default, this folder is located at `<hello>/assets/www`, but you can override its path this way:
 * Create an Application class inheriting from android.app.Application,
