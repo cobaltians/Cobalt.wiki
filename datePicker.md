@@ -1,6 +1,6 @@
 datePicker is the ability to use **`<input type="date" ... />`** in your web pages and have a native date picker.
 
-On iOS, this feature works well without any change but the placeholder text of the input is never shown. On Android, the input appears as a basic text input before kitkat, and we experienced crashs on kitkat.
+On iOS, this feature works well without any change but the placeholder text of the input is never shown. On Android, the input appears as a basic text input before kitkat, and we have already experienced crashs on kitkat.
 
 We have fixed this all.
 
