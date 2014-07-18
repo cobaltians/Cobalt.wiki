@@ -24,7 +24,7 @@ That's it.
 
 ## Adding a www folder
 
-This folder contains the web part of the application : web pages, styles, javascript libraries. As it is an essential part of the application, we let you define your own folders hierarchy.
+This folder contains the web part of the application : web pages, styles, javascript libraries.
 
 Let's start by creating a www folder in your app directory and add it to the project by drag & drop.
 
