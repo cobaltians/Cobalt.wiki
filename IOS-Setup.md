@@ -104,7 +104,7 @@ By default index.html should be loaded if you don't specify any page.
 
 ## Enable debug
 
-Add the following in your project prefix file in order to activate Cobalt logs
+Add the following line in your project prefix file in order to activate Cobalt logs
 
 ```
 #define DEBUG_COBALT    1
