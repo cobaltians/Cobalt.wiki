@@ -37,7 +37,7 @@ When a _cobalt.navigate('dismiss')_ is called in a page that has been opened wit
 
 On iOS, the modal is closed. On Android, localStorage is used to store the latest controller and page options before the _cobalt.navigate('modal',...)_. This controller is found back when the _cobalt.navigate('dismiss')_  is called or recreated.
 
-There is discussion on the bug tracker about if the modal/dismiss feature should be removed or not.
+There is a discussion on the bug tracker about whether the modal/dismiss feature should be removed or not.
 
 **modal and dismiss are only available on iOS and Android**
 
