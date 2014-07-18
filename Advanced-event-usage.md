@@ -4,7 +4,7 @@ Previous pages describes how to use basic events.
 * [Sending events to the other side](Sending-events)
 * [receiving events from the other side](Receiving-events)
 
-If you want to go further and create your own JSON message structure, you will have to use advanced functions.
+If you want to go further and create your own JSON message structure, you will have to use some advanced functions.
 
 
 ## advanced event functions on the web side
@@ -26,7 +26,7 @@ The nativeSide will catch this in the "onUnhandledMessage function (see below fo
 
 ### to handle custom types on the web side
 
-For the moment, the only way to catch unhandled events or unknown messages sent by the native side is to override the `cobalt.adapter.handleUnknown` method which by default only logs the received JSON or string.
+The current way to catch unhandled events or unknown messages sent by the native side is to override the `cobalt.adapter.handleUnknown` method which by default only logs the received JSON or string.
 
 Add this after cobalt.init call.
 
@@ -76,7 +76,7 @@ Every events, that aren't caught in CobaltFragment, are received in this functio
 
 ###sending message
 
-To send something weird to the web, you can use this function :
+To send an arbitrary JSON object to the web, you can use this function :
 
 #### _**CobaltFragment.sendMessage(JSONObject jsonObj)**_
 You can send a message that contains a JSONObject to the web with this function.
