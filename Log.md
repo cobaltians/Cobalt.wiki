@@ -6,7 +6,7 @@ Cobalt provides a _cobalt.log_ function that sends the log message to the native
 
 This function displays a message in a cobalt div and in the IDE console. It is only executed if the _debug_ boolean has been set to true in the _cobalt.init_ function. 
 
-_**message**_ is the message to display. If it's not a String JSON.stringify is called.
+_**message**_ is the message to display. If it's not a String, JSON.stringify is called.
 
 _**sendToNative**_ is a boolean which default value is true. If set to true, the log will be displayed in the native console. If set to false, the log is only written in the "cobalt_logdiv". (see below)
 
