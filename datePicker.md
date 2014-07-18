@@ -4,7 +4,7 @@ On iOS, this feature works well without any change but the placeholder text of t
 
 We have fixed this all.
 
-## How to use this enhanced datePicker in your HTML page ?
+## How to use this in your HTML page ?
 
 Simply add an input type=date in your web page. Cobalt will automatically grab them and enhance them.
 
