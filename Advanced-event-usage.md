@@ -1,4 +1,4 @@
-Previous pages described how to use basic events.
+Previous pages describes how to use basic events.
 
 * [Introduction to Cobalt Events](Introduction-to-Cobalt-Events)
 * [Sending events to the other side](Sending-events)
