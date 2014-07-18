@@ -23,7 +23,7 @@ Every event can define a callback : a function that will be called once the othe
 
 Our tests show that an event goes from the web to the native side in approximatively 20ms. It goes down to the web side in 40ms.
 
-On iOS, when events are sent from the web to the native, they are stacked and sent one after the other with an acquitment system. This is due to the underneath url system and slows down the system a bit to one event every 60ms.
+On iOS, when events are sent from the web to the native, they are stacked and sent one after the other with an acquitment system. This is due to the underneath url changes that slow down the system a bit to approximatively one event every 60ms.
 
 The events speed depends on the JSON size too.
 
