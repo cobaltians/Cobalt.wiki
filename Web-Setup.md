@@ -47,11 +47,10 @@ See [cobalt.init](cobalt.init) for documentation, or copy/paste the code below
         </head>
         <body>
             <p>Hello Cobaltian !</p>
-            <script type="text/javascript" src="js/zepto.js"></script>
             <script type="text/javascript" src="js/cobalt/cobalt.min.js"></script>
             
             <script>
-                Zepto(function($){
+                document.addEventListener("DOMContentLoaded", function() {
                     
                     cobalt.init({
                         debug : true
