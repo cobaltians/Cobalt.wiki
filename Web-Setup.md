@@ -72,4 +72,4 @@ See [cobalt.init](cobalt.init) for documentation, or copy/paste the code below
 
 If you have correctly installed the javascript files at the good place, it should work. If you have troubles, refer to the HelloWorld or Catalog apps in the samples directory or take a look again at the [cobalt.init](cobalt.init) page.
 
-In this example, we used Zepto.js to know when DOM is loaded. You can use your own lib. Cobalt is only $()-dependant for some extreme debugging options you probably won't need (debugInDiv).
+In this example, we used DOMContentLoaded to know when DOM is loaded. You can use your own lib and your favorite "onReady" event (Samples use the Zepto library).
