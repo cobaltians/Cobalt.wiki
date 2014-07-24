@@ -6,6 +6,14 @@ To create a Cobalt plugin you will have to create at least 3 files :
 
 Then, you will have to put them in a specific folder so that you plugin can be added to your project with the plugin script.
 
+## Add plugin iOS files to the folder XXX in your ios project
+
+## Add plugin Android files to the folder XXXin your android project
+
+## Add your plugin to plugins.conf
+
+More infos on cobalt.conf
+
 ##Submit to the Cobalt Plugins repository
 
 You've done a great plugin and want to share it to the community for reviews, glory and enhancements ?
