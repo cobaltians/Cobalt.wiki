@@ -72,6 +72,6 @@ This `coballt.init` call will call the plugin myPlugin with `init({foo : "bar"})
 
 ### use your plugin in your web pages
 
-Once you added your plugin to your project using the script, don't forget to link to the generated cobalt.plugins.js in the head of your HTML page, after the cobalt.min.js include.
+Don't forget to link to the generated cobalt.plugins.js in the head of your HTML page, after the cobalt.min.js include.
 
 cobalt.plugins.js contains all enabled plugins but you can still use the specific `cobalt.myPlugin.js` file if you don't want to enable all plugins on your HTML page.
