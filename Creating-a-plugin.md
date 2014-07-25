@@ -14,7 +14,8 @@ Then, you will have to put them in a specific folder so that you plugin can be a
 After have create a new project for your plugin, import cobalt module inside. Add this module in the dependencies of your plugin module.
 
 Then create your plugin class. She must extend CobaltAbstractPlugin.
-### Code your constructor:
+### Code a constructor:
+You must create a method getInstance with a parameter CobaltPluginWebContainer like this.
 
     public static CobaltAbstractPlugin getInstance(CobaltPluginWebContainer webContainer) {
         if (sInstance == null) {
@@ -43,7 +44,7 @@ I can use sendCallback() method of my fragment to send the response to the web.
                 String callback = message.getString(Cobalt.kJSCallback);
                 JSONObject resultAge = new JSONObject();
                 String ageOfTheCaptain = "It's a mistery";
-                resultAge.put("ageOfCaptain", ageOfThCaptain);
+                resultAge.put("ageOfCaptain", ageOfTheCaptain);
                 fragment.sendCallback(callback, resultAge);
             }
         catch (JSONException exception) {
