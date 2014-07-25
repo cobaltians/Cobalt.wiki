@@ -14,6 +14,7 @@ After have create a new project for your plugin, import cobalt module inside. Ad
 Then create your plugin class. She must extend CobaltAbstractPlugin.
 ### Code your constructor:
 `
+
     public static CobaltAbstractPlugin getInstance(CobaltPluginWebContainer webContainer) {
         if (sInstance == null) {
             sInstance = new LocationPlugin();
