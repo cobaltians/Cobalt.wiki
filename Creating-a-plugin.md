@@ -9,6 +9,8 @@ Then, you will have to put them in a specific folder so that you plugin can be a
 ## Add plugin iOS files to the folder XXX in your ios project
 
 ## Add plugin Android files to the folder XXX in your android project
+
+## Create your Android plugin
 After have create a new project for your plugin, import cobalt module inside. Add this module in the dependencies of your plugin module.
 
 Then create your plugin class. She must extend CobaltAbstractPlugin.
@@ -30,8 +32,25 @@ You can get the activity and the fragment by webContainer.getActivity() and webC
 
  It'll just parse your JSONObject and execute your code. That's all.
 
-For example, if the web send to the native side a event plugin with name MyAmazingPlugin and TODO
+For example, the web send to the native a event plugin with name "myAmazingPlugin". In the onMessage method, I parse the JSONObject message. Inside there is a key "action" that equals to "getCaptainAge" and a key "callback" equals to 1.
+I can use sendCallback() method of my fragment to send the response to the web.
 
+    public void onMessage(CobaltPluginWebContainer webContainer, JSONObject message) {
+        CobaltFragment fragment = webContainer.getFragment();
+        try {
+            String action = message.getString(Cobalt.kJSAction);
+            if (action.equals("getCaptainAge") {
+                String callback = message.getString(Cobalt.kJSCallback);
+                JSONObject resultAge = new JSONObject();
+                String ageOfTheCaptain = "It's a mistery";
+                resultAge.put("ageOfCaptain", ageOfThCaptain);
+                fragment.sendCallback(callback, resultAge);
+            }
+        catch (JSONException exception) {
+            exception.printStackTrace();
+        }
+    }
+ 
 If you have special permission for your plugin (like android.permission.READ_CONTACTS for example), don't miss to put it in the AndroidManifest of your plugin. 
 
 ## Add your plugin to plugins.conf
