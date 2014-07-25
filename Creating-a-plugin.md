@@ -13,13 +13,15 @@ After have create a new project for your plugin, import cobalt module inside. Ad
 
 Then create your plugin class. She must extend CobaltAbstractPlugin.
 ### Code your constructor:
-`public static CobaltAbstractPlugin getInstance(CobaltPluginWebContainer webContainer) {
-        if (sInstance == null) {
-            sInstance = new MyAmazingPlugin();
+`
+    public static CobaltAbstractPlugin getInstance(CobaltPluginWebContainer webContainer) {
+            if (sInstance == null) {
+                sInstance = new MyAmazingPlugin();
+            }
+            sInstance.addWebContainer(webContainer);
+            return sInstance;
         }
-        sInstance.addWebContainer(webContainer);
-        return sInstance;
-    }`
+`
 
 ### Override the method onMessage
 In this method, you receive in parameters a CobaltPluginWebContainer and a JSONObject.
