@@ -6,11 +6,7 @@ To create a Cobalt plugin you will have to create at least 3 files :
 
 Then, you will have to put them in a specific folder so that you plugin can be added to your project with the plugin script.
 
-## Add plugin iOS files to the folder XXX in your ios project
-
-## Add plugin Android files to the folder XXX in your android project
-
-## Create your Android plugin
+## Create your plugin for Android
 After have create a new project for your plugin, import cobalt module inside. Add this module in the dependencies of your plugin module.
 
 Then create your plugin class. She must extend CobaltAbstractPlugin.
@@ -53,6 +49,10 @@ I can use sendCallback() method of my fragment to send the response to the web.
     }
  
 If you have special permission for your plugin (like android.permission.READ_CONTACTS for example), don't miss to put it in the AndroidManifest of your plugin. 
+
+## Add plugin iOS files to the folder XXX in your ios project
+
+## Add plugin Android files to the folder XXX in your android project
 
 ## Add your plugin to plugins.conf
 
