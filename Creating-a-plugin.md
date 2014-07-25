@@ -16,7 +16,7 @@ Then create your plugin class. She must extend CobaltAbstractPlugin.
 
     public static CobaltAbstractPlugin getInstance(CobaltPluginWebContainer webContainer) {
         if (sInstance == null) {
-            sInstance = new LocationPlugin();
+            sInstance = new MyAmazingPlugin();
         }
 
         sInstance.addWebContainer(webContainer);
@@ -29,6 +29,8 @@ In this method, you receive in parameters a CobaltPluginWebContainer webContaine
 You can get the activity and the fragment by webContainer.getActivity() and webContainer.getFragment().
 
  It'll just parse your JSONObject and execute your code. That's all.
+
+For example, if the web send to the native side a event plugin with name MyAmazingPlugin and TODO
 
 If you have special permission for your plugin (like android.permission.READ_CONTACTS for example), don't miss to put it in the AndroidManifest of your plugin. 
 
