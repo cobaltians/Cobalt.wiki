@@ -8,7 +8,26 @@ Then, you will have to put them in a specific folder so that you plugin can be a
 
 ## Add plugin iOS files to the folder XXX in your ios project
 
-## Add plugin Android files to the folder XXXin your android project
+## Add plugin Android files to the folder XXX in your android project
+After have create a new project for your plugin, import cobalt module inside. Add this module in the dependencies of your plugin module.
+
+Then create your plugin class. She must extend CobaltAbstractPlugin.
+# Code your constructor:
+`public static CobaltAbstractPlugin getInstance(CobaltPluginWebContainer webContainer) {
+        if (sInstance == null) {
+            sInstance = new MyAmazingPlugin();
+        }
+
+        sInstance.addWebContainer(webContainer);
+
+        return sInstance;
+    }`
+
+# Override the method onMessage
+In this method, you receive in parameters a CobaltPluginWebContainer and a JSONObject.
+You can get the activity and the fragment by getActivity() and getFragment().
+
+ It'll just parse your JSONObject and execute your code. That's all.
 
 ## Add your plugin to plugins.conf
 
@@ -19,4 +38,3 @@ More infos on cobalt.conf
 You've done a great plugin and want to share it to the community for reviews, glory and enhancements ?
 
 Submit your plugins to the [Cobaltians Plugins Repository](https://github.com/cobaltians/plugins). Your plugin must be in Apache V2 Licence or compatible.
-
