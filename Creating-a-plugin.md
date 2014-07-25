@@ -12,7 +12,7 @@ Then, you will have to put them in a specific folder so that you plugin can be a
 After have create a new project for your plugin, import cobalt module inside. Add this module in the dependencies of your plugin module.
 
 Then create your plugin class. She must extend CobaltAbstractPlugin.
-# Code your constructor:
+### Code your constructor:
 `public static CobaltAbstractPlugin getInstance(CobaltPluginWebContainer webContainer) {
         if (sInstance == null) {
             sInstance = new MyAmazingPlugin();
@@ -23,11 +23,13 @@ Then create your plugin class. She must extend CobaltAbstractPlugin.
         return sInstance;
     }`
 
-# Override the method onMessage
+### Override the method onMessage
 In this method, you receive in parameters a CobaltPluginWebContainer and a JSONObject.
 You can get the activity and the fragment by getActivity() and getFragment().
 
  It'll just parse your JSONObject and execute your code. That's all.
+
+If you have special permission for your plugin (like android.permission.READ_CONTACTS for example), don't miss to put it in the AndroidManifest of your plugin. 
 
 ## Add your plugin to plugins.conf
 
