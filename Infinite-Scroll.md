@@ -17,10 +17,12 @@ To enable the infinite scroll on a cobalt controller, use the boolean in cobalt.
 Here is an example :
 
     {
-        "default": {
-            "ios": "ViewController",
-            "android": "com.example.myapplication.MyActivity",
-            "infiniteScroll": true
+        "controllers": {
+            "default": {
+                "ios": "ViewController",
+                "android": "com.example.myapplication.MyActivity",
+                "infiniteScroll": true
+            }
         }
     }
 
