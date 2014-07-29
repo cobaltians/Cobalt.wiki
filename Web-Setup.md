@@ -12,9 +12,9 @@ The [cobalt.conf](navigation#the-cobaltconf-file) file is used to set up the nat
 The minimal cobalt.conf file should be like this :
 
     {
-        "default":{
-            "iosClassName":"CobaltViewController",
-            "androidClassName":"com.example.hello.activities.MainActivity"
+        "default": {
+            "ios": "ViewController",
+            "android": "com.example.MyApplication.MyActivity"
         }
     }
 
