@@ -1,4 +1,4 @@
-We think Pull-To-Refresh is now accepted as a common tool to refresh content. Sure, there has been fights about whether pull-to-refresh should be accepted on Android or not. But it's over now, it's time to refresh, and accept it.
+Pull-To-Refresh is now accepted as a common tool to refresh content since Apple and Google supports it natively. Sure, there has been fights about whether pull-to-refresh should be accepted on Android or not. But it's over now, it's time to refresh, and accept it.
 
 Cobalt provides an easy way to enable pull-to-refresh on your webviews. The gesture and the pull-to-refresh small header is done on the native side so it is smooth as you like, it is prepackaged and it can be customized.
 
@@ -8,12 +8,14 @@ To enable the pull-to-refresh on a cobalt controller, use the boolean in cobalt.
 
 Here is an example :
 
-    {          
-    	"default":{
-    		"iosClassName":"CobaltViewController",
-    		"androidClassName":"com.example.hello.activities.MainActivity",
-    		"pullToRefresh": true
-    	}
+    {
+        "controllers": {
+            "default": {
+                "ios":"ViewController",
+                "android":"com.example.myapplication.MyActivity",
+                "pullToRefresh": true
+            }
+        }
     }
 
 For more details on cobalt.conf, read the [navigation](navigation) doc.
@@ -27,7 +29,7 @@ You will have to :
 * refresh your content (call a webservice or anything),
 * call the event callback to release.
 
-If you don't do this last step, the pull-to-refresh control will stay deployed, with the "refreshing..." text.
+If you don't do this last step, the pull-to-refresh control will stay deployed, in the "refreshing" state.
 
 Here is how you do that, in javascript :
 
@@ -48,9 +50,10 @@ that's all ! If you are satisfied with the default pull-to-refresh we implemente
 
 Check the HelloWorld in the sample directory for a working example.
 
-## Customize the Pull-To-Refresh header view
+## Customize the Pull-To-Refresh header
 
-The small native view that shows 'pull to refresh' and then 'release to refresh' and then 'refreshing' can be customized on iOS, Android and BlackBerry10.
+On iOS, tint and text of the refresh control are customizable.
+On Android, the four colors scheme of progress animation is customizable.
 
 You can see example of this in the Cobalt Catalog app in the samples directory.
 
