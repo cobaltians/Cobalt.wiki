@@ -16,12 +16,12 @@ To enable the infinite scroll on a cobalt controller, use the boolean in cobalt.
 
 Here is an example :
 
-    {          
-    	"default":{
-    		"iosClassName":"CobaltViewController",
-    		"androidClassName":"com.example.hello.activities.MainActivity",
-    		"infiniteScroll": true
-    	}
+    {
+        "default": {
+            "ios": "ViewController",
+            "android": "com.example.myapplication.MyActivity",
+            "infiniteScroll": true
+        }
     }
 
 For more details on cobalt.conf, read the [navigation](navigation) doc.
