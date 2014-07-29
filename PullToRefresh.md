@@ -53,6 +53,7 @@ Check the HelloWorld in the sample directory for a working example.
 ## Customize the Pull-To-Refresh header
 
 On iOS, tint and text of the refresh control are customizable.
+
 On Android, the four colors scheme of progress animation is customizable.
 
 You can see example of this in the Cobalt Catalog app in the samples directory.
