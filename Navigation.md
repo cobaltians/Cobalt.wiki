@@ -71,8 +71,8 @@ This is a JSON file that contains one key per view. Each value define the view :
                 "iosNib": "ViewControllerNib",
                 "android": "fr.example.myapplication.MyActivity",
                 "pullToRefresh" : true
-	    },
-	    "myVideoController": {
+            },
+            "myVideoController": {
                 "ios": "MyVideoViewController",
                 "android": "fr.haploid.myapplication.MyVideoActivity"
             }
