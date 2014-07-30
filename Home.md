@@ -34,8 +34,9 @@ Welcome to the cobalt documentation !
 
 ### Cobalt Plugins Guide
 
-* [Creating plugins] (wiki/Creating-plugins)
+* [Creating plugins](wiki/Creating-plugins)
 * Using plugins
+
 ### Going further
 
 * [Contribute](wiki/Contribute)
