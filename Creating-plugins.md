@@ -1,7 +1,7 @@
 In order to create your Cobalt plugin, you will have to create:
 * [a JavaScript plugin file](Creating-a-plugin-%3A-web-part),
-* [an iOS plugin library](Creating plugins/#Creating-your-iOS-plugin-library),
-* [an Android plugin project library](Creating plugins/#Creating-your-Android-plugin-project-library).
+* [an iOS plugin library](#creating-your-ios-plugin-library),
+* [an Android plugin project library](#creating-your-android-plugin-project-library).
 
 # Creating your Android plugin project library
 
