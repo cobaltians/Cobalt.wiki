@@ -1,65 +1,57 @@
-To create a Cobalt plugin you will have to create at least 3 files :
+In order to create your Cobalt plugin, you will have to create:
+* [a JavaScript plugin file](Creating-a-plugin-%3A-web-part),
+* [an iOS plugin library](wiki/creating-plugins#creating-your-iOS-plugin-library),
+* [an Android plugin project library](wiki/creating-plugins#creating-your-Android-plugin-project-library).
 
-* [A javascript plugin file](Creating-a-plugin-%3A-web-part)
-* [An iOs plugin file](Creating-a-plugin-%3A-on-iOs) inheriting from CobaltPlugin class
-* [An Android plugin file](Creating-a-plugin-%3A-on-Android) inheriting from CobaltPlugin class
+# Creating your Android plugin project library
 
-Then, you will have to put them in a specific folder so that you plugin can be added to your project with the plugin script.
+First, follow the steps listed in [Android Setup](wiki/Android-Setup) to:
+* [create your Android project](wiki/Android-Setup#creating-an-android-project), but in the "Configure Project" page, select the "Mark this project as a library" option to flag the project as a library,
+* [add Cobalt as a project library](wiki/Android-Setup#as-a-project-library).
 
-## Create your plugin for Android
-After have create a new project for your plugin, import cobalt module inside. Add this module in the dependencies of your plugin module.
+Then create your plugin class which must be `public` and extend from `CobaltAbstractPlugin`.
+It should look like below at least:
 
-Then create your plugin class. She must extend CobaltAbstractPlugin.
-### Code a constructor:
-You must create a method getInstance with a parameter CobaltPluginWebContainer like this.
+    public class MyPlugin extends CobaltAbstractPlugin {
+
+        @Override
+        public void onMessage(CobaltPluginWebContainer webContainer, JSONObject message) { }
+    }
+
+## Add the singleton getter
+
+Your plugin class is the unique entry point to your Cobalt plugin from the Web, so it must implement the singleton design pattern.
+In order to fit this design pattern, you will have to add the following method with this minimal code: 
 
     public static CobaltAbstractPlugin getInstance(CobaltPluginWebContainer webContainer) {
         if (sInstance == null) {
-            sInstance = new MyAmazingPlugin();
+            sInstance = new MyPlugin();
         }
-
+        
         sInstance.addWebContainer(webContainer);
-
+        
         return sInstance;
     }
 
-### Override the method onMessage
-In this method, you receive in parameters a CobaltPluginWebContainer webContainer and a JSONObject message.
-You can get the activity and the fragment by webContainer.getActivity() and webContainer.getFragment().
+The `CobaltPluginWebContainer` class contains a `CobaltFragment` & `Activity` pair to allow you to answer to Web messages and display your own plugin content.
+The `addWebContainer` method updates the `mWebContainerVector` vector containing every `CobaltPluginWebContainer` which sent at least a message to your plugin.
 
- It'll just parse your JSONObject and execute your code. That's all.
+## Override the onMessage method
 
-For example, the web send to the native a event plugin with name "myAmazingPlugin". In the onMessage method, I parse the JSONObject message. Inside there is a key "action" that equals to "getCaptainAge" and a key "callback" equals to 1.
-I can use sendCallback() method of my fragment to send the response to the web.
+Like the [`onUnhandledMessage`](wiki/Advanced-event-usage#catching-message) method for `CobaltFragment`, `onMessage` receives the raw `JSONObject` message from the Web but also the `CobaltPluginWebContainer` containing the `CobaltFragment` & `Activity` pair which hosts the `WebView`.
 
-    public void onMessage(CobaltPluginWebContainer webContainer, JSONObject message) {
-        CobaltFragment fragment = webContainer.getFragment();
-        try {
-            String action = message.getString(Cobalt.kJSAction);
-            if (action.equals("getCaptainAge") {
-                String callback = message.getString(Cobalt.kJSCallback);
-                JSONObject resultAge = new JSONObject();
-                String ageOfTheCaptain = "It's a mistery";
-                resultAge.put("ageOfCaptain", ageOfTheCaptain);
-                fragment.sendCallback(callback, resultAge);
-            }
-        catch (JSONException exception) {
-            exception.printStackTrace();
-        }
-    }
- 
-If you have special permission for your plugin (like android.permission.READ_CONTACTS for example), don't miss to put it in the AndroidManifest of your plugin. 
+    @Override
+    public void onMessage(CobaltPluginWebContainer webContainer, JSONObject message) { }
 
-## Add plugin iOS files to the folder XXX in your ios project
+To reply to the Web, you just have to get the `CobaltFragment` hosting the `WebView` and call one of the `send` methods:
 
-## Add plugin Android files to the folder XXX in your android project
+    CobaltFragment fragment = webContainer.getFragment();
+    fragment.sendCallback(webCallback, data);
 
-## Add your plugin to plugins.conf
+# Creating your iOS plugin library
 
-More infos on cobalt.conf
+# Submit your Cobalt Plugins
 
-##Submit to the Cobalt Plugins repository
+You have done a great plugin and want to share it to the community for reviews, glory and enhancements?
 
-You've done a great plugin and want to share it to the community for reviews, glory and enhancements ?
-
-Submit your plugins to the [Cobaltians Plugins Repository](https://github.com/cobaltians/plugins). Your plugin must be in Apache V2 Licence or compatible.
+Submit your plugins to the [Cobaltians Plugins Repository](https://github.com/cobaltians/plugins). As Cobalt is an Open Source framework under MIT license, keep in mind that your plugin must be in MIT Licence or compatible!
