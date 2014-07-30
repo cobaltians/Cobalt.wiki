@@ -1,13 +1,13 @@
 In order to create your Cobalt plugin, you will have to create:
 * [a JavaScript plugin file](Creating-a-plugin-%3A-web-part),
-* [an iOS plugin library](wiki/creating-plugins#creating-your-iOS-plugin-library),
-* [an Android plugin project library](wiki/creating-plugins#creating-your-Android-plugin-project-library).
+* [an iOS plugin library](#Creating-your-iOS-plugin-library),
+* [an Android plugin project library](#Creating-your-Android-plugin-project-library).
 
 # Creating your Android plugin project library
 
-First, follow the steps listed in [Android Setup](wiki/Android-Setup) to:
-* [create your Android project](wiki/Android-Setup#creating-an-android-project), but in the "Configure Project" page, select the "Mark this project as a library" option to flag the project as a library,
-* [add Cobalt as a project library](wiki/Android-Setup#as-a-project-library).
+First, follow the steps listed in [Android Setup](Android-Setup) to:
+* [create your Android project](Android-Setup#creating-an-android-project), but in the "Configure Project" page, select the "Mark this project as a library" option to flag the project as a library,
+* [add Cobalt as a project library](Android-Setup#as-a-project-library).
 
 Then create your plugin class which must be `public` and extend from `CobaltAbstractPlugin`.
 It should look like below at least:
@@ -38,7 +38,7 @@ The `addWebContainer` method updates the `mWebContainerVector` vector containing
 
 ## Override the onMessage method
 
-Like the [`onUnhandledMessage`](wiki/Advanced-event-usage#catching-message) method for `CobaltFragment`, `onMessage` receives the raw `JSONObject` message from the Web but also the `CobaltPluginWebContainer` containing the `CobaltFragment` & `Activity` pair which hosts the `WebView`.
+Like the [`onUnhandledMessage`](Advanced-event-usage#catching-message) method for `CobaltFragment`, `onMessage` receives the raw `JSONObject` message from the Web but also the `CobaltPluginWebContainer` containing the `CobaltFragment` & `Activity` pair which hosts the `WebView`.
 
     @Override
     public void onMessage(CobaltPluginWebContainer webContainer, JSONObject message) { }
