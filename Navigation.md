@@ -64,29 +64,30 @@ This is a JSON file that contains one key per view. Each value define the view :
 
 ### Quick example
 
-	{
-	    "default":{
-	    	"iosController" : "HybridViewController",
-		"iosNib" : "HybridNib",
-	        "androidController" : "fr.example.hybrid.activities.MainActivity"
-	        "pullToRefresh" : true
+    {
+        "controllers": {
+            "default": {
+                "ios": "ViewController",
+                "iosNib": "ViewControllerNib",
+                "android": "fr.example.myapplication.MyActivity",
+                "pullToRefresh" : true
 	    },
-	    "mYVideoController":{
-	        "iosController":"HybridVideoViewController",
-	        "androidController":"fr.haploid.hphybrid.activities.VideoActivity"
-	    }
-	}
-
+	    "myVideoController": {
+                "ios": "MyVideoViewController",
+                "android": "fr.haploid.myapplication.MyVideoActivity"
+            }
+        }
+    }
 
 ### options detail
 
 Each option is described below :
 
-* _**iosController**_ (mandatory for iOS apps): The name of the class to use
+* _**ios**_ (mandatory for iOS apps): The name of the class to use
 
-* _**iosNib**_ (for iOs, optional): The name of the .xib file to use with the class name defined in _iosController'_. Default is the same name as the iosController
+* _**iosNib**_ (for iOs, optional): The name of the .xib file to use with the class name defined in _ios'_. Default is the same name as the ios
 
-* _**androidController**_ (mandatory for Android apps): full package name of the controller class to use.
+* _**android**_ (mandatory for Android apps): full package name of the controller class to use.
 
 * _**pullToRefresh**_ (optional): If set to true, a pullToRefresh is added to the webview. Default is false. Read more about pull to refresh [here](pulToRefresh)
 
