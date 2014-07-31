@@ -29,7 +29,7 @@ We have also built a set of features we will release as plugins or merge into th
 | Feature              | iOs  | Android | BlackBerry10 | Tizen |
 | -------------------- | ---- | ------- | ------------ | ----- |
 | playVideo        | full | full | full | full |
-| getGeoloc            | no | no | full | full |
+| getGeoloc            | full | full | full | full |
 | getDeviceInfo        | no | no | partial | partial |
 | photoPicker (file or library)   | full | full | no | no |
 | multiple photoPicker (from library)   | full | full | no | no |
