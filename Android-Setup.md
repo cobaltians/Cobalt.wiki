@@ -22,7 +22,10 @@ Then, add a reference to the Cobalt library project in your Android project by f
 
 ### As a private library
 
-Unfortunately, we can't provide an easy-to-integrate private library yet as Android library projects can't be exported into a JAR with their resources and Cobalt relies on a third-party Android library project [(Source)](https://developer.android.com/tools/projects/index.html#considerations).
+You cannot export a library project to a JAR file
+A library cannot be distributed as a binary file (such as a JAR file). This will be added in a future version of the SDK Tools
+Unfortunately, we can't provide a private library yet as Android library projects can't be exported into a JAR[(Source)](https://developer.android.com/tools/projects/index.html#considerations).
+However, we expect to be able to do so with the new .aar format introduced with Android Studio
 
 In a next dev session, we will emancipate Cobalt from this Android library project in order to provide a JAR.
 
