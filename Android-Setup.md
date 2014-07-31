@@ -22,8 +22,9 @@ Then, add a reference to the Cobalt library project in your Android project by f
 
 ### As a private library
 
-Unfortunately, we can't provide a private library yet as Android library projects can't be exported into a JAR as a binary file [(Source)](https://developer.android.com/tools/projects/index.html#considerations).
-However, we expect to be able to do so with the new .aar bundle format introduced with Android Studio[(Source)](http://tools.android.com/tech-docs/new-build-system/aar-format)
+Unfortunately, we can't provide a private library yet as Android library projects can't be exported into a JAR as a binary file [(Source)](https://developer.android.com/tools/projects/index.html#considerations). 
+
+However, we expect to be able to do so with the new `.aar` bundle format introduced with Android Studio [(Source)](http://tools.android.com/tech-docs/new-build-system/aar-format).
 
 ## Adding the Web resources folder
 
