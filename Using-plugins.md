@@ -36,6 +36,13 @@ Each plugin is represented by an object whose key is used as the plugin identifi
 
 In order to use a plugin from a HTML page, you have to link its JavaScript file in the head of the HTML page using it, after the cobalt.min.js include.
 
+    <head>
+        ...
+        <script type="text/javascript" src="../platform/cobalt.min.js"></script>
+        <script type="text/javascript" src="js/myplugin.js"></script>
+        ...
+    </head>
+
 You could pass options to each plugin in the `cobalt.init` call in a `plugins` key as follows: 
 
     cobalt.init({
