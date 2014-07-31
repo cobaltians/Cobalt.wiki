@@ -1,4 +1,4 @@
-# On Android
+## On Android
 
 First of all, follow the steps to [create your Android project with Cobalt](Android-Setup) if you have not done yet.
 
@@ -10,7 +10,9 @@ Enable the Manifest Merger by adding the following line to the end of the `proje
 
 Then follow the steps in the [Web part](#web-part) section.
 
-# Web part
+## On iOS
+
+## Web part
 
 Complete your [`cobalt.conf`](navigation#the-cobaltconf-file) file for each plugin as follows: 
 
