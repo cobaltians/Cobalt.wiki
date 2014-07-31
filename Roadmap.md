@@ -1,15 +1,12 @@
-Here is our (bold) roadmap
+Current stable release is [0.2.5](https://github.com/cobaltians/cobalt/releases/tag/v0.2.5).
 
-Current stable release is 0.2.5.
+[0.2.6](https://github.com/cobaltians/cobalt/releases/tag/v0.2.6) is now in pre-release!
 
+## 0.2.6 Plugin system and Emancipation
 
-## 0.2.6 emancipation
-
--> this summer
-
-* plugin system with example (geoloc)
-* no more external libs for core functionnalities (toast/pull to refresh)
-* no more $ dependency in web code
+* Plugin system with location sample,
+* No more external libs for core functionalities: Android Pull-to-Refresh and iOS Toasts,
+* no more $ dependency in Web code.
 
 ## 0.2.7 plugins
 
@@ -18,7 +15,6 @@ Current stable release is 0.2.5.
 * slideshow plugin
 * photoPicker plugin
 * Device Info plugin
-
 
 ## 0.2.8 tizen and bb10
 
@@ -35,4 +31,3 @@ Current stable release is 0.2.5.
 ## 1.0
 
 * :)
-
