@@ -51,27 +51,3 @@ This plugin should be to written in a `cobalt.myPlugin.js` file, where `myPlugin
 When your object is ready, call `cobalt.plugins.register(myPlugin)` to add your plugin to the cobalt plugin list.
 
 This is done at page load. Then, when Cobalt will be ready, it will init your plugin as soon as possible.
-
-
-### passing options
-
-Options received by the plugin can be set in the `cobalt.init` call in a `plugins` key.
-
-For example :
-
-    cobalt.init({
-        debug : true,
-        plugins : {
-            myPlugin : {
-                foo : "bar"
-            }
-        }
-    });
-
-This `coballt.init` call will call the plugin myPlugin with `init({foo : "bar"})`
-
-### use your plugin in your web pages
-
-Don't forget to link to the generated cobalt.plugins.js in the head of your HTML page, after the cobalt.min.js include.
-
-cobalt.plugins.js contains all enabled plugins but you can still use the specific `cobalt.myPlugin.js` file if you don't want to enable all plugins on your HTML page.
