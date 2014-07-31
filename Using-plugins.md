@@ -23,10 +23,27 @@ Complete your [`cobalt.conf`](navigation#the-cobaltconf-file) file for each plug
 
     {
         "plugins": {
-            "myPlugin": {
-                "ios": "MyPlugin",
-                "android": "fr.haploid.MyPlugin.MyPlugin"
+            "myPluginName": {
+                "ios": "MyPluginClass",
+                "android": "com.example.MyPluginProject.MyPluginClass"
             },
             ...
         }
     }
+
+`plugins` is a new object in the `cobalt.conf` root object containing all plugins used by your project.
+Each plugin is represented by an object whose key is used as the plugin identifier in plugin type messages and contains classes that will be instantiated by the Cobalt plugins system to receive plugin specific messages for each platform.
+
+In order to use a plugin from a HTML page, you have to link its JavaScript file in the head of the HTML page using it, after the cobalt.min.js include.
+
+You could pass options to each plugin in the `cobalt.init` call in a `plugins` key as follows: 
+
+    cobalt.init({
+        plugins: {
+            myPlugin: {
+                foo: "bar"
+            }
+        }
+    });
+
+This `cobalt.init` call will call `myPlugin.init({foo: "bar"})`.
