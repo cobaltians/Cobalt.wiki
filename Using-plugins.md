@@ -39,7 +39,7 @@ In order to use a plugin from a HTML page, you have to link its JavaScript file 
     <head>
         ...
         <script type="text/javascript" src="../platform/cobalt.min.js"></script>
-        <script type="text/javascript" src="js/myplugin.js"></script>
+        <script type="text/javascript" src="js/cobalt.myplugin.js"></script>
         ...
     </head>
 
