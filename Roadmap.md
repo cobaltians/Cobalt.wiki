@@ -5,8 +5,8 @@ Current stable release is [0.2.5](https://github.com/cobaltians/cobalt/releases/
 ## 0.2.6 Plugin system and Emancipation
 
 * Plugin system with location sample,
-* No more external libs for core functionalities: Android Pull-to-Refresh and iOS Toasts,
-* no more $ dependency in Web code.
+* No more external libs for Pull-to-Refresh,
+* no more jQuery/Zepto dependency in the Web code.
 
 ## 0.2.7 plugins
 
