@@ -49,9 +49,9 @@ To reply to the Web, you just have to get the `CobaltFragment` hosting the `WebV
     fragment.sendCallback(webCallback, data);
 
 # Creating your iOS plugin library
-You have just to create a class that extends from `CobaltAbstractPlugin`
+You just have to create a class that extends from `CobaltAbstractPlugin`.
 
-This class can override init message and has to override the `onMessageFromCobaltController:andData:` message whose first parameter is the `CobaltViewController` that sends data to the plugin and second parameter is the raw `JSONObject` data.
+This class can override the init message and has to override the `onMessageFromCobaltController:andData:` message whose first parameter is the `CobaltViewController` that sends data to the plugin and second parameter is the raw `JSONObject` data.
 
 To reply to the Web, you just have to use the `sendCallBack:withData` message on the viewController called as first parameter of `onMessageFromCobaltController:andData` message.
 
