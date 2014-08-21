@@ -9,14 +9,14 @@ A Cobalt plugin is an object that have to be added to the cobalt.plugins list wi
 
 This object **must** :
 
-* Have a `name` key that will be used as an identifier of your plugin
-* Have a `init` function that will receive options that can be defined by the developer using your plugin
+* Have a `name` key that will be used as an identifier of your plugin,
+* Have a `init` function that will receive options that can be defined by the developer using your plugin.
 
 This object **can** :
 
 * Have a `handleEvent` function that will receive everything your native plugin is sending to the web. Everything that is `{ type : "plugin", name : "yourPluginName", ... }` will be received by this function.
 
-* Add shortcuts on cobalt object to directly use some plugin functionality in the cobalt scope.
+* Add shortcuts on cobalt object to directly use some plugin functionalities in the cobalt scope.
 
 ### Quick example plugin 
 
@@ -44,10 +44,10 @@ This is an example plugin that does not much but shows you how to build your plu
         cobalt.plugins.register(plugin);        
     })(cobalt || {});
 
-This plugin should be to written in a `cobalt.myPlugin.js` file, where `myPlugin` is the name of your plugin.
+This plugin should be written in a `cobalt.myPlugin.js` file, where `myPlugin` is the name of your plugin.
 
 ### registering to cobalt.plugins list
 
 When your object is ready, call `cobalt.plugins.register(myPlugin)` to add your plugin to the cobalt plugin list.
 
-This is done at page load. Then, when Cobalt will be ready, it will init your plugin as soon as possible.
+This is done at page load. Then, when Cobalt is ready, it will init your plugin as soon as possible.
