@@ -6,7 +6,7 @@ It allows the web side to push any web page and to choose in which native contro
 
 ### _**cobalt.navigate(action, page, controller)**_
 
-This function allows you to do different kind of navigation actions. 
+This function allows you to do different kinds of navigation actions. 
 
 * _**action**_ : you can choose between "push", "pop", "modal" and "dismiss" for the _action_ parameter.
 
