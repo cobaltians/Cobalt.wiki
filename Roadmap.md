@@ -1,6 +1,6 @@
 Current stable release is [0.2.5](https://github.com/cobaltians/cobalt/releases/tag/v0.2.5).
 
-[0.2.6](https://github.com/cobaltians/cobalt/releases/tag/v0.2.6) is now in pre-release!
+[0.2.6](https://github.com/cobaltians/cobalt/releases/tag/0.2.6) is now in pre-release!
 
 ## 0.2.6 Plugin system and Emancipation
 
