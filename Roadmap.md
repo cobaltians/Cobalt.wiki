@@ -27,7 +27,8 @@ Current stable release is [0.2.5](https://github.com/cobaltians/cobalt/releases/
 
 ## 0.2.9
 
-...
+* using the new WKWebview on iOS
+* ...
 
 ## 1.0
 
