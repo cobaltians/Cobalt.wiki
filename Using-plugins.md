@@ -43,7 +43,7 @@ In order to use a plugin from a HTML page, you have to link its JavaScript file 
         ...
     </head>
 
-You could pass options to each plugin in the `cobalt.init` call in a `plugins` key as follows: 
+You can pass options to each plugin in the `cobalt.init` call in a `plugins` key as follows: 
 
     cobalt.init({
         plugins: {
@@ -54,3 +54,5 @@ You could pass options to each plugin in the `cobalt.init` call in a `plugins` k
     });
 
 This `cobalt.init` call will call `myPlugin.init({foo: "bar"})`.
+
+Check out each plugin documentation for any further configuration.
