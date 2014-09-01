@@ -10,6 +10,7 @@ Current stable release is [0.2.5](https://github.com/cobaltians/cobalt/releases/
 
 ## 0.2.7 plugins
 
+* nav bar plugin ?
 * page events
 * videoPlayer plugin
 * slideshow plugin
