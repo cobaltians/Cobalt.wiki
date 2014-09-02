@@ -1,5 +1,5 @@
 If you want to remove the top bar from your view, you have to write some native code.
-This will be configurable in `cobalt.conf` file in a next release.
+This will be configurable in [cobalt.conf](cobalt.conf) file in a next release.
 
 ##On iOS
 
