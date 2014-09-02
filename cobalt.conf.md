@@ -1,6 +1,6 @@
 This file is required to specify the views of a cobalt application, if you don't want to use the default one everywhere.
 
-This is a JSON file that contains one key per view. Each value define the view : its controller and options for the different platforms.
+This is a JSON file that contains one key per view in a 'controllers' array. A view is basically a controller and some options for the different platforms.
 
 ### Quick example
 
