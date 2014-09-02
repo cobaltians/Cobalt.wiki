@@ -2,6 +2,7 @@ Welcome to the cobalt documentation !
 
 * [Features list](wiki/Features) 
 * [Roadmap](wiki/Roadmap) 
+* [FAQ](wiki/FAQ)
 
 ### Startup Guide
 
