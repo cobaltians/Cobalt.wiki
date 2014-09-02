@@ -11,15 +11,21 @@ Enable the Manifest Merger by adding the following line to the end of the `proje
 Then follow the steps in the [Web part](#web-part) section.
 
 ## On iOS
-Just drag&drop the plugin file classes (.h & .m) to the framework folder of your project.
+
+Make sure your project is already using Cobalt and works ([tutorial here](iOS-Setup)).
+
+Then, drag&drop the plugin file classes (.h & .m) of your plugins to the framework folder of your project.
 
 You can find some plugins in our [Cobaltians Plugins Repository](https://github.com/cobaltians/plugins).
 
 ## Web part
 
-Complete your [`cobalt.conf`](navigation#the-cobaltconf-file) file for each plugin as follows: 
+Complete your [`cobalt.conf`](navigation#the-cobaltconf-file) file as follows: 
 
     {
+        "controllers": {
+             ...
+        },
         "plugins": {
             "myPluginName": {
                 "ios": "MyPluginClass",
@@ -29,8 +35,9 @@ Complete your [`cobalt.conf`](navigation#the-cobaltconf-file) file for each plug
         }
     }
 
-`plugins` is a new object in the `cobalt.conf` root object containing all plugins used by your project.
-Each plugin is represented by an object whose key is used as the plugin identifier in plugin type messages and contains classes that will be instantiated by the Cobalt plugins system to receive plugin specific messages for each platform.
+Each plugin must be defined in the `plugins` array of cobalt.conf.
+
+Each plugin is represented by an object whose key is used as the plugin identifier in plugin exchanges between web and native, and contains classes names that will be instantiated by the Cobalt plugins system for each platform.
 
 In order to use a plugin from a HTML page, you have to link its JavaScript file in the head of the HTML page using it, after the cobalt.min.js include.
 
