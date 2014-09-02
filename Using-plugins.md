@@ -11,11 +11,9 @@ Enable the Manifest Merger by adding the following line to the end of the `proje
 Then follow the steps in the [Web part](#web-part) section.
 
 ## On iOS
-Just add the plugins file class (.h & .m) to the project using Cobalt.
+Just drag&drop the plugin file classes (.h & .m) to the framework folder of your project.
 
-You can find some of them in our [Cobaltians Plugins Repository](https://github.com/cobaltians/plugins).
-
-Note: We are still thinking of an automated or better integrated method to use plugins on iOS.
+You can find some plugins in our [Cobaltians Plugins Repository](https://github.com/cobaltians/plugins).
 
 ## Web part
 
