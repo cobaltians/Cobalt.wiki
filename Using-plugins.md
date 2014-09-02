@@ -18,9 +18,11 @@ Then, drag&drop the plugin file classes (.h & .m) of your plugins to the framewo
 
 You can find some plugins in our [Cobaltians Plugins Repository](https://github.com/cobaltians/plugins).
 
-## Web part
+## Update the cobalt.conf file
 
-Complete your [`cobalt.conf`](navigation#the-cobaltconf-file) file as follows: 
+Each plugin must be defined in the `plugins` array of (cobalt.conf)[cobalt.conf].
+
+Here is a quick example :
 
     {
         "controllers": {
@@ -35,9 +37,7 @@ Complete your [`cobalt.conf`](navigation#the-cobaltconf-file) file as follows:
         }
     }
 
-Each plugin must be defined in the `plugins` array of cobalt.conf.
-
-Each plugin is represented by an object whose key is used as the plugin identifier in plugin exchanges between web and native, and contains classes names that will be instantiated by the Cobalt plugins system for each platform.
+## Create the web link
 
 In order to use a plugin from a HTML page, you have to link its JavaScript file in the head of the HTML page using it, after the cobalt.min.js include.
 
@@ -59,5 +59,7 @@ You can pass options to each plugin in the `cobalt.init` call in a `plugins` key
     });
 
 This `cobalt.init` call will call `myPlugin.init({foo: "bar"})`.
+
+## That's it !
 
 Check out each plugin documentation for any further configuration.
