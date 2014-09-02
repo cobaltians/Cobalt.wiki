@@ -20,7 +20,7 @@ Welcome to the cobalt documentation !
 ### Cobalt Navigation Guide
 
 * [Introduction to Cobalt navigation](wiki/navigation)
-* [Cobalt.conf file](wiki/navigation#the-cobaltconf-file)
+* [The cobalt.conf file](wiki/cobalt.conf)
 
 ### Hybrid Views Guide
 
