@@ -25,7 +25,7 @@ Yes. And it will stay free.
 
 ## Is there a paid support?
 
-No, and it's not planned yet. But if you find that our documentation is lacking of something, tell us, we will try to improve it. You can also use the [issue tracker](https://github.com/cobaltians/cobalt/issues) to ask for help.
+No, it's not planned yet. But if you find that our documentation is lacking of something, tell us, we will try to improve it. You can also use the [issue tracker](https://github.com/cobaltians/cobalt/issues) to ask for help.
 
 ## Can I use cobalt with jQueryMobile or senchaTouch?
 
