@@ -21,6 +21,7 @@ Can I use cobalt with senchaTouch?
 
 How does cobalt compare to PhoneGap?
 How does cobalt compare to senchaTouch?
+How does cobalt compare to trigger.io?
 How does cobalt compare to ionic Framework?
 
 Who is behind Cobalt ?
