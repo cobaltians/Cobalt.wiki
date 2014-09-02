@@ -67,3 +67,7 @@ Key detail is similar to the controllers section :
 If a plugin is not linked to the project, Cobalt plugin manager is built in a way that it doesn't block the project compilation.
 
 You can find [here](Using-plugins) how to link plugins to your project.
+
+## Where do I put this file?
+
+This file have to be in the root directory of your "www" folder. It's a common file that you will use on every platforms.

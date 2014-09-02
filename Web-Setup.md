@@ -7,7 +7,7 @@ First, create a **www** folder into a native project. See each OS tutorial to do
 
 ### Add the cobalt.conf file
 
-The [cobalt.conf](navigation#the-cobaltconf-file) file is used to set up the native controller you will use for each cobalt view.
+The [cobalt.conf](cobalt.conf) file is used to set up the native controller you will use for each cobalt view.
 
 The minimal cobalt.conf file should be like this :
 

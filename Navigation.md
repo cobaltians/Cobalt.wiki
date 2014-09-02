@@ -12,7 +12,7 @@ This function allows you to do different kinds of navigation actions.
 
 * _**page**_ is the html page you want to load from the root web folded. This parameter is required for the "push" and "modal" types.
 
-* _**controller**_ is the name of the view you want to load. This view should be defined in the cobalt.conf file (see below). This parameter is useful for the "push" and "modal" types but not required.
+* _**controller**_ is the name of the view you want to load. This view should be defined in the [cobalt.conf](cobalt.conf) file. This parameter is useful for the "push" and "modal" types but not required.
 
 ### push
 
@@ -58,23 +58,15 @@ Some navigate examples :
 
 ## The cobalt.conf file
 
-This file is required to specify the views of a cobalt application.
+This file is required to specify the views of a cobalt application. It's a JSON file that contains one key per view.
 
-This is a JSON file that contains one key per view. Each value define the view : its controller and options for the different platforms.
-
-### Quick example
+The shortest version of this file is something like that :
 
     {
         "controllers": {
             "default": {
                 "ios": "ViewController",
-                "iosNib": "ViewControllerNib",
                 "android": "fr.example.myapplication.MyActivity",
-                "pullToRefresh" : true
-            },
-            "myVideoController": {
-                "ios": "MyVideoViewController",
-                "android": "fr.haploid.myapplication.MyVideoActivity"
             }
         }
     }

@@ -12,7 +12,7 @@ Now here is how to use the current version.
 
 ## Enable Infinite Scroll in cobalt.conf
 
-To enable the infinite scroll on a cobalt controller, use the boolean in cobalt.conf. 
+To enable the infinite scroll on a cobalt controller, use the boolean in [cobalt.conf](cobalt.conf).
 
 Here is an example :
 
@@ -26,7 +26,7 @@ Here is an example :
         }
     }
 
-For more details on cobalt.conf, read the [navigation](navigation) doc.
+For more details on this file, see [cobalt.conf](cobalt.conf) and [navigation](navigation).
 
 ## Handle the event on the web side
 
