@@ -27,8 +27,7 @@ Yes. And it will stay free.
 
 No, and it's not planned. But if you find that our documentation is lacking of something, tell us, we will try to improve it. You can also use the [issue tracker](https://github.com/cobaltians/cobalt/issues) to ask for help.
 
-## Can I use cobalt with jqueryMobile?
-## Can I use cobalt with senchaTouch?
+## Can I use cobalt with jQueryMobile or senchaTouch?
 
 Yes you can. You can use any javascript framework you like. But keep in mind that every page will have to be in a separate html file, so you won't be able to use those frameworks navigation system.
 
@@ -50,7 +49,7 @@ Sencha Touch is more a UI framework than an hybrid framework. The Sencha Build f
 
 Well, we believe trigger.io is probably the hybrid framework that works the most like Cobalt. But we admit that we didn't really try this framework because of the price : It's way too expensive for most apps !
 
-Cobalt is free like in "free beer". Make your choice.
+Cobalt is free. Make your choice. :)
 
 ## How does cobalt compare to ionic Framework?
 
