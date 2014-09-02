@@ -20,7 +20,7 @@ You can find some plugins in our [Cobaltians Plugins Repository](https://github.
 
 ## Update the cobalt.conf file
 
-Each plugin must be defined in the `plugins` array of [cobalt.conf](cobalt.conf).
+Each plugin must be defined in the `plugins` array of [cobalt.conf](cobalt.conf#Plugins).
 
 Here is a quick example :
 
