@@ -62,7 +62,7 @@ Each plugin is represented by an object whose key is used as the plugin identifi
 Key detail is similar to the controllers section :
 
 * _**ios**_ (mandatory for iOS apps): The name of the class to use
-* _**android**_ (mandatory for Android apps): full package name of the controller class to use.
+* _**android**_ (mandatory for Android apps): full package name of the plugin class to use.
 
 If a plugin is not linked to the project, Cobalt plugin manager is built in a way that it doesn't block the project compilation.
 
