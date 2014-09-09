@@ -39,7 +39,7 @@ We think Cobalt is more flexible than PhoneGap too.
 
 But we admit that PhoneGap has a way larger and complete API to access native resources and functionalities directly from the web.
 
-We hope that our plugin system will help reduce this gap and solve more of the app-makers needs.
+We hope that our plugin system will help to reduce this gap and solve more of the app-makers needs.
 
 ## How does cobalt compare to Sencha Touch?
 
