@@ -1,27 +1,27 @@
-Here is a few questions we received, and our answers...
+Here are some questions we received, and our answers...
 
 ## Can I use Cobalt in an existing native app?
 
-Yes. Cobalt is meant to be an **hybrid** framework, not a all-in-one HTML5-only framework. You can use Cobalt in only one view of your app, just to show an ad, mixed with native content in a small part of the screen or anything. All you have to do is include the framework in your app as described for [ios](iOS-Setup) and [android](Android-Setup) and have fun !
+Yes. Cobalt is meant to be an **hybrid** framework, not a all-in-one HTML5-only framework. You can use Cobalt in only one view of your app, just to show an ad, mixed with native content in a small part of the screen or anything. All you have to do is include the framework in your app as described for [ios](iOS-Setup) and [android](Android-Setup) and have fun!
 
 ## What does it change to a web app developer?
 
 Each view of the app will be in a separate html page so you will have to use localStorage or the native side to keep the context between your views.
 
 You can still use the same app.js file in the whole app and so, be aware on which page your user is.
-We will add more information about this soon. In the meanwhile, have a look on [the samples www code](https://github.com/cobaltians/cobalt/tree/master/samples/CatalogApp/Android/CobaltCatalog/assets/www/common) !
+We will add more information about this soon. In the meanwhile, have a look on [the samples www code](https://github.com/cobaltians/cobalt/tree/master/samples/CatalogApp/Android/CobaltCatalog/assets/www/common)!
 
 ## Do I need native skills?
 
-It depends : If you only want to display a few HTML pages in a native navigation, you will only need to be able to create an Android or iOS project and compile it.
+It depends : If you only want to display a few HTML pages in a native navigation, you will only need to have the skill to create an Android or iOS project and compile it.
 
-If you want to use some plugins, it can also be done with a low level of ios/Android.
+If you want to use some plugins, it can also be done with a low level of iOS/Android.
 
-But if you want to create a real hybrid app, mixing both native and web, well, you will definitely need some native skills, or friend...
+But if you want to create a real hybrid app, mixing both native and web, well, you will definitely need some native skills, or friends...
 
 ## Is Cobalt free to use?
 
-Yes. And it will stay free.
+Yes. And it will remain free.
 
 ## Is there a paid support?
 
@@ -33,23 +33,23 @@ Yes you can. You can use any javascript framework you like. But keep in mind tha
 
 ## How does Cobalt compare to PhoneGap?
 
-Cobalt is easier than PhoneGap to build hybrid apps with a lot of exchanges between web and native. It has a built-in native navigation which definitely add a lot of speed to your app.
+Cobalt is easier than PhoneGap to build hybrid apps with a lot of exchanges between web and native. It has a built-in native navigation which definitely adds a lot of speed to your app.
 
 We think Cobalt is more flexible than PhoneGap too. 
 
-But we admit that PhoneGap has a way larger and complete API to access native ressources and functionalities directly from the web.
+But we admit that PhoneGap has a way larger and complete API to access native resources and functionalities directly from the web.
 
 We hope that our plugin system will help reduce this gap and solve more of the app-makers needs.
 
 ## How does cobalt compare to Sencha Touch?
 
-Sencha Touch is more a UI framework than an hybrid framework. The Sencha Build feature only encapsulate the web in a unique controller. So Sencha Touch have, on mobile, the same drawbacks than PhoneGap : a lack of speed in page transitions and a lack of native feel.
+Sencha Touch is more a UI framework than an hybrid framework. The Sencha Build feature only encapsulates the web in a unique controller. So Sencha Touch has got, on mobile, the same drawbacks than PhoneGap : a lack of speed in page transitions and a lack of native feel.
 
 ## How does cobalt compare to trigger.io?
 
-Well, we believe trigger.io is probably the hybrid framework that works the most like Cobalt. But we admit that we didn't really try this framework because of the price : It's way too expensive for most apps !
+Well, we believe trigger.io is probably the hybrid framework that works the most like Cobalt. But we admit that we haven't really tried this framework because of the price : It's way too expensive for most apps!
 
-Cobalt is free. Make your choice. :)
+Cobalt is free. Make your choice! :)
 
 ## How does cobalt compare to ionic Framework?
 
@@ -57,9 +57,9 @@ Despite the hype around Ionic Framework those days (Good work, guys!), Ionic is 
 
 ## Who is behind Cobalt ?
 
-The most active cobaltians are for the moment the [Haploid](http://www.haploid.fr) crew. But, as an Open Source project, Cobalt is waiting for your inputs as well ! Come and share your ideas, plugins or pull requests !
+The most active cobaltians are for the moment the [Haploid](http://www.haploid.fr) crew. But, as an Open Source project, Cobalt is waiting for your inputs as well! Come and share your ideas, plugins or pull requests!
 
 
-# Submit your questions !
+# Submit your questions!
 
 Send a mail to cobaltians@gmail.com or drop us a note on [twitter](@Cobaltians) to help us completing this list.
