@@ -39,6 +39,7 @@ We have also built a set of features we will release as plugins or merge into th
 
 Those features are just on the paper for now. We will implement them in the next 6 months.
 
+* sideMenu
 * getContacts (get and filter, delete and create)
 * pageEvents (onPause, onResume, onShow, onDisconnect,  ...)
 * notification/messages between pages
