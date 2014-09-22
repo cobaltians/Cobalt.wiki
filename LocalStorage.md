@@ -33,7 +33,7 @@ Works exactly the same as the W3C's one but accept an optional second parameter.
 
 * _**name**_: the key of the item you want to retrieve (string)
 
-* _**type**_(optional): The type of the the value you want to retrieve. This type should match the one you used when setting the item
+* _**type**_ (optional): The type of the the value you want to retrieve. This type should match the one you used when setting the item
 
 ### _**cobalt.storage.removeItem(name)**_
 
