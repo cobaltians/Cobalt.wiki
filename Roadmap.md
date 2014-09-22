@@ -7,29 +7,49 @@ Current stable release is [0.2.5](https://github.com/cobaltians/cobalt/releases/
 * Plugin system with location sample,
 * No more external libs for Pull-to-Refresh,
 * no more jQuery/Zepto dependency in the Web code.
+* new website
 
-## 0.2.7 plugins
+## 0.2.7 core new features
 
-* nav bar plugin ?
-* page events
-* videoPlayer plugin
-* slideshow plugin
-* photoPicker plugin
-* Device Info plugin
+* Enhance Web/Native communication pipe for iOS 7 & 8,
+* Enhance modal look & feel for Android,
+* Add page events (onPause, onResume, onShow, onDisconnect, etc.),
+* Add Android action bar / iOS navigation bar customization,
 
-## 0.2.8 tizen and bb10
+## 0.2.8 common tools plugins
+
+* Add Android action bar / iOS navigation bar customization
+* Add Android "up" navigation style (thinking in progress).
+* Add cross-WebView notification plugin,
+
+
+
+## 0.2.9 photos / videos plugins
+
+* Add photo picker plugin (from camera & gallery),
+* Add slideshow plugin,
+* Add video player plugin,
+* Add fullscreen image with zoom plugin,
+
+## 0.2.10 more plugins
+
+* Add Android "up" navigation style,
+* Add side menu plugin,
+* Add device informations plugin.
+* Add actionPicker
+
+## 0.3
+
+* using the new WKWebview on iOS
+
+## 1.0
+
+* :)
+
+## later ?
 
 * tizen refactoring to use nativeBridge.conf
 * documentation for tizen
 * documentation for blackberry10
 * working and complete catalog for tizen
 * working and complete catalog for blackberry10
-
-## 0.2.9
-
-* using the new WKWebview on iOS
-* ...
-
-## 1.0
-
-* :)
