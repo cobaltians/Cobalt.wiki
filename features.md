@@ -25,7 +25,8 @@ see each feature for details and usage.
 
 ### Planned features
 
-The following features are just on the paper for now. We will implement them in the coming months: 
+The following features are just on the paper for now.
+We will implement them in the coming months (see [Roadmap](Roadmap)): 
 
 * Enhance Web/Native communication pipe for iOS 7 & 8,
 * Enhance modal look & feel for Android,
