@@ -23,22 +23,10 @@ see each feature for details and usage.
 | [openExternalUrl](openExternalUrl) | full | full  | no | no | Ok |
 | [datePicker](datePicker) | full | full  | no | no | Ok |
 
-### Plugins features
-
-We have also built a set of features we will release as plugins or merge into the core quite soon.
-
-| Feature              | iOs  | Android | BlackBerry10 | Tizen |
-| -------------------- | ---- | ------- | ------------ | ----- |
-| playVideo        | full | full | full | full |
-| getGeoloc            | full | full | full | full |
-| getDeviceInfo        | no | no | partial | partial |
-| photoPicker (file or library)   | full | full | no | no |
-| multiple photoPicker (from library)   | full | full | no | no |
-| actionPicker (alert wth only buttons)    | full | full | no | no |
-
 ### Planned features
 
 The following features are just on the paper for now. We will implement them in the coming months: 
+
 * Enhance Web/Native communication pipe for iOS 7 & 8,
 * Enhance modal look & feel for Android,
 * Add page events (onPause, onResume, onShow, onDisconnect, etc.),
