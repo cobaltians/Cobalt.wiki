@@ -31,11 +31,4 @@ The following features are just on the paper for now. We will implement them in 
 * Enhance modal look & feel for Android,
 * Add page events (onPause, onResume, onShow, onDisconnect, etc.),
 * Add Android action bar / iOS navigation bar customization,
-* Add cross-WebView notification plugin,
-* Add photo picker plugin (from camera & gallery),
-* Add slideshow plugin,
-* Add video player plugin,
-* Add Android "up" navigation style,
-* Add side menu plugin,
-* Add fullscreen image with zoom plugin,
-* Add device informations plugin.
+* Add Android "up" navigation style.
