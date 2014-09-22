@@ -1,40 +1,39 @@
-[localStorage](http://dev.w3.org/html5/webstorage/) is a persistent storage available from JavaScript. It is specific to a website but shared across all tabs you may have opened on this site.
+[LocalStorage](http://dev.w3.org/html5/webstorage/) is a persistent storage available from JavaScript. It is specific to a website but shared across all tabs you may have opened on this site.
 
-In a Cobalt application, you may need to manipulate data across the different pages you shows. For this purpose, localStorage is the easier way to go.
+In a Cobalt application, you may need to manipulate data across the different pages you show. For this purpose, LocalStorage is the easier way to go.
 
 ## Android bug fixed
 
-On every platforms except Android, localStorage is shared across the webviews. On Android it was a bit messy : An item created on webview A, was available on webview B. But when updated on webview B, it wasn't on webview A.
+On every platform, except Android, LocalStorage is shared across the Web views. 
+On Android it was a bit messy. An item created from the WebView A was available from the WebView B. But when it was updated from the WebView B, it wasn't on the WebView A.
 
-So we fixed this, by using an Android database and redirecting all access to localStorage to the native one.
+So we have fixed this by using an Android database and redirecting all access to LocalStorage to the native one.
+We have implemented `setItem`, `getItem`, `removeItem`, and `clear` from the W3C specification and override the window.localStorage with ours.
 
-We implemented `setItem`, `getItem`, `removeItem`, and `clear` from the W3C spec and override the window.localStorage with our new one.
-
-## Cobalt localStorage helper
+## Cobalt LocalStorage helper
 
 LocalStorage is a string-only storage by default. 
-
-We created a localStorage helper in cobalt, to help you **store JSON objets, dates, numbers into localStorage**
+We have created a LocalStorage helper in Cobalt to help you **store JSON objects, dates, numbers in LocalStorage**
 
 ### _**cobalt.storage.setItem(name, value, type)**_
 
-Works exactly the same as the W3C's one but accept an optional third parameter.
+Works exactly the same as the W3C's one but accepts an optional third parameter.
 
-* _**name**_ : the key of the item you want to store (string)
+* _**name**_: the key of the item you want to store (string)
 
-* _**value**_ : it's new value. If type is not set, this will be roughly converted to a string by JavaScript.
+* _**value**_: its new value. If type is not set, this will be roughly converted to a string by JavaScript
 
-* _**type**_ (optionnal) The type of the the value you want to store. If the type is known, a conversion will be made to store it as a string, and ensure the getItem will give you back the same object.
+* _**type**_ (optional): the type of the value you want to store. If the type is unknown, a conversion will be made to store it as a string, and ensure the getItem will give you back the same object
 
-known types are `json` `int`, `float`, `date`. All the rest is handled by javascript.
+Known types are `json` `int`, `float`, `date`. Others are handled by javascript.
 
 ### _**cobalt.storage.getItem(name, type)**_
 
 Works exactly the same as the W3C's one but accept an optional second parameter.
 
-* _**name**_ : the key of the item you want to retrieve (string)
+* _**name**_: the key of the item you want to retrieve (string)
 
-* _**type**_ (optionnal) The type of the the value you want to retrieve. This type should match the one you used when setting the item.
+* _**type**_(optional): The type of the the value you want to retrieve. This type should match the one you used when setting the item
 
 ### _**cobalt.storage.removeItem(name)**_
 
@@ -60,10 +59,8 @@ Works exactly the same as the W3C's one
 	cobalt.storage.getItem('user','json');
 	//returns {name:'foo',age:60} (object)
 
-
 ## What about sessionStorage ?
 
-Well, it's now available right now. It **may** work for iOS, Tizen and Blackberry10 but we didn't test. In the meanwhile, be sure to delete all the keys you used or make a `clear` from time to time.
+Well, it's available right now. It **may** work for iOS, Tizen and Blackberry 10 but we didn't test. Meanwhile, be sure to delete all the keys you have used or make a `clear` from time to time.
 
-We will probably implement this once the pageEvents feature is added to the core.
-
+We will probably implement this once the page events feature is added to the core.
