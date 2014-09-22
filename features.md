@@ -37,10 +37,16 @@ We have also built a set of features we will release as plugins or merge into th
 
 ### Planned features
 
-Those features are just on the paper for now. We will implement them in the next 6 months.
-
-* sideMenu
-* getContacts (get and filter, delete and create)
-* pageEvents (onPause, onResume, onShow, onDisconnect,  ...)
-* notification/messages between pages
-* photoGallery (fullscreen photo slideshow)
+The following features are just on the paper for now. We will implement them in the coming months: 
+* Enhance Web/Native communication pipe for iOS 7 & 8,
+* Enhance modal look & feel for Android,
+* Add page events (onPause, onResume, onShow, onDisconnect, etc.),
+* Add Android action bar / iOS navigation bar customization,
+* Add cross-WebView notification plugin,
+* Add photo picker plugin (from camera & gallery),
+* Add slideshow plugin,
+* Add video player plugin,
+* Add Android "up" navigation style,
+* Add side menu plugin,
+* Add fullscreen image with zoom plugin,
+* Add device informations plugin.
