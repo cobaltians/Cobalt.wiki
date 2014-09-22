@@ -14,7 +14,7 @@ Then follow the steps in the [Web part](#web-part) section.
 
 Make sure your project is already using Cobalt and works ([tutorial here](iOS-Setup)).
 
-Then, drag&drop the plugin file classes (.h & .m) of your plugins to the 'CobaltPlugins' framework folder of your project. If there is no such folder, add it by a right click->"new group" on the frameworks folder.
+Then, drag&drop the plugin file classes (.h & .m) of your plugins to the framework folder of your project.
 
 You can find some plugins in our [Cobaltians Plugins Repository](https://github.com/cobaltians/plugins).
 
