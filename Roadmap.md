@@ -33,7 +33,6 @@ Current stable release is [0.2.5](https://github.com/cobaltians/cobalt/releases/
 
 ## 0.2.10 more plugins
 
-* Add Android "up" navigation style,
 * Add side menu plugin,
 * Add device informations plugin.
 * Add actionPicker
