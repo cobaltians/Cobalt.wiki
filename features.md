@@ -32,3 +32,5 @@ The following features are just on the paper for now. We will implement them in 
 * Add page events (onPause, onResume, onShow, onDisconnect, etc.),
 * Add Android action bar / iOS navigation bar customization,
 * Add Android "up" navigation style.
+
+For planned plugins, see the [plugins repository](https://github.com/cobaltians/plugins).
