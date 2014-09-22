@@ -60,3 +60,10 @@ Works exactly the same as the W3C's one
 	cobalt.storage.getItem('user','json');
 	//returns {name:'foo',age:60} (object)
 
+
+## What about sessionStorage ?
+
+Well, it's now available right now. It **may** work for iOS, Tizen and Blackberry10 but we didn't test. In the meanwhile, be sure to delete all the keys you used or make a `clear` from time to time.
+
+We will probably implement this once the pageEvents feature is added to the core.
+
