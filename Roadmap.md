@@ -22,24 +22,26 @@ Current stable release is [0.2.5](https://github.com/cobaltians/cobalt/releases/
 * Add Android "up" navigation style (thinking in progress).
 * Add cross-WebView notification plugin,
 
+## 0.3 ?
 
-
-## 0.2.9 photos / videos plugins
+## photos / videos plugins
 
 * Add photo picker plugin (from camera & gallery),
 * Add slideshow plugin,
 * Add video player plugin,
 * Add fullscreen image with zoom plugin,
 
-## 0.2.10 more plugins
+## more plugins
 
 * Add side menu plugin,
 * Add device informations plugin.
 * Add actionPicker
 
-## 0.3
+## 0.4
 
 * using the new WKWebview on iOS
+
+Experimental branch about this iOS8 Feature coming soon. We must ensure a backward compatibility with historical webView.
 
 ## 1.0
 
