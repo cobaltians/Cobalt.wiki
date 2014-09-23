@@ -29,7 +29,6 @@ The following features are just on the paper for now.
 We will implement them in the coming months (see [Roadmap](Roadmap)): 
 
 * Enhance Web/Native communication pipe for iOS 7 & 8,
-* Enhance modal look & feel for Android,
 * Add page events (onPause, onResume, onShow, onDisconnect, etc.),
 * Add Android action bar / iOS navigation bar customization,
 * Add Android "up" navigation style.
