@@ -10,7 +10,7 @@ Current stable release is [0.2.5](https://github.com/cobaltians/cobalt/releases/
 * Enhanced modal look & feel for Android,
 * New website.
 
-## 0.2.7 core new features
+## 0.2.7 Core new features
 
 * Enhance Web/Native communication pipe for iOS 7+,
 * Add page events (onPause, onResume, onShow, onDisconnect, etc.),
