@@ -7,7 +7,7 @@ Current stable release is [0.2.5](https://github.com/cobaltians/cobalt/releases/
 * Plugin system with location sample,
 * No more external libs for Pull-to-Refresh,
 * No more jQuery/Zepto dependency in the Web code,
-* Enhance modal look & feel for Android,
+* Enhanced modal look & feel for Android,
 * New website.
 
 ## 0.2.7 core new features
