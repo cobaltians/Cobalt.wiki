@@ -13,7 +13,7 @@ We have implemented `setItem`, `getItem`, `removeItem`, and `clear` from the W3C
 ## Cobalt LocalStorage helper
 
 LocalStorage is a string-only storage by default. 
-We have created a LocalStorage helper in Cobalt to help you **store JSON objects, dates, numbers in LocalStorage**
+We have created a LocalStorage helper in Cobalt to help you **store JSON objects, dates, numbers in LocalStorage**.
 
 ### _**cobalt.storage.setItem(name, value, type)**_
 
