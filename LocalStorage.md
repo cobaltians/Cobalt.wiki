@@ -1,6 +1,6 @@
 [LocalStorage](http://dev.w3.org/html5/webstorage/) is a persistent storage available from JavaScript. It is specific to a website but shared across all tabs you may have opened on this site.
 
-In a Cobalt application, you may need to manipulate data across the different pages you show. For this purpose, LocalStorage is the easier way to go.
+In a Cobalt application, you may need to manipulate data across the different pages you show. For this purpose, LocalStorage is the easiest way to go.
 
 ## Android bug fixed
 
@@ -23,7 +23,7 @@ Works exactly the same as the W3C's one but accepts an optional third parameter.
 
 * _**value**_: its new value. If type is not set, this will be roughly converted to a string by JavaScript
 
-* _**type**_ (optional): the type of the value you want to store. If the type is unknown, a conversion will be made to store it as a string, and ensure the getItem will give you back the same object
+* _**type**_ (optional): the type of the value you want to store. If the type is unknown, a conversion will be made to store it as a string, and ensure the getItem will give you back the same object.
 
 Known types are `json` `int`, `float`, `date`. Others are handled by javascript.
 
@@ -61,6 +61,6 @@ Works exactly the same as the W3C's one
 
 ## What about sessionStorage ?
 
-Well, it's available right now. It **may** work for iOS, Tizen and Blackberry 10 but we didn't test. Meanwhile, be sure to delete all the keys you have used or make a `clear` from time to time.
+Well, it's available right now. It **may** work for iOS, Tizen and Blackberry 10 but we have not tested. Meanwhile, be sure to delete all the keys you have used or make a `clear` from time to time.
 
 We will probably implement this once the page events feature is added to the core.
