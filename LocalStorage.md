@@ -21,7 +21,7 @@ Works exactly the same as the W3C's one but accepts an optional third parameter.
 
 * _**name**_: the key of the item you want to store (string)
 
-* _**value**_: its new value. If type is not set, this will be roughly converted to a string by JavaScript
+* _**value**_: its new value. If the type is not set, this will be roughly converted to a string by JavaScript
 
 * _**type**_ (optional): the type of the value you want to store. If the type is unknown, a conversion will be made to store it as a string, and ensure the getItem will give you back the same object.
 
