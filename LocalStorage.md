@@ -7,7 +7,7 @@ In a Cobalt application, you may need to manipulate data across the different pa
 On every platform, except Android, LocalStorage is shared across the Web views. 
 On Android it was a bit messy. An item created from the WebView A was available from the WebView B. But when it was updated from the WebView B, it wasn't on the WebView A.
 
-So we have fixed this by using an Android database and redirecting all access to LocalStorage to the native one.
+So we have fixed this by using an Android database and redirecting all requests to LocalStorage to the native one.
 We have implemented `setItem`, `getItem`, `removeItem`, and `clear` from the W3C specification and override the window.localStorage with ours.
 
 ## Cobalt LocalStorage helper
