@@ -15,7 +15,7 @@ see each feature for details and usage.
 | [Pull-To-Refresh](PullToRefresh)      | full | full | full | no | Ok |
 | [Infinite Scroll](infinite-Scroll)      | full | full  | full  | full | Ok |
 | [Ajax](ajax)                 | full | full | fixed | full | Ok |
-| [LocalStorage](LocalStorage)                 | - | fixed | - | - | TODO |
+| [LocalStorage](LocalStorage)                 | - | fixed | - | - | Ok |
 | [Custom alerts](alerts)         | full | full | full | full | Ok |
 | [Toasts](toasts) | full | full | no | no | Ok |
 | [Web Layers](webLayers)| full | full  | no | no | Ok |
