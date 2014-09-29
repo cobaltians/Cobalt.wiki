@@ -22,6 +22,7 @@ see each feature for details and usage.
 | [backButton / backGesture](backEvent) | - | full  | full | full | Ok |
 | [openExternalUrl](openExternalUrl) | full | full  | no | no | Ok |
 | [datePicker](datePicker) | full | full  | no | no | Ok |
+| [Plugins](Plugins) | full | full  | no | no | Ok |
 
 ### Planned features
 
