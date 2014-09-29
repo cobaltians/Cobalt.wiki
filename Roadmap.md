@@ -1,14 +1,6 @@
-Current stable release is [0.2.5](https://github.com/cobaltians/cobalt/releases/tag/v0.2.5).
+Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/tag/v0.2.6).
 
 [0.2.6](https://github.com/cobaltians/cobalt/releases/tag/0.2.6) is now in pre-release!
-
-## 0.2.6 Plugin system and Emancipation
-
-* Plugin system with location sample,
-* No more external libs for Pull-to-Refresh,
-* No more jQuery/Zepto dependency in the Web code,
-* Enhanced modal look & feel for Android,
-* New website.
 
 ## 0.2.7 Core new features
 
