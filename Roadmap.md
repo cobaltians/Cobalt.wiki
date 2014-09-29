@@ -1,7 +1,5 @@
 Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/tag/v0.2.6).
 
-[0.2.6](https://github.com/cobaltians/cobalt/releases/tag/0.2.6) is now in pre-release!
-
 ## 0.2.7 Core new features
 
 * Enhance Web/Native communication pipe for iOS 7+,
