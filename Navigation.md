@@ -41,6 +41,15 @@ There is a discussion on the bug tracker about whether the modal/dismiss feature
 
 **modal and dismiss are only available on iOS and Android**
 
+
+<!---
+### replace
+
+With this action, cobalt will replace the current page with the page you want without changing the app history. The whole Activity or controller is replaced with no animation. You can use this for a multiple steps form, an ad, or a side-menu implementation.
+
+You can test this feature in the "navReplace" page of the Catalog sample app. Added in Cobalt 0.2.7.
+-->
+
 ### Examples
 
 Some navigate examples : 
