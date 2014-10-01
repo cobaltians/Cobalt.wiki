@@ -5,6 +5,7 @@ Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/
 * Enhance Web/Native communication pipe for iOS 7+,
 * Add page events (onPause, onResume, onShow, onDisconnect, etc.),
 * Add Android action bar / iOS navigation bar customization,
+* Add "replace current view" navigation feature
 
 ## 0.2.8 Common tools plugins
 
