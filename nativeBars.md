@@ -1,4 +1,4 @@
-> Warning, this page talks about an in-developpement feature. available in Cobalt 0.2.7-dev only
+> Warning, this page talks about an in-developement feature. available in Cobalt 0.2.7-dev only
 
 Cobalt offers, since version 0.2.7, blablabla....
 
