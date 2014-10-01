@@ -17,7 +17,7 @@ Cobalt offers, since version 0.2.7, a new way to show a navigation bar (iOS)  bl
                     "color": "#RRGGBB",
                     "androidIcon": "icon.png",
                     "androidTheme": "light/dark",
-                    "title": "titre de la page",
+                    "title": "page title",
                     "actions": [
                         {
                             "icon": "img.png",
