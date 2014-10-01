@@ -11,7 +11,7 @@ Cobalt offers, since version 0.2.7, a new way to show a navigation bar (iOS)  bl
             "default":{
                 "ios":"SimpleController",
                 "android":"fr.cobaltians.cobaltcatalog.activities.SimpleActivity",
-                "navbar":{
+                "bars":{
                     "display":"true/false",
                     "backgroundColor":"#RRGGBB",
                     "androidIcon":"icon.png",
