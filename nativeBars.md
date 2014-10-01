@@ -5,29 +5,36 @@ Cobalt offers, since version 0.2.7, a new way to show a navigation bar (iOS)  bl
 
 
 
-
-       {
-        "controllers":{
-            "default":{
-                "ios":"SimpleController",
-                "android":"fr.cobaltians.cobaltcatalog.activities.SimpleActivity",
-                "bars":{
-                    "display":"true/false",
-                    "backgroundColor":"#RRGGBB",
-                    "androidIcon":"icon.png",
-                    "androidTheme":"light/dark",
-                    "title":"titre de la page",
-                    "actions":[
+    {
+        "controllers": {
+            "default": {
+                "ios": "SimpleController",
+                "android": "fr.cobaltians.cobaltcatalog.activities.SimpleHybridActivity",
+                "pullToRefresh": true,
+                "infiniteScroll": true,
+                "bars": {
+                    "display": "true/false",
+                    "color": "#RRGGBB",
+                    "androidIcon": "icon.png",
+                    "androidTheme": "light/dark",
+                    "title": "titre de la page",
+                    "actions": [
                         {
-                            "icon":"img.png",
-                            "name":"myIcon",
-                            "title":"titre",
-                            "status":"visible/hidden",
-                            "iosPosition":"topLeft/topRight/bottomLeft/bottomRight",
-                            "androidPosition":"overflow/top/bottom"
-                        }
+                            "icon": "img.png",
+                            "name": "myIcon",
+                            "title": "titre",
+                            "status": "visible/hidden",
+                            "iosPosition": "topLeft/topRight/bottomLeft/bottomRight",
+                            "androidPosition": "overflow/top/bottom"
+                        }                        
                     ]
                 }
             }
-        }        
-    },
+        },
+        "plugins": {
+            "location": {
+                "ios": "CobaltLocationPlugin",
+                "android": "fr.haploid.LocationPlugin.LocationPlugin"
+            }
+        }
+    }
