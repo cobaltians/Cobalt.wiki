@@ -6,7 +6,7 @@ Cobalt offers, since version 0.2.7, a new way to show a navigation bar (iOS)  bl
 
 
 
-       {
+   {
         "controllers":{
             "default":{
                 "ios":"SimpleController",
