@@ -1,6 +1,6 @@
 > Warning, this page talks about an in-developpement feature. available in Cobalt 0.2.7-dev only
 
-Cobalt offers, since version 0.2.7, a new way to show a navigation bar (iOS)  blablabla....
+Cobalt offers, since version 0.2.7, blablabla....
 
 
 
