@@ -38,3 +38,16 @@ Cobalt offers, since version 0.2.7, blablabla....
             }
         }
     }
+
+
+
+##functions available from javascript
+
+cobalt.nativeBars.show()
+
+    { type : "nativeBars", name : "" }
+
+cobalt.nativeBars.hide()
+
+
+TO BE COMPLETED
