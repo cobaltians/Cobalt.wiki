@@ -1,0 +1,1 @@
+Cobalt is an Open-Source Hybrid Mobile Framework. Read more about it on the [home page](http://www.cobaltians.com) or in the [documentation](home)
