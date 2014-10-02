@@ -63,11 +63,14 @@ cobalt.nativeBars.hideButton('name')
 
 ##Calls from the native side
 
-cobalt.nativeBars.onBarButtonPressed(handlers)
-
-le web reçoit du natif :
+Sur un click sur un item de la barre native, le web reçoit du natif :
 
     { type : "bars", event : "buttonPressed", button : "myIconName" }
+
+
+Le web défini ses handlers comme ça :
+
+cobalt.nativeBars.onBarButtonPressed(handlers)
 
 exemple :
 
