@@ -13,8 +13,8 @@ Cobalt offers, since version 0.2.7, blablabla....
                 "pullToRefresh": true,
                 "infiniteScroll": true,
                 "bars": {
-                    "display": "true/false",
-                    "color": "#RRGGBB",
+                    "visible": true/false,
+                    "backgroundColor": "#RRGGBB",
                     "androidIcon": "icon.png",
                     "androidTheme": "light/dark",
                     "title": "page title",
@@ -23,7 +23,7 @@ Cobalt offers, since version 0.2.7, blablabla....
                             "icon": "img.png",
                             "name": "myIcon",
                             "title": "titre",
-                            "status": "visible/hidden",
+                            "visible": true/false,
                             "iosPosition": "topLeft/topRight/bottomLeft/bottomRight",
                             "androidPosition": "overflow/top/bottom"
                         }                        
@@ -45,9 +45,31 @@ Cobalt offers, since version 0.2.7, blablabla....
 
 cobalt.nativeBars.show()
 
-    { type : "nativeBars", name : "" }
+    { type : "bars", action : "show" }
 
 cobalt.nativeBars.hide()
 
+    { type : "bars", action : "hide" }
 
-TO BE COMPLETED
+
+cobalt.nativeBars.showButton('name')
+
+    { type : "bars", action : "show", button : "myIconName" }
+
+cobalt.nativeBars.hideButton('name')
+
+    { type : "bars", action : "hide", button : "myIconName" }
+
+cobalt.nativeBars.onBarButtonPressed(handlers)
+
+le web reçoit du natif :
+
+    { type : "bars", event : "buttonPressed", button : "myIconName" }
+
+exemple :
+
+    cobalt.nativeBars.onBarButtonPressed({
+        "add":function(){
+            //called when button with name "add" is pressed
+        }
+    });
