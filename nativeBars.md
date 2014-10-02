@@ -45,28 +45,27 @@ Cobalt offers, since version 0.2.7, blablabla....
 
 cobalt.nativeBars.show()
 
-    { type : "bars", action : "show" }
+    { type : "ui", control : "bars", data : { action : "show" }}
 
 cobalt.nativeBars.hide()
 
-    { type : "bars", action : "hide" }
+    { type : "ui", control : "bars", data : { action : "hide" }}
 
 
 cobalt.nativeBars.showButton('name')
 
-    { type : "bars", action : "show", button : "myIconName" }
+    { type : "ui", control : "bars", data : { action : "show", button : "myIconName" }}
 
 cobalt.nativeBars.hideButton('name')
 
-    { type : "bars", action : "hide", button : "myIconName" }
+    { type : "ui", control : "bars", data : { action : "hide", button : "myIconName" }}
 
 
 ##Calls from the native side
 
 Sur un click sur un item de la barre native, le web reçoit du natif :
 
-    { type : "bars", event : "buttonPressed", button : "myIconName" }
-
+    { type : "ui", control : "bars", data : { action : "buttonPressed", button : "myIconName" }}
 
 Le web défini ses handlers comme ça :
 
