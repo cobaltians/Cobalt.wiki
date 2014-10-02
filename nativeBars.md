@@ -41,7 +41,7 @@ Cobalt offers, since version 0.2.7, blablabla....
 
 
 
-##functions available from javascript
+##Calls from javascript
 
 cobalt.nativeBars.show()
 
@@ -59,6 +59,9 @@ cobalt.nativeBars.showButton('name')
 cobalt.nativeBars.hideButton('name')
 
     { type : "bars", action : "hide", button : "myIconName" }
+
+
+##Calls from the native side
 
 cobalt.nativeBars.onBarButtonPressed(handlers)
 
