@@ -15,12 +15,13 @@ Cobalt offers, since version 0.2.7, blablabla....
                 "bars": {
                     "visible": true/false,
                     "backgroundColor": "#RRGGBB",
-                    "androidIcon": "icon.png",
-                    "androidTheme": "light/dark",
+                    "androidIcon": "com.example.app:icon",
+                    // "androidTheme": "light/dark", // When we will support system icons ;)
                     "title": "page title",
                     "actions": [
                         {
-                            "icon": "img.png",
+                            "androidIcon": "com.example.app:icon",
+                            "iosIcon": "img.png",
                             "name": "myIcon",
                             "title": "titre",
                             "visible": true/false,
