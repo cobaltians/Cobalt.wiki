@@ -24,7 +24,7 @@ On iOS, the new view slides-in from the right of the screen.
 With this action, the current view is closed and Cobalt comes back to the latest page in the current navigation. On iOS, there is a slide back transition and on Android, the activity is closed.
 
 <!---
-Optionally, pop can take the same 'page' and 'controller' parameters than a push. In this case, Cobalt will try to pop to the last occurrence of this combinaison.
+Optionally, pop can take the same 'page' and 'controller' parameters than a push. In this case, Cobalt will try to pop to the last occurrence of view using this combinaison in the navigation history.
 -->
 
 ### modal
