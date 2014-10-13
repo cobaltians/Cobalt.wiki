@@ -60,6 +60,11 @@ cobalt.nativeBars.hideButton('name')
 
     { type : "ui", control : "bars", data : { action : "hide", button : "myIconName" }}
 
+cobalt.nativeBars.setTexts({ title : "my new title", myIconName : "my new icon text"})
+
+    { type : "ui", control : "bars", data : { action : "setTexts", texts : { title: "my new title", myIconName : "my new icon text" } }}
+
+
 
 ##Calls from the native side
 
