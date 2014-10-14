@@ -1,6 +1,6 @@
 > Warning, this page talks about an in-developement feature. available in Cobalt 0.2.7-dev only
 
-Cobalt offers, since version 0.2.7, blablabla....
+Cobalt offers, since version 0.2.7, a....
 
 
 
@@ -69,11 +69,11 @@ cobalt.nativeBars.setTexts({ title : "my new title", myIconName : "my new icon t
 
 ##Calls from the native side
 
-Sur un click sur un item de la barre native, le web reçoit du natif :
+When a bar item is tapped, web is notified with this kind of event :
 
     { type : "ui", control : "bars", data : { action : "buttonPressed", button : "myIconName" }}
 
-Le web défini ses handlers comme ça :
+And here is how web is catching them :
 
 cobalt.nativeBars.onBarButtonPressed(handlers)
 
@@ -84,3 +84,16 @@ exemple :
             //called when button with name "add" is pressed
         }
     });
+
+You can also add them in the init method like this :
+
+    cobalt.init({
+        debug:true,
+        
+        onBarButtonPressed : {
+            "add":function(){
+                //called when button with name "add" is pressed
+            }
+        }
+    });
+
