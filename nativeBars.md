@@ -13,7 +13,10 @@ Cobalt offers, since version 0.2.7, a....
                 "pullToRefresh": true,
                 "infiniteScroll": true,
                 "bars": {
-                    "visible": true/false,
+                    "visible": {
+                        top : true,
+                        bottom : false,
+                    },
                     "backgroundColor": "#RRGGBB",
                     "androidIcon": "com.example.app:icon",
                     // "androidTheme": "light/dark", // When we will support system icons ;)
@@ -44,13 +47,14 @@ Cobalt offers, since version 0.2.7, a....
 
 ##Calls from javascript
 
-cobalt.nativeBars.show()
+cobalt.nativeBars.setVisibility()
 
-    { type : "ui", control : "bars", data : { action : "show" }}
+change bar visibility
 
-cobalt.nativeBars.hide()
-
-    { type : "ui", control : "bars", data : { action : "hide" }}
+    { type : "ui", control : "bars", data : { action : "setVisibility", visible : {
+                        top : true,
+                        bottom : false,
+                    }}}
 
 
 cobalt.nativeBars.showButton('name')
