@@ -9,6 +9,7 @@ Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/
 
 ## 0.2.8 Common tools plugins
 
+* action picker
 * Add Android "up" navigation style (thinking in progress),
 * Add cross-WebView notification plugin,
 
