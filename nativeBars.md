@@ -51,7 +51,7 @@ cobalt.nativeBars.setVisibility()
 
 change bar visibility
 
-    { type : "ui", control : "bars", data : { action : "setVisibility", visible : {
+    { type : "ui", control : "bars", data : { action : "setVisibility", visibility : {
                         top : true,
                         bottom : false,
                     }}}
@@ -100,4 +100,3 @@ You can also add them in the init method like this :
             }
         }
     });
-
