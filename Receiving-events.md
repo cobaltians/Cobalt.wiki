@@ -43,7 +43,7 @@ This other example sends a result back to the native side when the event "multip
             },
             "multiply": function(data, callback){
                    var result = data.a * data.b
-                   cobalt.sendCallback(callback, { result : result })
+                   cobalt.sendCallback(callback, { result : data })
             }
         }
     });
@@ -66,12 +66,12 @@ Examples :
 
     // just send a "myEvent" event to the native side
     cobalt.addEventListener('myEvent', function( data , callback ){
-        cobalt.log('data sent by native side is ' + JSON.stringify(result) )
+        cobalt.log('data sent by native side is ' + JSON.stringify(data) )
     }); 
 
     //the same with a callback
     cobalt.addEventListener('myEvent', function( data , callback ){
-        cobalt.log('data sent by native side is ' + JSON.stringify(result) )
+        cobalt.log('data sent by native side is ' + JSON.stringify(data) )
         //do some stuff here and then
         cobalt.sendCallback(callback)
     }); 
@@ -91,7 +91,7 @@ Here is an example :
 
     cobalt.addEventListener("multiply", function(data, callback){
         var result = data.a * data.b
-        cobalt.sendCallback(callback, { result : result })
+        cobalt.sendCallback(callback, { result : data })
     });
 
 
