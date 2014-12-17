@@ -39,12 +39,30 @@ Cobalt events are added to the cobalt.userEvents object. Open your console and t
 
 Here it is :)
 
+### Test a callback
+
+If you sent an event to the native side and defined a callback like this :
+
+    cobalt.sendEvent('doSomething',{ some : "data"}, function(data){
+        cobalt.log('task is finished and data is', data);
+    });
+
+This print you something like this in the javascript console :
+
+    sending {"type":"event","event":"doSomething","data":{ "some" : "data"}, callback : 2}
+
+Then, you can test you callback with something like this in the javascript console :
+
+    cobalt.callbacks[2]({ result : 42});
+
+
 ### Some things won't work
 
-All the navigation is disabled in debugInBrowser mode. Maybe we will add a href change to allow faster debugging. Before that, you will have to open the html page yourself when you call cobalt.navigate("push","foo.html") or cobalt.webLayer("show","bar.html").
+* All the navigation is disabled in debugInBrowser mode. Maybe we will add a href change to allow faster debugging. In the meantime that, you will have to open the html page yourself when you call cobalt.navigate("push","foo.html") or cobalt.webLayer("show","bar.html").
 
-Toasts will be logged instead. Alerts won't be shown at all but you will see options sent in the console.
+* Toasts will be logged instead. 
+* Alerts won't be shown at all but you will see options sent in the console.
 
-Don't even dream of a pullToRefresh web fallback for debugInBrowser mode! Our goal is the device, not websites. :)
+* pullToRefresh and infiniteScroll will have to be triggered by hand with cobalt.userEvents.pullToRefresh('foo','bar')
 
 More debug boolean in [cobalt.init](cobalt.init).
