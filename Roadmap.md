@@ -18,6 +18,12 @@ Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/
 * Documentation website
 * API documentation Doxigen-generated
 
+
+## 0.5 
+
+* Protocol and Interfaces rework
+
+
 ## 0.6 Common tools plugins
 
 * action picker
