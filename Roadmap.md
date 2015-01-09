@@ -1,19 +1,25 @@
 Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/tag/v0.2.6).
 
-## 0.2.7 Core new features
+## 0.3 Core new features
 
 * Enhance Web/Native communication pipe for iOS 7+,
 * Add page events (onPause, onResume, onShow, onDisconnect, etc.),
 * Add Android action bar / iOS navigation bar customization,
 * Add "replace current view" navigation feature
 
-## 0.2.8 Common tools plugins
+## 0.4 and Cocoa Pods
+
+* AAR library for Cobalt Android
+* Cocoa pods library for Cobalt iOS
+* new and simple installation documentation
+
+
+## 0.5 Common tools plugins
 
 * action picker
 * Add Android "up" navigation style (thinking in progress),
 * Add cross-WebView notification plugin,
 
-## 0.3 ?
 
 ## Photo / video plugins
 
