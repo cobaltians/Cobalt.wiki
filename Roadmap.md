@@ -7,7 +7,7 @@ Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/
 * Add Android action bar / iOS navigation bar customization,
 * Add "replace current view" navigation feature
 
-## 0.4 Simpler install
+## 0.4 Easy install
 
 * AAR library for Cobalt Android
 * Cocoa pods library for Cobalt iOS
