@@ -12,16 +12,15 @@ Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/
 * AAR library for Cobalt Android
 * Cocoa pods library for Cobalt iOS
 * new and simple installation documentation
+* cobalt.conf simplification (optional className and packages for android)
 
 ## Website update
 * Cobalt Blog
 * Documentation website
-* API documentation Doxigen-generated
-
+* API documentation Doxygen-generated
 
 ## 0.5 
 
-* cobalt.conf simplification (optional className and packages for android)
 * Protocol and Interfaces rework
 
 
