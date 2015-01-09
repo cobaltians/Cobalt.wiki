@@ -21,6 +21,7 @@ Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/
 
 ## 0.5 
 
+* cobalt.conf simplification (optional className and packages for android)
 * Protocol and Interfaces rework
 
 
