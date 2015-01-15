@@ -4,15 +4,17 @@ Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/
 
 * Add Android app bar / iOS navigation bar and customization,
 * Enhance Web/Native communication pipe for iOS 7+,
-* Add page events (onPause, onResume, onShow, onDisconnect, etc.),
+* Add page events (onBackground, onForeground, onPageShown),
 * Add "replace current view" navigation feature
+* Android Studio compliance
 
 ## 0.4 Easy install
 
 * AAR library for Cobalt Android
 * Cocoa pods library for Cobalt iOS
 * new and simple installation documentation
-* cobalt.conf simplification (optional className and packages for android)
+* cobalt.conf optional packages prefix for android
+* remove BB10 and Tizen from source code and documentation
 
 ## Website update
 * Cobalt Blog
@@ -21,16 +23,19 @@ Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/
 
 ## 0.5 
 
+* external fonts for native bars icons
 * Protocol and Interfaces rework
+* starting WP8 branch
+* bugfixes
 
 
 ## 0.6 Common tools plugins
 
-* action picker
+* action picker.
 * Add Android "up" navigation style (thinking in progress),
 * Add cross-WebView notification plugin,
 * Add device informations plugin,
-* Add action picker.
+
 
 ## 0.7 
 
@@ -42,16 +47,4 @@ Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/
 
 An experimental branch about this iOS 8 feature is coming soon. We must ensure a backward compatibility with historical WebViews.
 
-## 0.9
 
-..
-
-## 1.0
-
-* :)
-
-## Later?
-
-* Refactor Tizen and BlackBerry 10 to use cobalt.conf,
-* Add documentation for Tizen and BlackBerry 10,
-* Work on and/or complete Catalog for Tizen and BlackBerry 10.
