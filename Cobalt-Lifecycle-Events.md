@@ -1,12 +1,16 @@
 Cobalt automatically sends events to your webpages to notice you about the application state changes.
 
-There is two category of events :
+There is two category of events which are explained below:
 * Application state events
 * Page State Events
 
-A **workflow** at the end of the page describes how and when they are sent.
+## Events workflow
 
-## Application State Events
+Here is a workflow of all events.
+
+![capture d ecran 2015-03-23 a 17 42 23](https://cloud.githubusercontent.com/assets/534697/6785112/090259aa-d184-11e4-8a19-5dec6ccc9639.png)
+
+## Application State Events 
 
 There are 3 events in this category :
 * OnAppStarted
@@ -45,8 +49,3 @@ You can rely on it to create or update your view to latest changes.
 
 When coming back from background mode, OnPageShown occurs **after** onAppForeground.
 
-## Events workflow
-
-Here is a workflow of all events.
-
-![capture d ecran 2015-03-23 a 17 42 23](https://cloud.githubusercontent.com/assets/534697/6785112/090259aa-d184-11e4-8a19-5dec6ccc9639.png)
