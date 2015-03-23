@@ -4,10 +4,7 @@ There is two category of events :
 * Application state events
 * Page State Events
 
-Here is a workflow of all of them :
-
-
-
+A **workflow** at the end of the page describes how and when they are sent.
 
 ## Application State Events
 
@@ -47,3 +44,8 @@ Occurs when the page is displayed to the user. It can be :
 You can rely on it to create or update your view to latest changes.
 
 When coming back from background mode, OnPageShown occurs **after** onAppForeground.
+
+## Events workflow
+
+Here is a workflow of all events.
+
