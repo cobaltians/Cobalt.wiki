@@ -4,6 +4,11 @@ There is two category of events :
 * Application state events
 * Page State Events
 
+Here is a workflow of all of them :
+
+
+
+
 ## Application State Events
 
 There are 3 events in this category :
