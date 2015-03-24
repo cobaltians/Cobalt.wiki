@@ -21,17 +21,17 @@ All of them are sent to the top/latest Cobalt view created.
 
 ### OnAppStarted
 
-When application is started. It is not fired when app is sent to background and then foreground again.
+Occurs when application is started. It is not fired when app is sent to background and then foreground again.
 
 ### OnAppBackground
 
 Occurs when the user leaves the application without killing it, by switching to an other app or pressing the device home button. 
-* On iOS it is also fired when double tap on the main button occurs (used to switch app).
+* On iOS it is also fired when double-tapping on the main button (to switch app).
 * On Android it is also fired when displaying currently running application list and switching to another app or removing the app from the list.
 
 ### OnAppForeground
 
-Occurs when the user comes back to the application when it was previously in background mode. It can be when the user tap the app icon on the home screen or the application list or switching to it from the currently running application list.
+Occurs when the user comes back to the application when it was previously in background mode. It can be when the user taps the app icon on the home screen or the application list or switching to it from the currently running application list.
 
 ## Page State Events
 
@@ -47,5 +47,5 @@ Occurs when the page is displayed to the user. It can be :
 
 You can rely on it to create or update your view to latest changes.
 
-When coming back from background mode, OnPageShown occurs **after** onAppForeground.
+When coming back from background mode, OnPageShown is fired **after** onAppForeground.
 
