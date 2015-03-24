@@ -9,6 +9,7 @@ The pages below detail how to use them :
 * [sending events to the other side](Sending-events)
 * [receiving events from the other side](Receiving-events)
 * [Advanced event usage](Advanced-event-usage)
+* [Web Lifecycle Events](Cobalt-Web-Lifecycle-Events)
 
 ## JSON powered
 
