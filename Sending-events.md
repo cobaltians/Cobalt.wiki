@@ -3,6 +3,7 @@ This page describes how to send events from the web side to the native side and 
 * [Introduction to Cobalt Events](Introduction-to-Cobalt-Events)
 * [receiving events from the other side](Receiving-events)
 * [Advanced event usage](Advanced-event-usage)
+* [Web Lifecycle Events](Cobalt-Web-Lifecycle-Events)
 
 ## Sending Events from web to native
 
