@@ -1,10 +1,12 @@
 _new in Cobalt 0.3_
 
-Cobalt automatically sends events to your webpages to notice you about the application state changes.
+Cobalt automatically sends events to the webpages to notice te web developper about the application state changes.
 
 There is two category of events which are explained below:
 * Application state events
 * Page State Events
+
+All those events are classic [Cobalt Events](https://github.com/cobaltians/cobalt/wiki/Receiving-events) sent to the web side only.
 
 ## Events workflow
 
