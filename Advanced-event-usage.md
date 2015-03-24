@@ -3,6 +3,7 @@ Previous pages describes how to use basic events.
 * [Introduction to Cobalt Events](Introduction-to-Cobalt-Events)
 * [Sending events to the other side](Sending-events)
 * [receiving events from the other side](Receiving-events)
+* [Web Lifecycle Events](Cobalt-Web-Lifecycle-Events)
 
 If you want to go further and create your own JSON message structure, you will have to use some advanced functions.
 
