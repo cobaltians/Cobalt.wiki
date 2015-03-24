@@ -1,3 +1,5 @@
+_new in Cobalt 0.3_
+
 Cobalt automatically sends events to your webpages to notice you about the application state changes.
 
 There is two category of events which are explained below:
