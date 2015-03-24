@@ -17,6 +17,7 @@ Welcome to the cobalt documentation !
 * [Sending events](Sending-events)
 * [Receiving events](Receiving-events)
 * [Advanced events](Advanced-event-usage)
+* [Web Lifecycle Events](Cobalt-Web-Lifecycle-Events)
 
 ### Cobalt Navigation Guide
 
