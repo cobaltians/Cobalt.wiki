@@ -91,7 +91,7 @@ Here is an example :
 
     cobalt.addEventListener("multiply", function(data, callback){
         var result = data.a * data.b
-        cobalt.sendCallback(callback, { result : data })
+        cobalt.sendCallback(callback, { result : result })
     });
 
 
