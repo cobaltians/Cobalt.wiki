@@ -3,6 +3,7 @@ This page describes how to receive events from the web side or from the native s
 * [Introduction to Cobalt Events](Introduction-to-Cobalt-Events)
 * [Sending events to the other side](Sending-events)
 * [Advanced event usage](Advanced-event-usage)
+* [Web Lifecycle Events](Cobalt-Web-Lifecycle-Events)
 
 ## Receiving Events on the web side
 
