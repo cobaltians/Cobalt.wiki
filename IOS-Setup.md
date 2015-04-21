@@ -14,14 +14,6 @@ Drag and drop the **cobalt/sources/iOS/Cobalt/Cobalt** folder in your new projec
 
 Do not tick the "copy items[...]" option if you are using an under-development version of Cobalt and want your Cobalt code within your Xcode project to be updated as you update Cobalt.
 
-### As library
-
-Once your project is created, get the last release, then import the `distribution/iOS/Cobalt` folder into your workspace frameworks.
-
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import-cobalt-as-library.png?raw=true)
-
-That's it.
-
 ## Adding a www folder
 
 This folder contains the web part of the application : web pages, styles, javascript libraries.
