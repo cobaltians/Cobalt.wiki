@@ -8,8 +8,6 @@ Just keep in mind that Cobalt supports Android 2.2+ only.
 
 ## Adding Cobalt 
 
-### As a project library
-
 Once your Android project is created, import the Cobalt project into your workspace:
 * Select **File > Import**.
 * Select **Android > Existing Android Code Into Workspace** and click **Next**.
@@ -19,12 +17,6 @@ Once your Android project is created, import the Cobalt project into your worksp
 Then, add a reference to the Cobalt library project in your Android project by following these steps:
 
 * [Referencing a Library Project | Android Developers](http://developer.android.com/tools/projects/projects-eclipse.html#ReferencingLibraryProject)
-
-### As a private library
-
-Unfortunately, we can't provide a private library yet as Android library projects can't be exported into a JAR as a binary file [(Source)](https://developer.android.com/tools/projects/index.html#considerations). 
-
-However, we expect to be able to do so with the new `.aar` bundle format introduced with Android Studio [(Source)](http://tools.android.com/tech-docs/new-build-system/aar-format).
 
 ## Adding the Web resources folder
 
