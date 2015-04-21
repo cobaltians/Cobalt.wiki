@@ -26,11 +26,11 @@ cobalt.conf must be in your www root.
 
 ### Add your web sources and use cobalt.js 
 
-Organize your sources the way you want. If you need some examples, check out the [cobalt/samples](https://github.com/cobaltians/cobalt/tree/0.3/samples) folder. Just keep in mind that each page is a html file and use localStorage to keep a context between them.
+Organize your sources the way you want. If you need some examples, check out the [cobalt/samples](https://github.com/cobaltians/cobalt/tree/0.3-dev/samples) folder. Just keep in mind that each page is a html file and use localStorage to keep a context between them.
 
 All your html pages will have to load the cobalt.js file corresponding to your current OS.
 
-* **Download the cobalt production files from [cobalt/distribution/web](https://github.com/cobaltians/cobalt/tree/0.3/distribution/web)**
+* **Download the cobalt production files from [cobalt/distribution/web](https://github.com/cobaltians/cobalt/tree/0.3-dev/distribution/web)**
 
 If you use cobalt for a real-world app and have no means to edit anything in cobalt, use the minified version.
 
