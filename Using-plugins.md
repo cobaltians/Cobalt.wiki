@@ -2,11 +2,7 @@
 
 First of all, follow the steps to [create your Android project with Cobalt](Android-Setup) if you have not done yet.
 
-Then [add all your Cobalt plugin projects as project libraries](Android-Setup#as-a-project-library) as you have done for the Cobalt library. Each plugin will have to be linked to the Cobalt library to work. You can find some plugins in our [Cobaltians Plugins Repository](https://github.com/cobaltians/plugins).
-
-Enable the Manifest Merger by adding the following line to the end of the `project.properties` file of your Android project:
-
-    manifestmerger.enabled=true
+Then [add all your Cobalt plugin modules](Android-Setup#adding-cobalt) as you have done for the Cobalt one. You can find some plugins in our [Cobaltians Plugins Repository](https://github.com/cobaltians/plugins).
 
 Then follow the steps in the [Web part](#create-the-web-link) section.
 
