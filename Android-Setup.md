@@ -8,15 +8,10 @@ Just keep in mind that Cobalt supports Android 2.2+ only.
 
 ## Adding Cobalt 
 
-Once your Android project is created, import the Cobalt project into your workspace:
-* Select **File > Import**.
-* Select **Android > Existing Android Code Into Workspace** and click **Next**.
-* Browse to the Cobalt directory and then to the Android sources folder `<cobalt>/sources/Android/Cobalt/`.
-* Click **Finish** to import the project.
-
-Then, add a reference to the Cobalt library project in your Android project by following these steps:
-
-* [Referencing a Library Project | Android Developers](http://developer.android.com/tools/projects/projects-eclipse.html#ReferencingLibraryProject)
+Once your Android project is created, import the Cobalt module into your project:
+* Select **File > Import Module...**,
+* Browse to the Cobalt directory and then to the Android sources folder `<cobalt>/sources/Android/cobalt/` and click **Choose**,
+* Click **Finish** to import the module.
 
 ## Adding the Web resources folder
 
