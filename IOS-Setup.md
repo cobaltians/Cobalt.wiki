@@ -4,8 +4,6 @@
 
 ## Adding Cobalt 
 
-### Using source files
-
 Once your project is created, import the Cobalt framework in your workspace too by cloning it from Github.
 
 Drag and drop the **cobalt/sources/iOS/Cobalt/Cobalt** folder in your new project Frameworks folder.
