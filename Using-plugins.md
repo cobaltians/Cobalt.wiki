@@ -8,7 +8,7 @@ Enable the Manifest Merger by adding the following line to the end of the `proje
 
     manifestmerger.enabled=true
 
-Then follow the steps in the [Web part](#web-part) section.
+Then follow the steps in the [Web part](#create-the-web-link) section.
 
 ## On iOS
 
