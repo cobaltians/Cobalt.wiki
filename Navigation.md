@@ -23,9 +23,7 @@ On iOS, the new view slides-in from the right of the screen.
 
 With this action, the current view is closed and Cobalt comes back to the latest page in the current navigation. On iOS, there is a slide back transition and on Android, the activity is closed.
 
-<!---
 Optionally, pop can take the same 'page' and 'controller' parameters than a push. In this case, Cobalt will try to pop to the last occurrence of view using this combinaison in the navigation history.
--->
 
 ### modal
 
@@ -45,14 +43,10 @@ There is a discussion on the bug tracker about whether the modal/dismiss feature
 
 **modal and dismiss are only available on iOS and Android**
 
-
-<!---
 ### replace
 
-With this action, cobalt will replace the current page with the page you want without changing the app history. The whole Activity or controller is replaced with no animation. You can use this for a multiple steps form, an ad, or a side-menu implementation.
+With this action, cobalt will replace the current page with the page you want without changing the app history. The whole Activity or controller is replaced with no animation. You can use this for examples for a multiple steps form, an ad, or a side-menu implementation.
 
-You can test this feature in the "navReplace" page of the Catalog sample app. Added in Cobalt 0.2.7.
--->
 
 ### Examples
 
@@ -62,12 +56,16 @@ Some navigate examples :
     cobalt.navigate("push","user_list.html")
     //pop the current page
     cobalt.navigate("pop")
+    //pop to a previous one
+    cobalt.navigate("pop", "previous.html", "myPreviousController")
     //push user_list.html in MyCustomControllerName controller (should be defined in cobalt.conf)
     cobalt.navigate("push","user_list.html","MyCustomControllerName")
     //open user_options.html in a modal in the  XYZController controller (should be defined in cobalt.conf)
     cobalt.navigate("modal","user_options.html","XYZController")
     //close the current modal
     cobalt.navigate("dismiss")
+    //replace current page with another
+    cobalt.navigate("replace","user_list.html","MyCustomControllerName")
 
 ## The cobalt.conf file
 
