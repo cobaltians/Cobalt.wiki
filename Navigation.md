@@ -56,14 +56,17 @@ Some navigate examples :
     cobalt.navigate("push","user_list.html")
     //pop the current page
     cobalt.navigate("pop")
-    //pop to a previous one
-    cobalt.navigate("pop", "previous.html", "myPreviousController")
     //push user_list.html in MyCustomControllerName controller (should be defined in cobalt.conf)
     cobalt.navigate("push","user_list.html","MyCustomControllerName")
     //open user_options.html in a modal in the  XYZController controller (should be defined in cobalt.conf)
+
     cobalt.navigate("modal","user_options.html","XYZController")
     //close the current modal
     cobalt.navigate("dismiss")
+
+    //new in 0.3
+    //pop to a previous one
+    cobalt.navigate("pop", "previous.html", "myPreviousController")
     //replace current page with another
     cobalt.navigate("replace","user_list.html","MyCustomControllerName")
 
