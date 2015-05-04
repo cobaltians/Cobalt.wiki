@@ -14,7 +14,7 @@ This function allows you to do different kinds of navigation actions.
 
 * _**controller**_ is the name of the view you want to load. This view should be defined in the [cobalt.conf](cobalt.conf) file. This parameter is useful for the "push" and "modal" types but not required.
 
-* _**animated**_ : Define if the page transition should be animated of not. Used for "replace" action only. Default to True.
+* _**animated**_ : Define if the page transition should be animated or not. Used for "replace" action only. Default to True.
 
 ### push
 
