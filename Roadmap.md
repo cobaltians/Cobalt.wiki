@@ -4,6 +4,7 @@ Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/
 
 * Enhance Web/Native communication pipe for iOS 7+,
 * Add page events (onBackground, onForeground, onPageShown),
+* Enhance navigation : Replace, popTo.
 * Android Studio compliance
 
 ## 0.4 Easy install
@@ -18,7 +19,7 @@ Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/
 
 * Add Android app bar / iOS navigation bar and customization,
 * external fonts for native bars icons
-* Enhance navigation : Replace, popTo and transitions settings.
+* Enhance navigation : transitions settings.
 
 ## 0.6
 
