@@ -10,9 +10,11 @@ This function allows you to do different kinds of navigation actions.
 
 * _**action**_ : you can choose between "push", "pop", "modal" and "dismiss" for the _action_ parameter.
 
-* _**page**_ is the html page you want to load from the root web folded. This parameter is required for the "push" and "modal" types.
+* _**page**_ is the html page you want to load from the root web folder. This parameter is required for the "push" and "modal" types.
 
 * _**controller**_ is the name of the view you want to load. This view should be defined in the [cobalt.conf](cobalt.conf) file. This parameter is useful for the "push" and "modal" types but not required.
+
+* _**animated**_ : Define if the page transition should be animated of not. Default to True.
 
 ### push
 
