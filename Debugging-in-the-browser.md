@@ -33,9 +33,9 @@ Let say you have set a nice event handler in your web page and you want to test 
         }
     });
 
-Cobalt events are added to the cobalt.userEvents object. Open your console and try :
+Cobalt events are added to the cobalt.events object. Open your console and try :
 
-     cobalt.userEvents.sayHello({ some : "values" })
+     cobalt.events.sayHello({ some : "values" })
 
 Here it is :)
 
