@@ -1,16 +1,10 @@
-Current stable release is [0.2.6](https://github.com/cobaltians/cobalt/releases/tag/v0.2.6).
+Current stable release is [0.3](https://github.com/cobaltians/cobalt/releases/tag/v0.3.0).
 
-## 0.3 Core new features
-
-* Enhance Web/Native communication pipe for iOS 7+,
-* Add page events (onBackground, onForeground, onPageShown),
-* Enhance navigation : Replace, popTo.
-* Android Studio compliance
-
-## 0.4 Easy install
+## 0.4 Easy install and JS improvements
 
 * AAR library for Cobalt Android
 * Cocoa pods library for Cobalt iOS
+* Enhance navigation and debugging on the web side
 * new and simple installation documentation
 * cobalt.conf optional packages prefix for android
 * remove BB10 and Tizen from source code and documentation
