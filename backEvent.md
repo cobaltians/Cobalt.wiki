@@ -1,8 +1,6 @@
-On some platforms and devices, a back button allows you to go to the previous page.
+On Android, a back button allows you to go to the previous page.
 
-Android is the most popular but there is also a "swipe back" gesture on BlackBerry 10 and a back button on Tizen. In fact, iOS is the exception.
-
-Anyway, sometimes, you will need to : 
+Sometimes, you will need to :
 
 * **disable this back button**, 
 * ask the user before quitting an app,

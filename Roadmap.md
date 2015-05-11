@@ -1,16 +1,9 @@
-Current stable release is [0.3](https://github.com/cobaltians/cobalt/releases/tag/v0.3.0).
+Current stable release is [0.4](https://github.com/cobaltians/cobalt/releases/tag/v0.4.0).
 
-## 0.4 Easy install and JS improvements
-
-* AAR library for Cobalt Android
-* Cocoa pods library for Cobalt iOS
-* Enhance navigation and debugging on the web side
-* new and simple installation documentation
-* cobalt.conf optional packages prefix for android
-* remove BB10 and Tizen from source code and documentation
 
 ## 0.5 
 
+* Add/remove plugins from the CLI
 * Add Android app bar / iOS navigation bar and customization,
 * external fonts for native bars icons
 * Enhance navigation : transitions settings.
@@ -18,8 +11,10 @@ Current stable release is [0.3](https://github.com/cobaltians/cobalt/releases/ta
 ## 0.6
 
 * Protocol and Interfaces rework
+* iOS WKWebview
 * starting WP8 branch
 * bugfixes
+
 
 ## Website update
 * Cobalt Blog
