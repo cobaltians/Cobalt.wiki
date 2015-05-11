@@ -3,15 +3,15 @@ Welcome to the cobalt documentation !
 Before you start, did you read this ?
 
 * [installing Cobalt](/)
-* [introduction to Cobalt](wiki/cobalt-intro)
+* [introduction to Cobalt](wiki/cobalt-intro) (TODO)
 
 ### A brief look on features
 
-* [Features list](wiki/Features) 
+* [Features list](wiki/Features) (TODO, move it here)
 
 ### Organise your code
 
-* [Web initialization](wiki/Web-Setup)
+* [Web initialization](wiki/Web-Setup) (TODO, simplify)
 * [Debugging in the browser](Debugging in the browser)
 
 
@@ -32,16 +32,17 @@ Before you start, did you read this ?
 
 * [Removing the top bar](wiki/Removing-the-top-bar)
 * Adding Cobalt to an existing project
-  * [Android Setup](wiki/Android-Setup)
-  * [iOS Setup](wiki/iOS-Setup)
+  * [Android Setup](wiki/Android-Setup) (TODO, MAJ)
+  * [iOS Setup](wiki/iOS-Setup)  (TODO, MAJ)
 * Customizing your hybrid views
   * [On Android](wiki/Customizing-your-hybrid-views-on-Android)
   * [On iOS](wiki/Customizing-your-hybrid-views-on-iOS)
-* Handle multiple Cobalt webviews on the same screen
+* Handle multiple Cobalt webviews on the same screen  (TODO)
 
 
 ### Cobalt Plugins Guide
 
+* Using the CLI (TODO)
 * [Introduction to Cobalt plugins](wiki/Plugins)
 * [Using plugins](wiki/Using-plugins)
 * [Creating plugins](wiki/Creating-plugins)
