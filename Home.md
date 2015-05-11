@@ -1,16 +1,25 @@
 Welcome to the cobalt documentation !
 
+Before you start, did you read this ?
+
+* [installing Cobalt](/)
+* [introduction to Cobalt](wiki/cobalt-intro)
+
+### A brief look on features
+
 * [Features list](wiki/Features) 
-* [Roadmap](wiki/Roadmap) 
-* [FAQ](wiki/FAQ)
 
-### Startup Guide
+### Organise your code
 
-* [Android Setup](wiki/Android-Setup)
-* [iOS Setup](wiki/iOS-Setup)
 * [Web initialization](wiki/Web-Setup)
 * [Debugging in the browser](Debugging in the browser)
- 
+
+
+### Cobalt Navigation Guide
+
+* [Introduction to Cobalt navigation](wiki/navigation)
+* [The cobalt.conf file](wiki/cobalt.conf)
+
 ### Cobalt Events Guide
 
 * [Introduction to Cobalt Events](wiki/Introduction-to-Cobalt-Events)
@@ -19,20 +28,17 @@ Welcome to the cobalt documentation !
 * [Advanced events](Advanced-event-usage)
 * [Web Lifecycle Events](Cobalt-Web-Lifecycle-Events)
 
-### Cobalt Navigation Guide
-
-* [Introduction to Cobalt navigation](wiki/navigation)
-* [The cobalt.conf file](wiki/cobalt.conf)
-
 ### Hybrid Views Guide
 
 * [Removing the top bar](wiki/Removing-the-top-bar)
-* Using a Cobalt view in a part of your native app
+* Adding Cobalt to an existing project
+  * [Android Setup](wiki/Android-Setup)
+  * [iOS Setup](wiki/iOS-Setup)
 * Customizing your hybrid views
   * [On Android](wiki/Customizing-your-hybrid-views-on-Android)
   * [On iOS](wiki/Customizing-your-hybrid-views-on-iOS)
 * Handle multiple Cobalt webviews on the same screen
-* ...
+
 
 ### Cobalt Plugins Guide
 
@@ -41,6 +47,7 @@ Welcome to the cobalt documentation !
 * [Creating plugins](wiki/Creating-plugins)
 
 
-### Going further
+### More about this project
 
+* [Roadmap](wiki/Roadmap) 
 * [Contribute](wiki/Contribute)
