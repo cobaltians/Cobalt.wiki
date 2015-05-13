@@ -1,24 +1,40 @@
 Welcome to the cobalt documentation !
 
-Before you start, did you read this ?
+First, please, read this little intro of Cobalt Framework to understand the basic principles :
 
-* [installing Cobalt](/)
 * [introduction to Cobalt](wiki/cobalt-intro) (TODO)
 
-### A brief look on features
+### Key Features
 
-* [Features list](wiki/Features) (TODO, move it here)
+* [Pull-To-Refresh](wiki/PullToRefresh)
+* [Infinite Scroll](wiki/infinite-Scroll)
+* [Ajax](wiki/ajax)
+* [LocalStorage](wiki/LocalStorage)
+* [Custom alerts](wiki/alerts)
+* [Toasts](wiki/toasts)
+* [Web Layers](wiki/webLayers)
+* [datePicker](wiki/datePicker)
+* [openExternalUrl](wiki/openExternalUrl)
 
-### Organise your code
 
-* [Web initialization](wiki/Web-Setup) (TODO, simplify)
-* [Debugging in the browser](Debugging in the browser)
+### Get Started
+
+* [install Cobalt](/readme)
+* [Using the CLI](wiki/cobaltians-cli) (TODO)
+* [Organize your web code](wiki/Web-Setup) (TODO, simplify)
+* [Develop and debug in the browser](wiki/Debugging-in-the-browser)
+* [Using Logs](wiki/log)
+
 
 
 ### Cobalt Navigation Guide
 
 * [Introduction to Cobalt navigation](wiki/navigation)
+  * [Push](navigation#push) and [Pop](navigation#pop)  * [Pop-To](navigation#pop)
+  * [Modal](navigation#modal) and [Dismiss](navigation#dismiss)
+  * [Replace](navigation#replace)
 * [The cobalt.conf file](wiki/cobalt.conf)
+* [Handling the back button](backEvent)
 
 ### Cobalt Events Guide
 
@@ -32,17 +48,16 @@ Before you start, did you read this ?
 
 * [Removing the top bar](wiki/Removing-the-top-bar)
 * Adding Cobalt to an existing project
-  * [Android Setup](wiki/Android-Setup) (TODO, MAJ)
-  * [iOS Setup](wiki/iOS-Setup)  (TODO, MAJ)
+  * [On Android](wiki/Android-Setup) (TODO, MAJ)
+  * [On iOS](wiki/iOS-Setup) (TODO, MAJ)
 * Customizing your hybrid views
   * [On Android](wiki/Customizing-your-hybrid-views-on-Android)
   * [On iOS](wiki/Customizing-your-hybrid-views-on-iOS)
-* Handle multiple Cobalt webviews on the same screen  (TODO)
+* Handle multiple Cobalt webviews on the same screen(TODO)
 
 
 ### Cobalt Plugins Guide
 
-* Using the CLI (TODO)
 * [Introduction to Cobalt plugins](wiki/Plugins)
 * [Using plugins](wiki/Using-plugins)
 * [Creating plugins](wiki/Creating-plugins)
