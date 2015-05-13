@@ -15,16 +15,17 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 * [Web Layers](wiki/webLayers)
 * [datePicker](wiki/datePicker)
 * [openExternalUrl](wiki/openExternalUrl)
+* [platformInfos](wiki/platformInfos)
 
 
 ### Get Started
 
 * [install Cobalt](/readme)
-* [Using the CLI](wiki/cobaltians-cli) (TODO)
+* [Use the CLI](wiki/cobaltians-cli) (TODO)
 * [Organize your web code](wiki/Web-Setup) (TODO, simplify)
 * [Develop and debug in the browser](wiki/Debugging-in-the-browser)
-* [Using Logs](wiki/log)
-
+* [Use Logs](wiki/log)
+
 
 
 ### Cobalt Navigation Guide

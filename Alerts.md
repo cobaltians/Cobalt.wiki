@@ -55,15 +55,7 @@ Example
 
 ## When debugging
 
-When using the debugInBrowser boolean for debugging in the browser, the browser will show a prompt.
-
-Here is what it looks like in Chrome :
-
-![Image](pictures/alerts_debug.png?raw=true)  
-
-This will help you debugging your app and check if your callbacks are ok.
-
-
+When using the debugInBrowser boolean for debugging in the browser, the browser will show a prompt. Read more in the [Debuging in the browser page](Debugging-in-the-browser)
 
 ## Under the hood
 
