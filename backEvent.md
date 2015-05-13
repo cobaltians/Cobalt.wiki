@@ -35,13 +35,18 @@ In the Catalog sample app, on index.html page, we ask the user to confirm before
 	    debug : true,
 	    events:{
 	        "onBackButtonPressed":function(data, callback){
-	            cobalt.alert('Quit ?',"Are you sure you want to quit the app ?", ["Yeah","No"],{ callback:function(params){
-		            if (params.index===0){
-	                    //allow quitting
-			            cobalt.sendCallback(callback,{value : true});
-		            }
-	            }})
-	        }
+                cobalt.alert({
+                    title : 'Quit ?',
+                    message : "Are you sure you want to quit the app ?",
+                    buttons : ["Yes","No"],
+                    callback:function(data){
+                        if (data.index===0){
+                            //allow quitting
+                            cobalt.sendCallback(callback,{value : true});
+                        }
+                    }
+                });
+            }
 	    }
 	});
 
