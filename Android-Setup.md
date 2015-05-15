@@ -20,7 +20,7 @@ This folder contains the Web side of your app: Web pages, styles, javascript lib
 By default, this folder is located at `<hello>/assets/www`, but you can override its path this way:
 * Create an Application class inheriting from android.app.Application,
 * Override the onCreate method and call `Cobalt.getInstance(this).setResourcePath("www/")`,
-* `Cobalt.getInstance(this).setPackageName(getPackageName())`,
+`Cobalt.getInstance(this).setPackageName(getPackageName())`,
 * Update the `android:name` attribute of the `application` element of your `AndroidManifest.xml` file to match your Application class name.
 
 ## Initializing the Web side
