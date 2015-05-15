@@ -82,7 +82,7 @@ The shortest version of this file is something like that :
         "controllers": {
             "default": {
                 "ios": "ViewController",
-                "android": "fr.example.myapplication.MyActivity",
+                "android": "MyActivity",
             }
         }
     }
