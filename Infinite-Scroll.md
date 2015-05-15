@@ -20,7 +20,7 @@ Here is an example :
         "controllers": {
             "default": {
                 "ios": "ViewController",
-                "android": "com.example.myapplication.MyActivity",
+                "android": "MyActivity",
                 "infiniteScroll": true
             }
         }
