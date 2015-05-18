@@ -9,7 +9,7 @@ Cobalt offers, since version 0.4 or 0.5, a....
         "controllers": {
             "default": {
                 "ios": "SimpleController",
-                "android": "SimpleHybridActivity",
+                "android": ".SimpleHybridActivity",
                 "pullToRefresh": true,
                 "infiniteScroll": true,
                 "bars": {

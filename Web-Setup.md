@@ -15,7 +15,7 @@ The minimal cobalt.conf file should be like this :
         "controllers": {
             "default": {
                 "ios": "ViewController",
-                "android": "MyActivity"
+                "android": ".MyActivity"
             }
         }
     }
