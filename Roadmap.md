@@ -2,18 +2,22 @@ Current stable release is [0.3](https://github.com/cobaltians/cobalt/releases/ta
 
 ## 0.4 Easy install and JS improvements
 
-* AAR library for Cobalt Android
-* Cocoa pods library for Cobalt iOS
-* Enhance navigation and debugging on the web side
-* new and simple installation documentation
+* Enhance debugging on the web side
+* Enhance navigation & add ability to custom transitions
+* Cobalt CLI : new and simple installation documentation
 * cobalt.conf optional packages prefix for android
 * remove BB10 and Tizen from source code and documentation
+
+
+## 0.4.1
+* AAR library for Cobalt Android
+* Cocoa pods library for Cobalt iOS
+
 
 ## 0.5 
 
 * Add Android app bar / iOS navigation bar and customization,
 * external fonts for native bars icons
-* Enhance navigation : transitions settings.
 
 ## 0.6
 
