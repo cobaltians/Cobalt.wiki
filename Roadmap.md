@@ -6,7 +6,14 @@ The roadmap below may change. If you think something is urgent, please get in to
 
 We plan to release a 1.0 this year. We are still in 0.x mode but you can already rely on Cobalt for real world apps.
 
-## 0.5 Refactoring on the native side
+## 0.4.1 Enhance navigation
+
+* native transitions settings.
+* cobalt.navigate.push with data
+* Add cross-WebView notification plugin,
+
+
+## 0.5 Refactoring on the native side
 
 * Protocol and Interfaces rework for simpler partial usage of Cobalt in a native app
 * Enhance documentation on hybrid views
@@ -22,28 +29,22 @@ We plan to release a 1.0 this year. We are still in 0.x mode but you can already
 
 * "CLI invade" to add Cobalt to an existing native project
 
-## 0.5.3 Enhance navigation
 
-* native transitions settings.
-* cobalt.navigate.push with data
-* Add cross-WebView notification plugin,
-
-
-## 0.5.4 More Samples
+## 0.5.3 More Samples
 
 * Side menu sample
 * List>Detail Sample
 * Event Management Sample App
 
 
-## 0.5.5 Common tools plugins
+## 0.5.4 Common tools plugins
 
 * action picker
 * Add device informations plugin,
 * hour, week, month pickers
 
 
-## 0.5.1 CLI plugins
+## 0.5.5 CLI plugins
 
 * Add/remove plugins from the CLI
 
@@ -56,7 +57,14 @@ We plan to release a 1.0 this year. We are still in 0.x mode but you can already
 ## 0.6.1 Doxygen
 
 * API documentation Doxygen-generated
-* Having a lovely documentation website## 1.0 Cleaning up
+* Having a lovely documentation website## 0.7 Enhance storage
+
+* simplifier cobalt.storage
+* add cobalt.sessionStorage or expiry to keys
+* use a real bdd for both OS?
+* enable storage access from native side
+
+## 1.0 Cleaning up
 
 * Everything is perfect, add a flower on the top and release 1.0 :)## On our mind, but not on roadmap yet
 
