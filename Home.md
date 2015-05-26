@@ -4,6 +4,15 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 
 * [introduction to Cobalt](wiki/cobalt-intro) (TODO)
 
+
+### Get Started
+
+* [install Cobalt](/readme)
+* [Organize your web code](wiki/Web-Setup) (TODO, simplify)
+* [Develop and debug in the browser](wiki/Debugging-in-the-browser)
+* [Use Logs](wiki/log)
+
+
 ### Key Features
 
 * [Pull-To-Refresh](wiki/PullToRefresh)
@@ -16,15 +25,6 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 * [datePicker](wiki/datePicker)
 * [openExternalUrl](wiki/openExternalUrl)
 * [platformInfos](wiki/platformInfos)
-
-
-### Get Started
-
-* [install Cobalt](/readme)
-* [Use the CLI](wiki/cobaltians-cli) (TODO)
-* [Organize your web code](wiki/Web-Setup) (TODO, simplify)
-* [Develop and debug in the browser](wiki/Debugging-in-the-browser)
-* [Use Logs](wiki/log)
 
 
 
