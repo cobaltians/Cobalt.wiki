@@ -13,6 +13,8 @@ Current stable release is [0.3](https://github.com/cobaltians/cobalt/releases/ta
 * AAR library for Cobalt Android
 * Cocoa pods library for Cobalt iOS
 
+## 0.4.2
+* cobalt.navigate.push with data
 
 ## 0.5 
 
