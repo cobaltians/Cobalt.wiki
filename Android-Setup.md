@@ -1,14 +1,12 @@
-## Creating an Android Project
+## Adding Cobalt to an Android Project
 
-We will not teach you how to create an Android project, Google does it better than us ;)
+This page describes how to add Cobalt to an existing Android Project with Android Studio.
 
-* [Creating an Android project | Android Developers](http://developer.android.com/training/basics/firstapp/creating-project.html)
-
-Just keep in mind that Cobalt supports Android 2.2+ only.
+If you want to create a new project, you'd better use the CLI, as described [here](https://github.com/cobaltians/cobalt), it's a way more easy technique for newcomers.
 
 ## Adding Cobalt 
 
-Once your Android project is created, import the Cobalt module into your project:
+Import the Cobalt module into your project:
 * Select **File > Import Module...**,
 * Browse to the Cobalt directory and then to the Android sources folder `<cobalt>/sources/Android/cobalt/` and click **Choose**,
 * Click **Finish** to import the module.

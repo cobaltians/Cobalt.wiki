@@ -49,12 +49,12 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 
 * [Removing the top bar](wiki/Removing-the-top-bar)
 * Adding Cobalt to an existing project
-  * [On Android](wiki/Android-Setup) (TODO, MAJ)
-  * [On iOS](wiki/iOS-Setup) (TODO, MAJ)
+  * [On Android](wiki/Android-Setup)
+  * [On iOS](wiki/iOS-Setup)
 * Customizing your hybrid views
   * [On Android](wiki/Customizing-your-hybrid-views-on-Android)
   * [On iOS](wiki/Customizing-your-hybrid-views-on-iOS)
-* Handle multiple Cobalt webviews on the same screen(TODO)
+* Handle multiple Cobalt webviews on the same screen (TODO)
 
 
 ### Cobalt Plugins Guide

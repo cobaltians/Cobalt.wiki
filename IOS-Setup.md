@@ -1,18 +1,21 @@
-## create a new IOS project
+## Adding Cobalt to an iOS Project
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/newProject_ios.png?raw=true)  
+This page describes how to add Cobalt to an existing iOS Project with XCode.
+
+If you want to create a new project, you'd better use the CLI, as described [here](https://github.com/cobaltians/cobalt), it's a way more easy technique for newcomers.
+
 
 ## Adding Cobalt 
 
-Once your project is created, import the Cobalt framework in your workspace too by cloning it from Github.
+Once your project is opened, import the Cobalt framework in your workspace by cloning it from Github.
 
-Drag and drop the **cobalt/sources/iOS/Cobalt/Cobalt** folder in your new project Frameworks folder.
+Then, drag and drop the **cobalt/sources/iOS/Cobalt/Cobalt** folder in your new project Frameworks folder.
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import_Cobalt_IOS.png?raw=true)
 
 Do not tick the "copy items[...]" option if you are using an under-development version of Cobalt and want your Cobalt code within your Xcode project to be updated as you update Cobalt.
 
-## Adding a www folder
+## Linking to a www folder
 
 This folder contains the web part of the application : web pages, styles, javascript libraries.
 
