@@ -55,11 +55,11 @@ Cobalt is free. Make your choice! :)
 
 Despite the hype around Ionic Framework those days (Good work, guys!), Ionic is still a UI framework. No native components or navigation. Unless you have very good Javascript and CSS skills, you will hit the same limits than PhoneGap as much as your app grows.
 
-## Who is behind Cobalt ?
+## Who is behind Cobalt?
 
 The most active cobaltians are for the moment the [Kristal](http://www.kristal.io) crew. People at [Yool](http://getyool.co) are also helping a lot. 
 
-As an Open Source project, we are more than happy to work with others ! Have a look on our [contribute page](contribute).
+As an Open Source project, we are more than happy to work with others! Have a look on our [contribute page](contribute).
 
 
 # Submit your questions!
