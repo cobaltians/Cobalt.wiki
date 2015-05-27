@@ -13,11 +13,11 @@ We will add more information about this soon. In the meanwhile, have a look on [
 
 ## Do I need native skills?
 
-It depends : If you only want to display a few HTML pages in a native navigation, you will only need to have the skill to create an Android or iOS project and compile it.
+It depends : If you only want to display a few HTML pages in a native navigation, you will only need to have the install native IDEs, open an Android or iOS project and press the play button.
 
-If you want to use some plugins, it can also be done with a low level of iOS/Android.
+If you want to use some plugins, you will need a low level of iOS/Android knowledge.
 
-But if you want to create a real hybrid app, mixing both native and web, well, you will definitely need some native skills, or friends...
+If you want to create a real hybrid app, mixing both native and web, well, then you will definitely need some native skills, or friends...
 
 ## Is Cobalt free to use?
 
@@ -57,7 +57,9 @@ Despite the hype around Ionic Framework those days (Good work, guys!), Ionic is 
 
 ## Who is behind Cobalt ?
 
-The most active cobaltians are for the moment the [Haploid](http://www.haploid.fr) crew. But, as an Open Source project, Cobalt is waiting for your inputs as well! Come and share your ideas, plugins or pull requests!
+The most active cobaltians are for the moment the [Kristal](http://www.kristal.io) crew. People at [Yool](http://getyool.co) are also helping a lot. 
+
+As an Open Source project, we are more than happy to work with others ! Have a look on our [contribute page](contribute).
 
 
 # Submit your questions!
