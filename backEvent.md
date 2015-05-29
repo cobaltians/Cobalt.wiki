@@ -1,8 +1,6 @@
-On some platforms and devices, a back button allows you to go to the previous page.
+On Android, a back button allows you to go to the previous page.
 
-Android is the most popular but there is also a "swipe back" gesture on BlackBerry 10 and a back button on Tizen. In fact, iOS is the exception.
-
-Anyway, sometimes, you will need to : 
+Sometimes, you will need to :
 
 * **disable this back button**, 
 * ask the user before quitting an app,
@@ -37,13 +35,18 @@ In the Catalog sample app, on index.html page, we ask the user to confirm before
 	    debug : true,
 	    events:{
 	        "onBackButtonPressed":function(data, callback){
-	            cobalt.alert('Quit ?',"Are you sure you want to quit the app ?", ["Yeah","No"],{ callback:function(params){
-		            if (params.index===0){
-	                    //allow quitting
-			            cobalt.sendCallback(callback,{value : true});
-		            }
-	            }})
-	        }
+                cobalt.alert({
+                    title : 'Quit ?',
+                    message : "Are you sure you want to quit the app ?",
+                    buttons : ["Yes","No"],
+                    callback:function(data){
+                        if (data.index===0){
+                            //allow quitting
+                            cobalt.sendCallback(callback,{value : true});
+                        }
+                    }
+                });
+            }
 	    }
 	});
 

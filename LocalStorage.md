@@ -61,6 +61,6 @@ Works exactly the same as the W3C's one.
 
 ## What about sessionStorage ?
 
-Well, it's not available right now. It **may** work for iOS, Tizen and Blackberry 10 but we have not tested. Meanwhile, be sure to delete all the keys you have used or make a `clear` at application start-up.
+Well, it's not available right now. It **may** work for iOS but we don't know yet.
 
-We will probably implement this once the page events feature is added to the core.
+Meanwhile, you can delete all the keys you have used or make a `clear` at application start-up with the "onAppStarted" [page event](Cobalt-Web-Lifecycle-Events).

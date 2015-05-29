@@ -12,7 +12,7 @@ Here is an example :
         "controllers": {
             "default": {
                 "ios":"ViewController",
-                "android":"com.example.myapplication.MyActivity",
+                "android":".MyActivity",
                 "pullToRefresh": true
             }
         }
@@ -57,11 +57,3 @@ On iOS, tint and text of the refresh control are customizable.
 On Android, the four colors scheme of progress animation is customizable.
 
 You can see example of this in the Cobalt Catalog app in the samples directory.
-
-
-## not available on Tizen :(
-
-On Tizen, we haven't take the time yet to code this. You can add a refresh button and send the "pullToRefresh" event to the web when the user clicks on it.
-
-If you decide to build it, we would be glad to add it to the core of Cobalt and will send you lots of love !
-

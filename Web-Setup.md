@@ -15,7 +15,7 @@ The minimal cobalt.conf file should be like this :
         "controllers": {
             "default": {
                 "ios": "ViewController",
-                "android": "com.example.MyApplication.MyActivity"
+                "android": ".MyActivity"
             }
         }
     }
@@ -30,7 +30,7 @@ Organize your sources the way you want. If you need some examples, check out the
 
 All your html pages will have to load the cobalt.js file corresponding to your current OS.
 
-* **Download the cobalt production files from [cobalt/distribution/web](https://github.com/cobaltians/cobalt/tree/0.3/distribution/web)**
+* **Download the cobalt production files from [cobalt/distribution/web](https://github.com/cobaltians/cobalt/tree/0.4/distribution/web)**
 
 If you use cobalt for a real-world app and have no means to edit anything in cobalt, use the minified version.
 

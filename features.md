@@ -4,34 +4,28 @@ An exhaustive list of Cobalt features.
 
 see each feature for details and usage.
 
-| Feature              | iOs  | Android | BlackBerry10 | Tizen | **doc state** |
-| -------------------- | ---- | ------- | ------------ | ----- | ------------- |
-| [JSON event system](Introduction-to-Cobalt-Events)   | full | full | full | full | Ok |
-| [Log](log)      | full | full | full | full | Ok |
-| [Navigation Push](navigation#push)      | full | full | full | full | Ok |
-| [Navigation Pop](navigation#pop)       | full | full | full | full | Ok |
-| [Navigation Modal](navigation#modal)    | full | ported | no | no | Ok |
-| [Navigation Dismiss](navigation#dismiss)   | full | ported | no | no | Ok |
-| [Pull-To-Refresh](PullToRefresh)      | full | full | full | no | Ok |
-| [Infinite Scroll](infinite-Scroll)      | full | full  | full  | full | Ok |
-| [Ajax](ajax)                 | full | full | fixed | full | Ok |
-| [LocalStorage](LocalStorage)                 | - | fixed | - | - | Ok |
-| [Custom alerts](alerts)         | full | full | full | full | Ok |
-| [Toasts](toasts) | full | full | no | no | Ok |
-| [Web Layers](webLayers)| full | full  | no | no | Ok |
-| [backButton / backGesture](backEvent) | - | full  | full | full | Ok |
-| [openExternalUrl](openExternalUrl) | full | full  | no | no | Ok |
-| [datePicker](datePicker) | full | full  | no | no | Ok |
-| [Plugins](Plugins) | full | full  | no | no | Ok |
+| Feature              | iOs  | Android | **doc state** |
+| -------------------- | ---- | ------- | ------------- |
+| [JSON event system](Introduction-to-Cobalt-Events)   | full | full | Ok |
+| [Log](log)      | full | full | Ok |
+| [Navigation Push](navigation#push)      | full | full | Ok |
+| [Navigation Pop](navigation#pop)       | full | full | Ok |
+| [Navigation Modal](navigation#modal)    | full | ported | Ok |
+| [Navigation Dismiss](navigation#dismiss)   | full | ported | Ok |
+| [Pull-To-Refresh](PullToRefresh)      | full | full | Ok |
+| [Infinite Scroll](infinite-Scroll)      | full | full  | Ok |
+| [Ajax](ajax)                 | full | full | Ok |
+| [LocalStorage](LocalStorage)                 | - | fixed | Ok |
+| [Custom alerts](alerts)         | full | full | Ok |
+| [Toasts](toasts) | full | full | Ok |
+| [Web Layers](webLayers)| full | full  | Ok |
+| [backButton / backGesture](backEvent) | - | full  | Ok |
+| [openExternalUrl](openExternalUrl) | full | full  | Ok |
+| [datePicker](datePicker) | full | full  | Ok |
+| [Plugins](Plugins) | full | full  | Ok |
 
 ### Planned features
 
-The following features are just on the paper for now.
-We will implement them in the coming months (see [Roadmap](Roadmap)): 
-
-* Enhance Web/Native communication pipe for iOS 7 & 8,
-* Add page events (onPause, onResume, onShow, onDisconnect, etc.),
-* Add Android action bar / iOS navigation bar customization,
-* Add Android "up" navigation style.
+See all planned core features in the [Roadmap](Roadmap) page
 
 For planned plugins, see the [plugins repository](https://github.com/cobaltians/plugins).

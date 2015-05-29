@@ -33,9 +33,9 @@ Let say you have set a nice event handler in your web page and you want to test 
         }
     });
 
-Cobalt events are added to the cobalt.userEvents object. Open your console and try :
+Cobalt events are added to the cobalt.events object. Open your console and try :
 
-     cobalt.userEvents.sayHello({ some : "values" })
+     cobalt.events.sayHello({ some : "values" })
 
 Here it is :)
 
@@ -55,14 +55,33 @@ Then, you can test you callback with something like this in the javascript conso
 
     cobalt.callbacks[2]({ result : 42});
 
+Or, easier, you can call the latest defined callback like this :
+
+    cobalt.callbacks.latest({ result : 42 });
+
+
+### Navigation
+
+Navigation is disabled in debugInBrowser mode. But if you press the 'ctrl' key of your keyboard while doing a cobalt.navigate command, we try to open or close the page in your browser. Give it a try, you may need to disable popup blocking to make it work.
+
+### Alerts
+
+Alerts are shown in a rought window.prompt. This will help you check if your callbacks are ok.
+
+Here is what it looks like in Chrome :
+
+![Image](pictures/alerts_debug.png?raw=true)  
+
+Reply with your choice index.
+
 
 ### Some things won't work
 
-* All the navigation is disabled in debugInBrowser mode. Maybe we will add a href change to allow faster debugging. In the meantime that, you will have to open the html page yourself when you call cobalt.navigate("push","foo.html") or cobalt.webLayer("show","bar.html").
 
-* Toasts will be logged instead. 
-* Alerts won't be shown at all but you will see options sent in the console.
+* Toasts will just be logged instead. 
 
 * pullToRefresh and infiniteScroll will have to be triggered by hand with cobalt.userEvents.pullToRefresh('foo','bar')
 
-More debug boolean in [cobalt.init](cobalt.init).
+### For hard times, there is more
+
+There is also a **debugInDiv** boolean to track down more things. Read more about it in [cobalt.init](cobalt.init).
