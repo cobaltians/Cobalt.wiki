@@ -2,7 +2,7 @@ Hey, thank you for coming here! :)
 
 There are several ways you can help, whether you’re a native or web programmer, designer, writer, project manager, or just willing to help. 
 
-If you’re interested in helping, the best way to connect with us is at [contact@cobaltians.org](contact@cobaltians.org) and we will work with you to get you set up to contribute.
+If you’re interested in helping, the best way to connect with us is at [contact@cobaltians.com](contact@cobaltians.com) and we will work with you to get you set up to contribute.
 
 You can help by...
 
@@ -48,7 +48,7 @@ Sign in to taiga.io and join us on our [Scrum Tool](https://tree.taiga.io/projec
 
 ## Need more information ?
 
-If you need more informations, having doubts on the way to go or have questions on how to contribute, please, please, get in touch by mail at [contact@cobaltians.org](contact@cobaltians.org) or via Twitter [@Cobaltians](http://twitter.com/cobaltians)
+If you need more informations, having doubts on the way to go or have questions on how to contribute, please, please, get in touch by mail at [contact@cobaltians.com](contact@cobaltians.com) or via Twitter [@Cobaltians](http://twitter.com/cobaltians)
 
 
 

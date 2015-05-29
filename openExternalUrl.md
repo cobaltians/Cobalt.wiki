@@ -8,7 +8,7 @@ For the moment, cobalt doesn't automatically open links with target=_blank becau
 
 example
 
-    cobalt.openExternalUrl("http://cobaltians.org")
+    cobalt.openExternalUrl("http://cobaltians.com")
 
 
 ## Under the hood
@@ -19,6 +19,6 @@ This is the message to sent to native to show a toast.
         type: "intent",
         action: "openExternalUrl",
         data: {
-            url: "http://www.cobaltians.org"
+            url: "http://www.cobaltians.com"
         }
     }
