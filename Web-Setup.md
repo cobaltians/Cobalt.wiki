@@ -1,32 +1,9 @@
-### How to set up your web app with cobalt
+**Warning** : This page needs some updates to serve its new purpose. Some simpler explanations for beginners mostly.
 
-First, create a **www** folder into a native project. See each OS tutorial to do that :
-
-* [Android Setup](Android-Setup)
-* [iOS Setup](iOS-Setup)
-
-### Add the cobalt.conf file
-
-The [cobalt.conf](cobalt.conf) file is used to set up the native controller you will use for each cobalt view.
-
-The minimal cobalt.conf file should be like this :
-
-    {
-        "controllers": {
-            "default": {
-                "ios": "ViewController",
-                "android": ".MyActivity"
-            }
-        }
-    }
-
-The Android classes names must be adapted to your current project package name.
-
-cobalt.conf must be in your www root.
 
 ### Add your web sources and use cobalt.js 
 
-Organize your sources the way you want. If you need some examples, check out the [cobalt/samples](https://github.com/cobaltians/cobalt/tree/0.2.7-dev/samples) folder. Just keep in mind that each page is a html file and use localStorage to keep a context between them.
+Organize your sources the way you want. If you need some examples, check out the [cobalt/samples](https://github.com/cobaltians/cobalt/tree/0.4/samples) folder. Just keep in mind that each page is a html file and use localStorage to keep a context between them.
 
 All your html pages will have to load the cobalt.js file corresponding to your current OS.
 
@@ -71,7 +48,5 @@ See [cobalt.init](cobalt.init) for documentation, or copy/paste the code below
         </body>
     </html>
 
-
-If you have correctly installed the javascript files at the good place, it should work. If you have troubles, refer to the HelloWorld or Catalog apps in the samples directory or take a look again at the [cobalt.init](cobalt.init) page.
 
 In this example, we used DOMContentLoaded to know when DOM is loaded. You can use your own lib and your favorite "onReady" event (Samples use the Zepto library).
