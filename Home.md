@@ -2,13 +2,13 @@ Welcome to the cobalt documentation !
 
 First, please, read this little intro of Cobalt Framework to understand the basic principles :
 
-* [introduction to Cobalt](cobalt-intro) (TODO)
+* [introduction to Cobalt](cobalt-intro)
 
 
 ### Get Started
 
 * [install Cobalt](/readme)
-* [Organize your web code](Web-Setup) (TODO, simplify)
+* [Organize your web code](Web-Setup)
 * [Develop and debug in the browser](Debugging-in-the-browser)
 * [Use Logs](log)
 
@@ -31,7 +31,8 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 ### Cobalt Navigation Guide
 
 * [Introduction to Cobalt navigation](navigation)
-  * [Push](Navigation_Push) and [Pop](Navigation_Pop)  * [Pop-To](Navigation_Pop#popTo)
+  * [Push](Navigation_Push) and [Pop](Navigation_Pop)
+  * [Pop-To](Navigation_Pop#popTo)
   * [Modal](Navigation_Modals) and [Dismiss](Navigation_Modals)
   * [Replace](Navigation_Replace)
 * [The cobalt.conf file](cobalt.conf)
