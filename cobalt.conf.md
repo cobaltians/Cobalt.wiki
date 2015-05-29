@@ -14,7 +14,7 @@ This is a JSON file that contains one key per view in a 'controllers' array. A v
             },
             "myVideoController": {
                 "ios": "MyVideoViewController",
-                "android": "fr.haploid.myapplication.MyVideoActivity"
+                "android": "com.example.myApplication.MyVideoActivity"
             }
         }
     }
@@ -29,7 +29,7 @@ Each view, named here "controller" is defined by a few keys :
 
 * _**iosNib**_ (for iOs, optional): The name of the .xib file to use with the class name defined in _ios'_. Default is the same name as the ios
 
-* _**android**_ (mandatory for Android apps): The name of the class to use
+* _**android**_ (mandatory for Android apps): The name of the class to use. You can set the full package name like `com.example.myApp.myActivity` or use the `.` shortcut to start from your app package.
 
 * _**pullToRefresh**_ (optional): If set to true, a pullToRefresh is added to the webview. Default is false. Read more about pull to refresh [here](pulToRefresh)
 
