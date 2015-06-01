@@ -23,8 +23,11 @@ Having a separate HTML page for each views has serveral other benefits :
 * It helps you organize your code the good way
 * It reduces the memory usage of your app
 
-As a comparaison, with Cordova, the most popular "hybrid" framework, all views of your app are shown into a unique WebView. All transitions are made with CSS and JavaScript, pages are loaded dynamically with ajax, memory increase because, at some point, the whole app may be loaded in the WebView. That's wrong. That's why we made Cobalt.
+Here is a quick comparaison with Cordova, the most popular "hybrid" framework:
 
+![](pictures/fullNative_vs_Cordova_vs_Cobalt.png)
+
+As you can see, in a Cordova application, all views are shown into a unique WebView. All transitions are made with CSS and JavaScript, pages are loaded dynamically with ajax, memory increase and, at some point, the whole app may be loaded in the WebView. That's wrong. That's why we made Cobalt.
 
 ## You can custom your controllers to go hybrid
 
@@ -53,11 +56,11 @@ There is no unique way to use Cobalt in your app.
 
 You can create a Cobalt app with 100% of web code and writing 0 lines of native code!
 
-### only few Web
+### only a few Web
 
 You can create a native app and use Cobalt for a single page, or two.
 
-### hidden in background
+### Web hidden in background
 
 You can use Cobalt as a background helper for some web tasks, like some WebRTC stuff or some calculations you don't want to rewrite on each platform. 
 
