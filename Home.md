@@ -2,7 +2,7 @@ Welcome to the cobalt documentation !
 
 First, please, read this little intro of Cobalt Framework to understand the basic principles :
 
-* [introduction to Cobalt](cobalt-intro)
+* [Introduction to Cobalt](cobalt-intro)
 
 
 ### Get Started
