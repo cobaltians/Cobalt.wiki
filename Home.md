@@ -22,9 +22,9 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 * [Custom alerts](alerts)
 * [Toasts](toasts)
 * [Web Layers](webLayers)
-* [datePicker](datePicker)
-* [openExternalUrl](openExternalUrl)
-* [platformInfos](platformInfos)
+* [DatePicker](datePicker)
+* [OpenExternalUrl](openExternalUrl)
+* [PlatformInfos](platformInfos)
 
 
 
