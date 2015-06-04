@@ -1,6 +1,6 @@
 Before you start diving into Cobalt and create your first app, you need to understand a few things.
 
-## web pages and views
+## Web pages and views
 
 A Cobalt application is a set of HTML pages, embedded into a native iOS project and a native Android project.
 
@@ -10,7 +10,7 @@ In a Cobalt app, each view is a defined in a separate html page.
 
 Of course, you can use a single HTML page for multiple views of content with some basic JavaScript but you will probably loose some of the benefits of Cobalt.
 
-## native navigation between views
+## Native navigation between views
 
 Having each view of your app in a separate HTML page allows Cobalt to load them in different WebViews (a native component to display web content).
 
@@ -52,11 +52,11 @@ But you can use some cool libraries like ionics or EmberJs and so on to do this 
 
 There is no unique way to use Cobalt in your app. 
 
-### full Web
+### Full Web
 
 You can create a Cobalt app with 100% of web code and writing 0 lines of native code!
 
-### only a few Web
+### Only a few Web
 
 You can create a native app and use Cobalt for a single page, or two.
 
