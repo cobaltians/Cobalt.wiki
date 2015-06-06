@@ -42,7 +42,7 @@ If you’re a programmer and are skilled in JavaScript, Java, Objectiv C or Node
 
 We encourage bug fixes, code patches, pull requests and other contributions. 
 
-## Great Tools
+## Tools we use
 
 We use those tools to organize the work :
 
