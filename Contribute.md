@@ -40,18 +40,16 @@ If you find an error in our documentation, either a “typo” or innaccurate in
 
 If you’re a programmer and are skilled in JavaScript, Java, Objectiv C or NodeJS, then dive in and see if you can help further.
 
-We encourage bug fixes, code patches, pull requests and other contributions. 
+We encourage bug fixes, code patches, pull requests and other contributions. You can also join us on the next releases development. Start by looking at the [Roadmap](roadmap) and ask us to invite you on our community tools.
 
 ## Tools we use
 
-We use those tools to organize the work :
+We use these tools to organize the work :
 
 * [Taiga](https://tree.taiga.io/project/cobaltians-cobalt/backlog) : For Scrum sprints and backlog
 * [Slack](https://cobaltians.slack.com/) : For technical discussions and contributing questions
 
 Get involved ! Drop us a mail and we will invite you to these tools.
-
-Join us on the next releases development. Start by looking at the [Roadmap](roadmap).
 
 ## Need more information ?
 
