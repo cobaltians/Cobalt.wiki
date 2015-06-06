@@ -42,9 +42,16 @@ If you’re a programmer and are skilled in JavaScript, Java, Objectiv C or Node
 
 We encourage bug fixes, code patches, pull requests and other contributions. 
 
-Get involved to the future of Cobalt by looking at the [Roadmap](roadmap)
+## Great Tools
 
-Sign in to taiga.io and join us on our [Scrum Tool](https://tree.taiga.io/project/cobaltians-cobalt/backlog) to help the development team on the next release.
+We use those tools to organize the work :
+
+* [Taiga](https://tree.taiga.io/project/cobaltians-cobalt/backlog) : For Scrum sprints and backlog
+* [Slack](https://cobaltians.slack.com/) : For technical discussions and contributing questions
+
+Get involved ! Drop us a mail and we will invite you to these tools.
+
+Join us on the next releases development. Start by looking at the [Roadmap](roadmap).
 
 ## Need more information ?
 
