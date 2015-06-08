@@ -1,63 +1,52 @@
-Hey, thank you for coming here! :)
+Thank you for coming here! :)
 
-There are several ways you can help, whether you’re a native or web programmer, designer, writer, project manager, or just willing to help. 
+There are many ways you can contribute, whether you are a native or Web programmer, designer, writer, project manager, or just willing to help. 
 
-If you’re interested in helping, the best way to connect with us is at [contact@cobaltians.com](contact@cobaltians.com) and we will work with you to get you set up to contribute.
+# Get in touch
 
-You can help by...
+If you are interested in helping, you can contact us via several channels: 
 
-## Reporting issues and feature requests
+* [contact@cobaltians.org](contact@cobaltians.org), to set you up to contribute or for further informations, 
+* [Slack](https://cobaltians.slack.com/), for technical discussions and contributing questions. 
 
-If you run into a problem with Cobalt, feel free to file an issue about it on our [issue tracker](https://github.com/cobaltians/cobalt/issues).
+# You can give a hand by...
 
-Similarly, if you have an idea for a feature you’d like to see in a future version, report that as well. :)
+## Answering questions
 
+We get a lot of questions from newcomers on the [bug tracker](https://github.com/cobaltians/cobalt/issues). If you could try to answer some of them, which are often basic, so not difficult to answer, it would be great!
 
-## Answering questions, helping on issues
+## Reporting and fixing issues
 
-We get a lot of questions from newcomers. If you could try to answer a question or two on the [issue tracker](https://github.com/cobaltians/cobalt/issues), that would be great! 
+If you run into a problem with Cobalt, whatever its nature ([code](https://github.com/cobaltians/cobalt), [documentation](https://github.com/cobaltians/cobalt/wiki), etc.), feel free to open an issue on our [bug tracker](https://github.com/cobaltians/cobalt/issues).
 
-There are often some very basic questions that are easy to answer.
+Please use the "bug" tag and join the reproduction steps while you are reporting an issue. For documentation ones, use the "documentation" tag instead.
 
-You can also try to reproduce some issues and add details on reproduction steps or ask reporter for more details.
+If you succeed to fix an issue after many hours of hard work, we will be honored to review and accept your pull request. :)
 
+Please add the link to the issue in the description field at least.
 
-## Helping with website and documentation
+## Coding with us
 
-We may have some outdated information that needs to be tidied up on the website or documentation wiki! 
+If you are a programmer, skilled in JavaScript, Android (Java), iOS (Objective-C or Swift) or Node.js and want to bring your contribution to the next level, then join us and get ready to code!
 
-Help by fixing documentation, producing helpful diagrams, re-skinning the website, or organizing content.
+Start by looking at the [roadmap](roadmap) and ask us to invite you on our SCRUM tool [Taiga](https://tree.taiga.io/project/cobaltians-cobalt/backlog) to be part of the development team of the next releases. :)
 
-The documentation wiki is in markdown format so you can use your favorite editor offline to edit the pages. The source for this is [here](https://github.com/cobaltians/cobalt.wiki.git) and if you are familiar with Git you should be able to bring it down to your local system for offline editing.
+## Suggesting features
 
+If you have an idea about a feature you would like to see in a future version, submit it on our [bug tracker](https://github.com/cobaltians/cobalt/issues) with the "enhancement" tag.
 
-## Submitting documentation “issues”
+## Fixing and improving documentation
 
-If you find an error in our documentation, either a “typo” or innaccurate information. Please let us know. You can submit these in the [issue tracker](https://github.com/cobaltians/cobalt/issues), please start the subject with "DOCS".
+We might have outdated informations which need to be cleaned up on the [documentation](https://github.com/cobaltians/cobalt/wiki). 
 
+Contribute by fixing it, producing clean and meaningful diagrams or organizing content.
 
-## Contributing Code to Cobalt
+## Sharing your experience
 
-If you’re a programmer and are skilled in JavaScript, Java, Objectiv C or NodeJS, then dive in and see if you can help further.
+Our [blog](http://cobaltians.org/blog/) is open to you to share your experience with mobile apps, hybrid development and Cobalt usages. 
 
-We encourage bug fixes, code patches, pull requests and other contributions. You can also join us on the next releases development. Start by looking at the [Roadmap](roadmap) and ask us to invite you on our community tools.
+Just ask us to invite you on! :)
 
-## Tools we use
+# License
 
-We use these tools to organize the work :
-
-* [Taiga](https://tree.taiga.io/project/cobaltians-cobalt/backlog) : For Scrum sprints and backlog
-* [Slack](https://cobaltians.slack.com/) : For technical discussions and contributing questions
-
-Get involved ! Drop us a mail and we will invite you to these tools.
-
-## Need more information ?
-
-If you need more informations, having doubts on the way to go or have questions on how to contribute, please, please, get in touch by mail at [contact@cobaltians.com](contact@cobaltians.com) or via Twitter [@Cobaltians](http://twitter.com/cobaltians)
-
-
-
-
-## License
-
-By contributing to code or documentation, you agree to license your contribution under the MIT license.
+By contributing to Cobalt, you agree to apply the MIT license to your work.
