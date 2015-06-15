@@ -1,5 +1,3 @@
-![](http://www.google.fr/imgres?imgurl=http%3A%2F%2Fwww.cobaltians.fr%2Fimages%2Fsingle-galaxy-s4.png&imgrefurl=http%3A%2F%2Fwww.cobaltians.fr%2F&h=1000&w=510&tbnid=368SAIKp6MumzM%3A&zoom=1&docid=yw38c9cbiUloLM&ei=_NB-Va3vEITV7AbG3YGgAg&tbm=isch&iact=rc&uact=3&dur=167&page=1&start=0&ndsp=36&ved=0CCcQrQMwAmoVChMIrd31guWRxgIVhCrbCh3GbgAk)
-
 Pull-To-Refresh is now accepted as a common tool to refresh content since Apple and Google supports it natively. Sure, there has been fights about whether pull-to-refresh should be accepted on Android or not. But it's over now, it's time to refresh, and accept it.
 
 Cobalt provides an easy way to enable pull-to-refresh on your webviews. The gesture and the pull-to-refresh small header is done on the native side so it is smooth as you like, it is prepackaged and it can be customized.
