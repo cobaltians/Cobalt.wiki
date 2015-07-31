@@ -8,7 +8,7 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 ### Get Started
 
 * [Install Cobalt](../)
-* [Organize your web code](Web-Setup.md)
+* [Organize your web code](Web-Setup)
 * [Develop and debug in the browser](Debugging-in-the-browser)
 * [Use Logs](log)
 
