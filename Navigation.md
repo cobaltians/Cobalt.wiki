@@ -1,6 +1,6 @@
 Cobalt offers a navigation system based on native transitions. This allows fast and furious performances for your web apps :)
 
-It allows the web side to push any web page and to choose in which native controller the page will be shown. A default fullscreen controller is ready with Cobalt but you can create your own, and start to mix web and native components on the same view.
+It allows the web side to push any web page and to choose in which native controller the page will be shown. A default fullscreen controller is packed with Cobalt but you can create your own, and start to mix web and native components on the same view.
 
 ## Using navigation on the web side
 
@@ -18,7 +18,7 @@ All of theses commands rely on the existance of a cobalt.conf file in the www fo
 
 See the [cobalt.conf](cobalt.conf)
 
-
+<!--
 ## Under the hood
 
 These are the messages sent to the native side for each navigation type:
@@ -27,3 +27,5 @@ These are the messages sent to the native side for each navigation type:
     { "type":"navigation", "action":"pop" }
     { "type":"navigation", "action":"modal", data : { page :"index.html", controller: "myController" }
     { "type":"navigation", "action":"dismiss" }
+    
+-->

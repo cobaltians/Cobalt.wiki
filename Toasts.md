@@ -4,6 +4,12 @@ We love this feature so we have decided to make a cobalt component of it.
 
 On Android, we use the native component. On iOS, we use [iToast](https://www.cocoacontrols.com/controls/itoast) for the moment but we have planned to recode this soon.
 
+<div style="text-align:center">
+	<div style="margin: 10px auto">
+		<img style="width: 100px; margin: 0 35px" src="pictures/toast-android.png">
+		<img style="width: 100px; margin: 0 35px" src="pictures/toast-ios.png">
+	</div>
+</div>
 ## Show a toast from the Web side
 
 ### cobalt.toast(message)
@@ -14,6 +20,7 @@ There is no length limit to the string you can display. **But**, toasts are show
 
 Toasts are stacked and displayed one after the other on Android. on iOS, if you mass-toast, only the last toast will be shown. It's the iToast behavior. When we rewrite this, we will do this better.
 
+<!--
 ## Under the hood
 
 This is the message to sent to native to show a toast.
@@ -25,3 +32,4 @@ This is the message to sent to native to show a toast.
             message: "myMessage"
         }
     }
+-->

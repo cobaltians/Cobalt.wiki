@@ -6,7 +6,9 @@ A plugin is usually made of a small JS file and one or more iOS and Android file
 
 Here is how to use and create Cobalt plugins.
 
-* [Using plugins](Using-plugins)
-* [Creating plugins](Creating-plugins)
+* [Using plugins](Plugins-usage)
+* [Creating plugins](Plugins-creation)
 
-There is a Cobalt dedicated repository where we share our plugins and where you can share yours too. You will find it at [github.com/cobaltians/plugins](https://github.com/cobaltians/Plugins).
+Also, be sure to check out the [plugins list](Plugins-list).
+
+There is a Cobalt dedicated repository where we share our plugins and where you can share yours too. You will find it at [github.com/Cobaltians-Plugins](https://github.com/Cobaltians-Plugins).

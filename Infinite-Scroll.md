@@ -10,6 +10,7 @@ As you see, Cobalt is **not** adding a small loader at the end of the page, the 
 
 Now here is how to use the current version.
 
+
 ## Enable Infinite Scroll in cobalt.conf
 
 To enable the infinite scroll on a cobalt controller, use the boolean in [cobalt.conf](cobalt.conf).

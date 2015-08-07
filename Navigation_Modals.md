@@ -10,11 +10,17 @@ The new page appears from the bottom of the app to the top.
 
 * _**page**_ (required) is the html page you want to load from the root web folder. This parameter is required for the "push" and "modal" types.
 
-* _**controller**_ is the name of the view you want to load. This view should be defined in the [cobalt.conf](cobalt.conf) file. Default to a Cobalt controller.
+* _**controller**_ (optionnal) is the name of the view you want to load. This view should be defined in the [cobalt.conf](cobalt.conf) file. Default to a Cobalt controller.
+
+* _**data**_ (optionnal) data to send to the next page. The next page will receive this data in the [onPageShown event](Cobalt-Web-Lifecycle-Events#OnPageShown).
 
 ### Dismiss
 
-When _**cobalt.navigate.dismiss()**_ is called in a page that has been opened with a _**cobalt.navigate.modal(options)**_, the user will be driven back to the page that opens the modal at first time.
+When _**cobalt.navigate.dismiss()**_ is called in a page that has been opened with a _**cobalt.navigate.modal(options)**_, the user will be driven back to the page that opened the modal at first time.
+
+dismiss takes an optionnal parameter :
+
+* _**data**_ (optionnal) data to send back to the previous page. The previous page will receive this data in the [onPageShown event](Cobalt-Web-Lifecycle-Events#OnPageShown).
 
 ### Examples
 

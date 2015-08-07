@@ -113,6 +113,8 @@ For Example :
         return false;
     }
 
+
+<!--
 ## Under the hood
 
 ### Callback Principle 
@@ -131,3 +133,5 @@ It works exactly the same in the other way (from web to native).
 
 The web side stores those functions in memory and sends an identifier to the other side.
 When receiving this identifier in a callback, it automatically calls the function in memory.
+
+-->

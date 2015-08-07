@@ -2,6 +2,7 @@
 Cobalt automatically sends events to the webpages to notice te web developper about the application state changes.
 
 There is two category of events which are explained below:
+
 * Application state events
 * Page State Events
 
@@ -16,6 +17,7 @@ Here is a workflow of all events.
 ## Application State Events 
 
 There are 3 events in this category :
+
 * OnAppStarted
 * OnAppBackground
 * OnAppForeground
@@ -39,11 +41,13 @@ Occurs when the user comes back to the application when it was previously in bac
 ## Page State Events
 
 There is only 1 event in this category for now :
+
 * OnPageShown
 
 ### OnPageShown
 
 Occurs when the page is displayed to the user. It can be : 
+
 * when the page is created
 * when the user get back to it after he pops out from another view
 * when switching app and coming back again
@@ -51,4 +55,6 @@ Occurs when the page is displayed to the user. It can be :
 You can rely on it to create or update your view to latest changes.
 
 When coming back from background mode, OnPageShown is fired **after** onAppForeground.
+
+OnPageShown receive one parameter : **data**. This represent the data that was sent with [cobalt.navigate.push](Navigation_Push), replace and modal if defined.
 

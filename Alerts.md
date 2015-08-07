@@ -4,6 +4,13 @@ So Cobalt Alerts are shown the native way. No "pop-in" shit ;)
 
 You can choose title, message, buttons and add a callback to know what the user wants !
 
+<div style="text-align:center">
+	<div style="margin: 10px auto">
+		<img style="width: 100px; margin: 0 35px" src="pictures/alert-android.png">
+		<img style="width: 100px; margin: 0 35px" src="pictures/alert-ios.png">
+	</div>
+</div>
+
 
 ## Showing a native alert from the Web side
 
@@ -57,6 +64,7 @@ Example
 
 When using the debugInBrowser boolean for debugging in the browser, the browser will show a prompt. Read more in the [Debuging in the browser page](Debugging-in-the-browser)
 
+<!--
 ## Under the hood
 
 This is the message sent to native side to show an alert.
@@ -76,3 +84,4 @@ This is the message sent to native side to show an alert.
         },
         callback: "myOptionalCallback"
     }
+-->

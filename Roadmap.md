@@ -73,5 +73,3 @@ We plan to release a 1.0 this year. We are still in 0.x mode but you can already
 * Using the new WKWebview on iOS
 * starting the Windows version
 
-
-
