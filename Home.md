@@ -10,6 +10,7 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 * [Organize your web code](Web-Setup)
 * [Develop and debug in the browser](Debugging-in-the-browser)
 * [Use Logs](log)
+* [Check out the samples(Samples-list)
 
 ### Key Features
 
