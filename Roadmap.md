@@ -1,16 +1,8 @@
-Current stable release is [0.4](https://github.com/cobaltians/cobalt/releases/tag/v0.4.0).
+Current stable release is [0.4.1](https://github.com/cobaltians/cobalt/releases/tag/v0.4.1).
 
-Some updates on our website will be made soon and a blog will appear as soon as possible.
-
-The roadmap below may change. If you think something is urgent, please get in touch. 
+The roadmap below may change. If you think something is urgent, please get in touch.
 
 We plan to release a 1.0 this year. We are still in 0.x mode but you can already rely on Cobalt for real world apps.
-
-## 0.4.1 Enhance navigation
-
-* native transitions settings.
-* cobalt.navigate.push with data
-* Add cross-WebView notification plugin,
 
 
 ## 0.5 Refactoring on the native side
@@ -25,9 +17,12 @@ We plan to release a 1.0 this year. We are still in 0.x mode but you can already
 * Cocoa pods library for Cobalt iOS
 * Simplified documentation on how to add Cobalt to your existing app
 
-## 0.5.2 CLI invade
+## 0.5.2 CLI enhancement
 
-* "CLI invade" to add Cobalt to an existing native project
+* CLI create enhancement
+* CLI update
+* CLI plugins management
+* CLI invade, to help you adding Cobalt to an existing project
 
 
 ## 0.5.3 More Samples
@@ -57,16 +52,22 @@ We plan to release a 1.0 this year. We are still in 0.x mode but you can already
 ## 0.6.1 Doxygen
 
 * API documentation Doxygen-generated
-* Having a lovely documentation website## 0.7 Enhance storage
+* Having a lovely documentation website
+
+## 0.7 Enhance storage
 
 * simplifier cobalt.storage
 * add cobalt.sessionStorage or expiry to keys
 * use a real bdd for both OS?
 * enable storage access from native side
 
-## 1.0 Cleaning up
 
-* Everything is perfect, add a flower on the top and release 1.0 :)## On our mind, but not on roadmap yet
+## 1.0 Cleaning up
+
+* Everything is perfect, add a flower on the top and release 1.0 :)
+
+
+## On our mind, but not on roadmap yet
 
 * Add Android "up" navigation style (thinking in progress),
 * web browser as a platform? to use cobalt for your mobile site.
