@@ -2,8 +2,10 @@ That's a todolist for releases.
 
 * update wiki Roadmap
 * write release note
+* re-run Cobalt-Web-Sources script to update Cobalt-Web-Android and Cobalt-Web-iOS
+* check that Cobalt, Cobalt-Web-Android and Cobalt-Web-iOS submodules are up to date with the latest commits of the branch
 * create a zip from an submodule-inited version of Cobalt repository
-* join this to the release notes
+* join this zip to the release notes
 * update link to the zip in index.php on the website
 * merge wiki branch into master
 * write blog article
