@@ -18,6 +18,7 @@ That's a todolist for releases.
   * Cobalt-Web-Sources to the new branch
 * Update samples repositories to the new branch
 * Update plugins repositories to the new branch
+* If any change to the CLI, `npm publish` them.
 * publish the release
 * update link to the zip in index.php on the website
 * publish the blog article
