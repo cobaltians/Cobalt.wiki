@@ -2,6 +2,7 @@ Thank you for coming here! :)
 
 There are many ways you can contribute, whether you are a native or Web programmer, designer, writer, project manager, or just willing to help. 
 
+
 ## Get in touch
 
 If you are interested in helping, you can contact us via several channels: 
@@ -43,9 +44,21 @@ Contribute by fixing it, producing clean and meaningful diagrams or organizing c
 
 ### Sharing your experience
 
-Our [blog](http://cobaltians.org/blog/) is open to you to share your experience with mobile apps, hybrid development and Cobalt usages. 
+Our [blog](http://cobaltians.org/blog/) is open to you to share your experience with mobile apps, hybrid development and Cobalt usages. Just ask us to invite you on! :)
 
-Just ask us to invite you on! :)
+## Contributing Code to Cobalt
+
+If you’re a programmer and are skilled in JavaScript, Java, Objectiv C or NodeJS, then dive in and see if you can help further.
+
+We encourage bug fixes, code patches, pull requests and other contributions. 
+
+Get involved to the future of Cobalt by looking at the [Roadmap](roadmap)
+
+Sign in to taiga.io and join us on our [Scrum Tool](https://tree.taiga.io/project/cobaltians-cobalt/backlog) to help the development team on the next release.
+
+## Need more information ?
+
+If you need more informations, having doubts on the way to go or have questions on how to contribute, please, please, get in touch by mail at [contact@cobaltians.org](contact@cobaltians.org) or via Twitter [@Cobaltians](http://twitter.com/cobaltians)
 
 ## License
 

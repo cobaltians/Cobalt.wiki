@@ -7,13 +7,13 @@ If you want to create a new project, you'd better use the CLI, as described [her
 
 ## Adding Cobalt 
 
-Once your project is opened, import the Cobalt framework in your workspace by cloning it from Github.
+Once you created your project with Xcode (if you are not familiar with it, follow the steps in the **Create a New Project** section at [Apple documentation](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/RoadMapiOS/FirstTutorial.html)), and cloned the [Cobalt-iOS](https://github.com/cobaltians/Cobalt-iOS) repository, drag-and-drop the **Cobalt.xcodeproj** file into your project workspace.
 
-Then, drag and drop the **cobalt/sources/iOS/Cobalt/Cobalt** folder in your new project Frameworks folder.
+**Note:** if you have not already saved your project in a workspace, you will be prompted to do it.
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/import_Cobalt_IOS.png?raw=true)
+Then, in the **General** tab in your app target in your project file, click on the add button of the **Embedded Binaries** section as below and select the **Cobalt.framework**.
 
-Do not tick the "copy items[...]" option if you are using an under-development version of Cobalt and want your Cobalt code within your Xcode project to be updated as you update Cobalt.
+![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/ios_cobalt_framework.png?raw=true)
 
 ## Linking to a www folder
 
@@ -84,7 +84,7 @@ Finally, you have to declare your web folder location and load your ViewControll
 {
     // Override point for customization after application launch.
     [Cobalt setResourcePath:myResourcePath];    // default: [NSString stringWithFormat:@"%@%@", [[NSBundle mainBundle] resourcePath], @"/www/"]
-    UIViewController * viewController = [CobaltViewController getViewControllerForController:@"default" andPage:@"index.html"];
+    UIViewController * viewController = [CobaltViewController cobaltViewControllerForController:@"default" andPage:@"index.html"];
     UINavigationController * navigationController = [[UINavigationController alloc] initWithRootViewController:viewController];
     self.window.rootViewController = navigationController;
     

@@ -10,6 +10,7 @@ example
 
     cobalt.openExternalUrl("http://cobaltians.com")
 
+<!--
 
 ## Under the hood
 
@@ -22,3 +23,4 @@ This is the message to sent to native to show a toast.
             url: "http://www.cobaltians.com"
         }
     }
+-->

@@ -22,6 +22,8 @@ Also, there is some case where you can send messages in an infinite loop : using
 
 Warning : Each log message represents a call to the native side. On iOS, it can cost you 60ms of delay for your next event. On other platforms, it costs a little JSON transformation in both sides. So use _cobalt.log_ wisely, and know you can disable all logs with the cobalt debug option.
 
+
+<!--
 ## Under the Hood
 
 This is the message sent to native side for logging
@@ -30,3 +32,5 @@ This is the message sent to native side for logging
         "type": "log", 
         "value": "myMessage"
     }
+
+-->

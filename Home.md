@@ -4,14 +4,12 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 
 * [Introduction to Cobalt](Cobalt-intro)
 
-
 ### Get Started
 
 * [Install Cobalt](../)
 * [Organize your web code](Web-Setup)
 * [Develop and debug in the browser](Debugging-in-the-browser)
 * [Use Logs](log)
-
 
 ### Key Features
 
@@ -25,8 +23,6 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 * [DatePicker](datePicker)
 * [OpenExternalUrl](openExternalUrl)
 * [PlatformInfos](platformInfos)
-
-
 
 ### Cobalt Navigation Guide
 
@@ -61,8 +57,9 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 ### Cobalt Plugins Guide
 
 * [Introduction to Cobalt plugins](Plugins)
-* [Using plugins](Using-plugins)
-* [Creating plugins](Creating-plugins)
+* [Plugins list](Plugins-list)
+* [Using plugins](Plugins-usage)
+* [Creating plugins](Plugins-creation)
 
 
 ### More about this project

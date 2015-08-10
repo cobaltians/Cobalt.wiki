@@ -11,6 +11,8 @@ On iOS, the new view slides-in from the right of the screen.
 
 * _**controller**_ is the name of the view you want to load. This view should be defined in the [cobalt.conf](cobalt.conf) file. Default to a Cobalt controller.
 
+* _**data**_ Optionnal data to send to the next page. The next page will receive this data in the [onPageShown event](Cobalt-Web-Lifecycle-Events.md#OnPageShown).
+
 * _**animated**_ : Define if the page transition should be animated or not. Default to true.
 
 
@@ -20,4 +22,7 @@ On iOS, the new view slides-in from the right of the screen.
     cobalt.navigate.push({ page : "next.html" });
 
     //push next.html in MyCustomControllerName controller with no animation.
-    cobalt.navigate.push({ page : "next.html", controller:"myController", animated:false });
+    cobalt.navigate.push({ page : "next.html", controller:"myController", animated:false });
+    
+    //push next.html and send it a data object
+    cobalt.navigate.push({ page : "next.html", data :{ hip : "hop" }})

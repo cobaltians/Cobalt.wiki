@@ -2,6 +2,13 @@ Pull-To-Refresh is now accepted as a common tool to refresh content since Apple 
 
 Cobalt provides an easy way to enable pull-to-refresh on your webviews. The gesture and the pull-to-refresh small header is done on the native side so it is smooth as you like, it is prepackaged and it can be customized.
 
+<div style="text-align:center">
+	<div style="margin: 10px auto">
+		<img style="width: 100px; margin: 0 35px" src="pictures/pulltorefresh-android.png">
+		<img style="width: 100px; margin: 0 35px" src="pictures/pulltorefresh-ios.png">
+	</div>
+</div>
+
 ## Enable Pull-to-Refresh in cobalt.conf
 
 To enable the pull-to-refresh on a cobalt controller, use the boolean in [cobalt.conf](cobalt.conf) .
@@ -56,4 +63,4 @@ On iOS, tint and text of the refresh control are customizable.
 
 On Android, the four colors scheme of progress animation is customizable.
 
-You can see example of this in the Cobalt Catalog app in the samples directory.
+You can see example of this in the Cobalt Catalog app from the [samples list](Samples-list).

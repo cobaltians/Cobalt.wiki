@@ -1,8 +1,16 @@
-datePicker is the ability to use **`<input type="date" ... />`** in your web pages and have a native date picker.
+
+datePicker is the ability to use **`<input type="date" ... />`**in your web pages and have a native date picker.
 
 On iOS, this feature works well without any change but the placeholder text of the input is never shown. On Android, the input appears as a basic text input before kitkat, and we have already experienced crashs on kitkat.
 
 We have fixed this all.
+
+<div style="text-align:center">
+	<div style="margin: 10px auto">
+		<img style="width: 100px; margin: 0 35px" src="pictures/datepicker-android.png">
+		<img style="width: 100px; margin: 0 35px" src="pictures/datepicker-ios.png">
+	</div>
+</div>
 
 ## How to use this in your HTML pages ?
 
@@ -30,6 +38,7 @@ Here are the options available :
             cancel : "Cancel",
             clear : "Clear"
         },
+
 
 **format** : (Android) On iOS, the date value is formatted by the device language. On Android, you may want to have a pretty input value as well. Default value is formatted this way : `yyyy-mm-dd`
 

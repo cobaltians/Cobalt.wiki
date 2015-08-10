@@ -9,7 +9,7 @@ Yes. Cobalt is meant to be an **hybrid** framework, not a all-in-one HTML5-only 
 Each view of the app will be in a separate html page so you will have to use [localStorage](LocalStorage) or the native side to keep the context between your views.
 
 You can still use the same app.js file in the whole app and so, be aware on which page your user is.
-We will add more information about this soon. In the meanwhile, have a look on [the samples www code](https://github.com/cobaltians/cobalt/tree/master/samples/CatalogApp/Android/CobaltCatalog/assets/www/common)!
+We will add more information about this soon. In the meanwhile, have a look on [the Catalog sample www code](https://github.com/Cobaltians-Samples/Samples-Catalog-Web)!
 
 ## Do I need native skills?
 

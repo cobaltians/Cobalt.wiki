@@ -31,7 +31,7 @@ As you can see, in a Cordova application, all views are shown into a unique WebV
 
 ## You can custom your controllers to go hybrid
 
-Each view can be customize with native components or options. 
+Each view can be customized with native components or options. 
 
 For this, you will have to name your views into the [cobalt.conf](cobalt.conf) file, at the root of your www folder. 
 
@@ -39,13 +39,13 @@ In this file you will be able to define the native controller you use for each v
 
 ## There is no Web UI in Cobalt
 
-That's important. Cobalt is not a UI framework. Cobalt is a tool to display web pages, navigate between them and organize the exchanges between the native side and the webviews.
+That's important. Cobalt is not a UI framework. Cobalt is a tool to display web pages, navigate between them and organize the exchanges between the native side and the web content.
 
-It provide a set of tool to abstract the platforms and stay coherent to their user guidelines.
+It provides a set of tool to abstract the platforms and stay coherent to their user guidelines.
 
 The web view content is up to YOU. It is your role to make the UI, keep it clean and respect the platforms guidelines for the page content. 
 
-But you can use some cool libraries like ionics or EmberJs and so on to do this for you. Just use the cobalt navigation system instead of the one they provide.
+But you can use some cool libraries like ionics or EmberJs and so on to do this for you. Just use the Cobalt navigation system instead of the one they provide.
 
 
 ## You can use Cobalt your own way
@@ -78,7 +78,7 @@ Creating a Cobalt application implies some changes in what you may have learned 
 
 ### There is no PHP
 
-You will have to use your own way to display content as HTML from you content (Have a look at HandlebarsJS, EmberJS or AngularJS). 
+You will have to use your own way to display content as HTML from your data (Have a look at HandlebarsJS, EmberJS or AngularJS). 
 
 You can also generate your HTML content from a server but you will loose the offline possibilities of a native app.
 
@@ -86,13 +86,13 @@ You can also generate your HTML content from a server but you will loose the off
 
 To work with your data in your Cobalt app you will have to use a storage for your currently modified data.
 
-Cobalt provide an enhanced [localStorage](LocalStorage) and a [WebServices plugin](https://github.com/cobaltians/plugins/tree/master/Webservices) to store your data offline, filter them, and so forth.
+Cobalt provide an enhanced [localStorage](LocalStorage) and a [WebServices plugin](https://github.com/Cobaltians-Plugins/plugins-Webservices) to store your data offline, filter them, and so forth.
 
 ### You will be happy
 
 Once you've made the jump, Cobalt offers a good way to create hybrid apps that compete with full native apps.
 
-Cobalt is in constant enhancement and there is still a lot to do, but we are facing the sun with magic sunglass so we won't be hurt.
+Cobalt is in constant enhancement and there is still a lot to do, but we are facing the sun with magic sunglasses so we won't be hurt.
 
 If you have read all this, well, thank you! And please dive into the other chapters on the [home page](Home) to continue.
 

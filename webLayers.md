@@ -2,6 +2,8 @@ webLayers are a convenient way of showing content behind content. It's another w
 
 You can use this to change a setting, add a comment, display tutorials... Having another webview for this simplifies a lot your html/css design.
 
+</div>
+
 ## Using webLayer on the Web side
 
 ### _**cobalt.webLayer(action,page_or_data,fadeDuration)**_
@@ -113,7 +115,7 @@ Example :
 	    return NO;
 	}
 
-
+<!--
 ## Under the hood
 
 These are the messages sent to native to show / dismiss a Web layer.
@@ -137,3 +139,4 @@ These are the messages sent to native to show / dismiss a Web layer.
         type: "webLayer",
         action: "dismiss"
     }
+-->
