@@ -23,5 +23,8 @@ That's a todolist for releases.
 * update link to the zip in index.php on the website
 * publish the blog article
 * tweet and share on linkeding the blog article
+* Pull latest Catalog Android and Catalog iOS
+  * Publish new iOS version (changing product name to "Cobalt Catalog" in build phases)
+  * Publish new Android version
 * say thank you on Slack
 * Email everyone you know if big update
