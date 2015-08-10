@@ -24,7 +24,7 @@ That's a todolist for releases.
 * publish the blog article
 * tweet and share on linkeding the blog article
 * Pull latest Catalog Android and Catalog iOS
-  * Publish new iOS version (changing product name to "Cobalt Catalog" in build phases)
+  * Publish new iOS version
   * Publish new Android version
 * say thank you on Slack
 * Email everyone you know if big update
