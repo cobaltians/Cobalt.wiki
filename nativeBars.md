@@ -117,7 +117,7 @@ With Cobalt nativeBars you can decide which action will be in the overlow menu a
 
 An icon priority depends of its order in the actions array. 
 
-On iOS, overflow menu is not coded in Cobalt. So the limit we set is 2 icons per side on the top bar and 5 icons in the bottom bar.
+On iOS, overflow menu is not coded in Cobalt. There is no hard-coded limit of the icon count. You are responsible and you decide. Apple adivce is that you should limit to 2 icons per side on the top bar and 5 icons in the bottom bar.
 
 
 ## Custom fonts
@@ -280,26 +280,26 @@ Exemple :
 
 When an action is tapped, the web side is notified. Here is how to cath this event :
 
-###cobalt.nativeBars.onBarButtonPressed(handlers)
+### With cobalt.nativeBars.onBarActionPressed(handlers)
 
 exemple :
 
-    cobalt.nativeBars.onBarButtonPressed({
+    cobalt.nativeBars.onBarActionPressed({
         "add":function(){
-            //called when button with name "add" is pressed
+            //called when action with name "add" is pressed
         }
     });
 
-### in the init method
+### In the init method
 
 You can also add them in the init method like this :
 
     cobalt.init({
         debug:true,
         
-        onBarButtonPressed : {
+        onBarActionPressed : {
             "add":function(){
-                //called when button with name "add" is pressed
+                //called when action with name "add" is pressed
             }
         }
     });
