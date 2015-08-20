@@ -307,7 +307,8 @@ You can also add them in the init method like this :
 
 <!--
 received data is :
-    { type : "ui", control : "bars", data : { action : "buttonPressed", button : "myIconName" }}
+
+    { type : "ui", control : "bars", data : { action : "actionPressed", name : "myAction" }}
 -->
 
 
