@@ -74,6 +74,7 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 | backgroundColor  | String | System default | The hex color code of the background color of both bars. |
 | color  | String | System default | The hex color code of the text of titles and font icons. |
 | title  | String | `""` (empty string) | The title of the current page. Appears in the top bar |
+| androidIcon  | String | System default. | The icon to show on the left of the bar. Can be something like `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
 | **actions**  | Array | `undefined` | An array of action icons and text as described in the table below. |
 
 ### Actions properties
@@ -145,7 +146,7 @@ We already worked on some fonts to add the to Cobalt. You can find a list of the
 
 ### How to create your custom font
 
-**On iOS**, your custom font must inherit from `CobaltBarFont` and implement functions `setIcon(iconName)` and return a UIView that will be inserted in the UIButton.
+**On iOS**, your custom font must inherit from `CobaltFont` and implement functions `setIcon(iconName)` and return a UIView that will be inserted in the UIButton.
 
 **On Android**, TODO blablabla.
 
@@ -154,39 +155,66 @@ Then, you must add your font class to the project. TODO
 
 ##Calls from javascript
 
+You can change things (but not everything) once the page has been shown. hide or show button, change icons, colors and texts.
+
 ###cobalt.nativeBars.setBarsVisible({ top : true, bottom: false})
 
-change bar visibility
+Change bar visibility. Both bars are hidden by default. You can change one bar visibility or both at the same time.
+
+exemple :
+
+    cobalt.nativeBars.setBarsVisible({ top : true, bottom: true})
 
 <!--
-    { type : "ui", control : "bars", data : { action : "setBarsVisible", visibility : {
+    { type : "ui", control : "bars", data : { action : "setBarsVisible", visible : {
                         top : true,
                         bottom : false,
                     }}}
 -->
 
-###cobalt.nativeBars.setBarsContent(content)
+###cobalt.nativeBars.setBarContent(content)
 
-content :
+Set one of the property of the bar. You can only change `backgroundColor`, `color`, `androidIcon` and `title`.
 
-    {
-        "backgroundColor": "#RRGGBB",
-        "color" : "#RRGGBB",
-        "androidIcon": "com.example.app:icon",
-        "title": "page title",  
-    }
+Exemple :
+
+    cobalt.nativeBars.setBarContent({
+        "backgroundColor": "#FF69B4",
+        "color" : "#FFFFFF",
+        "androidIcon": "fa fa-heart",
+        "title": "page title"
+    });
 
 <!--
-    { type : "ui", control : "bars", data : { action : "setBarsContent", content : content }}
+    { type : "ui", control : "bars", data : { action : "setBarContent", content : content }}
 -->
 
 ###cobalt.nativeBars.setActionVisible(name,visible)
+
+Set a specified action visible or not.
+
+* name (String) : The action name.
+* visible (Boolean) : The new visible value.
+
+Exemple :
+
+    cobalt.nativeBars.setActionVisible("myAction", false);
+
 
 <!--
     { type : "ui", control : "bars", data : { action : "setActionVisible", name : name, visible : visible }}
 -->
 
 ###cobalt.nativeBars.setActionEnabled(name,enabled)
+
+Set a specified action enabled or not.
+
+* name (String) : The action name.
+* label (Boolean) : The new enabled value.
+
+Exemple :
+
+    cobalt.nativeBars.setActionVisible("myAction", false);
 
 <!--
     { type : "ui", control : "bars", data : { action : "setActionVisible", name : name, enabled : enabled }}
@@ -195,26 +223,52 @@ content :
 
 ###cobalt.nativeBars.setActionLabel(name,label)
 
+Set a specified action label text. 
+
+* name (String) : The action name.
+* label (String) : The new action label.
+
+**warning** : label must have been specified (at least with `""`) on bar creation.
+
+Exemple :
+
+    cobalt.nativeBars.setActionLabel("myAction", "4 likes");
+
 <!--
     { type : "ui", control : "bars", data : { action : "setActionLabel", name : name, label : label }}
 -->
 
 ###cobalt.nativeBars.setActionBadge(name,badge)
 
+Set a specified action label text. 
+
+* name (String) : The action name.
+* badge (String) : The new action badge.
+
+**warning** : badge must have been specified (at least with `""`) on bar creation.
+
+Exemple :
+
+    cobalt.nativeBars.setActionBadge("myAction", "100+");
+    
 <!--
     { type : "ui", control : "bars", data : { action : "setActionBadge", name : name, badge : badge }}
 -->
 
 ###cobalt.nativeBars.setActionContent(name,content)
 
-content may contain this list of options :
 
-    {
-        "androidIcon": "com.example.app:icon",
-        "iosIcon": "img.png",
-        "icon" : "fa fa-heart", //for custom fonts
-        "color" : "#RRGGBB",
-        "title": "titre", //accessibility & android
+Set one of the property of an action. You can only change `androidIcon`, `iosIcon` `icon`, `color`, and `title`.
+
+* name (String) : The action name.
+* content (JSON) : An object of properties to set.
+
+Exemple :
+
+    cobalt.nativeBars.setBarContent({
+        "icon": "fa fa-heart",
+        "color" : "#FF6600",
+        "title": "new action title"
     }
 
 
