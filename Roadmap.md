@@ -40,8 +40,9 @@ We plan to release a 1.0 this year. We are still in 0.x mode but you can already
 * Add device informations plugin,
 * hour, week, month pickers
 
-## 0.6 Native bars
+## 0.6 Native bars & transition setting
 
+* native transition setting
 * Add Android app bar / iOS navigation bar and customization,
 * external fonts for native bars icons (may include plugin refactoring)
 
