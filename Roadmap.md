@@ -17,11 +17,14 @@ We plan to release a 1.0 this year. We are still in 0.x mode but you can already
 * Protocol and Interfaces rework for simpler partial usage of Cobalt in a native app
 * Enhance documentation on hybrid views
 
-## 0.5.2 Common tools plugins
 
-* action picker
-* Add device informations plugin,
-* hour, week, month pickers
+## 0.5.2 More Samples
+
+* Side menu sample
+* Master>Detail Sample
+* Tabbed Sample
+* Event Management Sample App
+
 
 
 ## 0.5.3 CLI enhancement
@@ -31,14 +34,11 @@ We plan to release a 1.0 this year. We are still in 0.x mode but you can already
 * CLI plugins management
 * CLI invade, to help you adding Cobalt to an existing project
 
+## 0.5.4 Common tools plugins
 
-## 0.5.4 More Samples
-
-* Side menu sample
-* Master>Detail Sample
-* Tabbed Sample
-* Event Management Sample App
-
+* action picker
+* Add device informations plugin,
+* hour, week, month pickers
 
 ## 0.6 Native bars
 
