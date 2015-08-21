@@ -35,7 +35,8 @@ We plan to release a 1.0 this year. We are still in 0.x mode but you can already
 ## 0.5.4 More Samples
 
 * Side menu sample
-* List>Detail Sample
+* Master>Detail Sample
+* Tabbed Sample
 * Event Management Sample App
 
 
