@@ -5,18 +5,16 @@ The roadmap below may change. If you think something is urgent, please get in to
 
 We plan to release a 1.0 this year. We are still in 0.x mode but you can already rely on Cobalt for real world apps.
 
-
-## 0.5 Refactoring on the native side
-
-* Protocol and Interfaces rework for simpler partial usage of Cobalt in a native app
-* Enhance documentation on hybrid views
-
-
-## 0.5.1 Cobalt as a public lib
+## 0.5 Cobalt as a public lib
 
 * AAR library for Cobalt Android
 * Cocoa pods library for Cobalt iOS
 * Simplified documentation on how to add Cobalt to your existing app
+
+## 0.5.1 Refactoring on the native side
+
+* Protocol and Interfaces rework for simpler partial usage of Cobalt in a native app
+* Enhance documentation on hybrid views
 
 ## 0.5.2 Common tools plugins
 
