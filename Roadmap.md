@@ -9,6 +9,7 @@ We plan to release a 1.0 this year. We are still in 0.x mode but you can already
 
 * AAR library for Cobalt Android
 * Cocoa pods library for Cobalt iOS
+* Bower package for Cobalt Web
 * Simplified documentation on how to add Cobalt to your existing app
 
 ## 0.5.1 Refactoring on the native side
