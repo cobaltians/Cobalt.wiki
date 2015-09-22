@@ -15,6 +15,26 @@ Then, in the **General** tab in your app target in your project file, click on t
 
 ![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/ios_cobalt_framework.png?raw=true)
 
+Finally, in order to enable Cobalt to send [Application Lifecycle events](Cobalt-Web-Lifecycle-Events#application-state-events) to the Web, you need to complete the following methods with these instructions:
+
+    - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+        // Override point for customization after application launch.
+        [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppStarted object:nil];
+
+        return YES;
+    }
+    
+    - (void)applicationDidEnterBackground:(UIApplication *)application {
+        // Use this method to release shared resources, save user data, invalidate timers, and store enough application state information to restore your application to its current state in case it is terminated later.
+        // If your application supports background execution, this method is called instead of applicationWillTerminate: when the user quits.
+        [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppBackgroundNotification object:nil];
+    }
+    
+    - (void)applicationWillEnterForeground:(UIApplication *)application {
+        // Called as part of the transition from the background to the inactive state; here you can undo many of the changes made on entering the background.
+         [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppForegroundNotification object:nil];
+    }
+
 ## Linking to a www folder
 
 This folder contains the web part of the application : web pages, styles, javascript libraries.
