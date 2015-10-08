@@ -92,7 +92,30 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 | visible  | Boolean | `true` | The button default visibility |
 | enabled  | Boolean | `true ` | Enable or disable the button. Disabled button is slightly transparent and does not fire any event when tapped. |
 | badge  | String | `undefined` | An optionnal red badge on the icon to set a number of unread messages or anything else. Keep it small, for big numbers set something like "100+". If you want to set it after page load, it must have been inited with at least an empty string (`badge : ""`).  |
-| label  | String | `undefined` | An optionnal text on the right of the icon when icon is not in the Android overflow menu. Keep it small, for big numbers or texts, set something like "100+". If you want to set it after page load, it must have been inited with at least an empty string (`label : ""`).  |
+
+### actions groups
+
+Sometimes, you will have to shows two or more actions with an insecable space between them. Like this :
+
+<img src="pictures/bar_icon_and_label.png" alt="Drawing" style="width: 70px;"/>
+
+In this case, you will have to define a `group`. A `group` is a set of actions. Like actions, you will need to define its position with `androidPosition` and `iosPosition`. Obviously, you don't need to define position for any action in the group. These values will be ignored if specified.
+
+So if you want to define a group for these two actions, write this :
+
+```
+actions:[
+    { 
+        iosPosition : 'topRight', 
+        androidPosition : 'top', 
+        actions : [
+            {title : 'comments', name : 'comments', icon : 'comments'},
+            {title : '211', name : 'commentsCount'}
+        ]
+    }
+]
+
+```
 
 
 ### Colors 
@@ -220,23 +243,6 @@ Exemple :
     { type : "ui", control : "bars", data : { action : "setActionVisible", name : name, enabled : enabled }}
 -->
 
-
-###cobalt.nativeBars.setActionLabel(name,label)
-
-Set a specified action label text. 
-
-* name (String) : The action name.
-* label (String) : The new action label.
-
-**warning** : label must have been specified (at least with `""`) on bar creation.
-
-Exemple :
-
-    cobalt.nativeBars.setActionLabel("myAction", "4 likes");
-
-<!--
-    { type : "ui", control : "bars", data : { action : "setActionLabel", name : name, label : label }}
--->
 
 ###cobalt.nativeBars.setActionBadge(name,badge)
 
