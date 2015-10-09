@@ -4,7 +4,7 @@
 
 nativeBars is the ability to define top bar and bottom bar of your views without coding anything on the native side.
 
-There is lots of options like bar colors, badges, labels, icon positions and you can also use font icons.
+There is lots of options like bar colors, badges, icon positions and you can also use font icons.
 
 If you are on the rush or if you don't know how to code for Android or iOS, that's for you. :)
 
@@ -82,8 +82,8 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 | property | type | default value | description |
 | -------- | ---- | ------------- | ----------- |
 | name  | String |  **that property is mandatory** | The name of the action. An identifier that will be sent back to the web when the action is tapped by the user. |
-| title  | String | **that property is mandatory** | Used for Android and accessibility |
-| iosPosition  | String | **that property is mandatory** | It can be `topLeft`, `topRight`, `bottomLeft`, `bottomRight`. OS is stacking them in the order you gave them. See "action count limits" below for more informations. |
+| title  | String | **that property is mandatory** | Used for accessibility |
+| iosPosition  | String | **that property is mandatory** | It can be `topLeft`, `topRight`, `bottom`. OS is stacking them in the order you gave them. See "action count limits" below for more informations. |
 | androidPosition  | String | **that property is mandatory** | It can be `top`, `bottom` or `overflow`. OS is stacking them in the order you gave them. See "action count limits" below for more informations.  |
 | icon  | String | `undefined` | The font icon you want to use. See below how to use font icons. |
 | androidIcon  | String | `undefined` | The Android icon ressource to use. For example `"com.example.app:icon"`. |
@@ -95,7 +95,7 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 
 ### actions groups
 
-Sometimes, you will have to shows two or more actions with an insecable space between them. Like this :
+Sometimes, you will have to show two or more actions with an insecable space between them, like this:
 
 <img src="pictures/bar_icon_and_label.png" alt="Drawing" style="width: 70px;"/>
 
@@ -140,7 +140,7 @@ With Cobalt nativeBars you can decide which action will be in the overlow menu a
 
 An icon priority depends of its order in the actions array. 
 
-On iOS, overflow menu is not coded in Cobalt. There is no hard-coded limit of the icon count. You are responsible and you decide. Apple adivce is that you should limit to 2 icons per side on the top bar and 5 icons in the bottom bar.
+On iOS, overflow menu is not coded in Cobalt. There is no hard-coded limit of the icon count. You are responsible and you decide. Apple advice is that you should limit to 2 icons per side on the top bar and 5 icons in the bottom bar.
 
 
 ## Custom fonts
