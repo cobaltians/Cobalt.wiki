@@ -74,10 +74,13 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 | backgroundColor  | String | System default | The hex color code of the background color of both bars. |
 | color  | String | System default | The hex color code of the text of titles and font icons. |
 | title  | String | `""` (empty string) | The title of the current page. Appears in the top bar |
-| androidIcon  | String | System default. | The icon to show on the left of the bar. Can be something like `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
+| androidIcon  | String | System default. | The icon to show on the left of the bar. If a androidNavigationIncon is defined, the icon is shown just at the right of it. It can be something like `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
+| androidNavigationIcon  | JSON | { enabled : true, icon : *systemDefault* } | The icon of the UP carret to show on the left of the bar. `icon` can be something like `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
 | **actions**  | Array | `undefined` | An array of action icons and text as described in the table below. |
 
-### Actions properties
+
+
+### Action items properties
 
 | property | type | default value | description |
 | -------- | ---- | ------------- | ----------- |
@@ -141,6 +144,7 @@ With Cobalt nativeBars you can decide which action will be in the overlow menu a
 An icon priority depends of its order in the actions array. 
 
 On iOS, overflow menu is not coded in Cobalt. There is no hard-coded limit of the icon count. You are responsible and you decide. Apple advice is that you should limit to 2 icons per side on the top bar and 5 icons in the bottom bar.
+
 
 
 ## Custom fonts
@@ -284,7 +288,7 @@ Exemple :
 
 ##Event from the native side
 
-When an action is tapped, the web side is notified. Here is how to cath this event :
+When an action is tapped, the web side is notified. Here is how to catch this event :
 
 ### With cobalt.nativeBars.onBarActionPressed(handlers)
 
@@ -295,6 +299,9 @@ exemple :
             //called when action with name "add" is pressed
         }
     });
+    
+    
+The Android UP button is a special case : You can catch it with the `androidUp` handler.
 
 ### In the init method
 
