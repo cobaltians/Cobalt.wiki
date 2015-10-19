@@ -290,37 +290,23 @@ Exemple :
 
 When an action is tapped, the web side is notified. Here is how to catch this event :
 
-### With cobalt.nativeBars.onBarActionPressed(handlersObject, methodName)
+### With cobalt.nativeBars.setEventListener(handler)
 
 exemple :
 
-    cobalt.nativeBars.onBarActionPressed({
-        "add":function(){
+    cobalt.nativeBars.setEventListener(function(itemName,event){
+        switch (itemName){
+            case "add":
             //called when action with name "add" is pressed
+            break;
         }
     });
     
     
-The Android UP button is a special case : You can catch it with the `androidUp` handler.
+The only event catched at the moment is `actionPressed` which occurs when the user is tapping an item.
 
-There is an alternative way if you already have an object with items and handlers, and you want to directly call that handler :
-
-    myItems = {
-        "item1" : {
-           some : "otherStuff",
-           onAction : function(){
-            //need to be called when "item1" is pressed
-           }
-        },
-        "item2" : {
-           some : "otherStuff",
-           onAction : function(){
-            //need to be called when "item2" is pressed           
-           }
-        }
-    };
-    cobalt.nativeBars.onBarActionPressed(myItems,'onAction');
-   
+The Android UP button is a special case : You can catch it with a  `androidUp` case.
+ 
    
 <!--
 received data is :
@@ -328,7 +314,8 @@ received data is :
     { type : "ui", control : "bars", data : { action : "actionPressed", name : "myAction" }}
 --> 
 
-
+<!--
+TODO
 ### In the init method
 
 You can also add them in the init method like this :
@@ -342,8 +329,4 @@ You can also add them in the init method like this :
             }
         }
     });
-
-
-
-
-
+-->
