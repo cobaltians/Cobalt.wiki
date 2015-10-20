@@ -182,7 +182,7 @@ Then, you must add your font class to the project. TODO
 
 ##Calls from javascript
 
-You can change things (but not everything) once the page has been shown. hide or show button, change icons, colors and texts.
+You can change things once the page has been shown. hide or show button, change icons, colors and texts.
 
 ###cobalt.nativeBars.setBarsVisible({ top : true, bottom: false})
 
@@ -285,6 +285,37 @@ Exemple :
 <!--
     { type : "ui", control : "bars", data : { action : "setActionBadge", name : name, content : content }}
 -->
+
+###cobalt.nativeBars.setBars(barsObject)
+
+Set or reset the whole bars configuration. You should avoid this function as much as possible because it redraws the whole bars and may cause the top or bottom bars to blink when refreshed. If you just need to change a color or a text, use previous functions.
+
+Exemple :
+
+    cobalt.nativeBars.setBars({
+      "visible": {
+        "top" : true
+      },
+      "title": "page title",
+      "actions": [
+        {
+          "name": "love",
+          "icon" : "fa fa-heart",
+          "color" : "#FF69B4",
+          "iosPosition": "topRight",
+          "androidPosition": "top"
+        }
+      ]
+    });
+
+
+<!--
+    { type : "ui", control : "bars", data : { action : "setBars", bars : barsObject }}
+-->
+
+
+
+
 
 ##Event from the native side
 
