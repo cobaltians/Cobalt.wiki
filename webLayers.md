@@ -18,9 +18,9 @@ _**action**_ : "show" / "dismiss"
 _**page_or_data**_ :
 
 * if action="**show**" (required) :  page name of the html file to load in the webLayer. For example "myWebLayer.html"
-* if action="**dismiss**" (optionnal)  : a JSON object to send back to the html page behind the layer. For example : { value :"toto"}. The page behind will receive it in the "onWebLayerDismissed" event (see below).
+* if action="**dismiss**" (optional)  : a JSON object to send back to the html page behind the layer. For example : { value :"toto"}. The page behind will receive it in the "onWebLayerDismissed" event (see below).
 
-_**fadeDuration**_ (optionnal) : if action="**show**", set the fadeIn duration (in seconds) of the webLayer. default is 0.3. Set 0 to disable fadeIn.
+_**fadeDuration**_ (optional) : if action="**show**", set the fadeIn duration (in seconds) of the webLayer. default is 0.3. Set 0 to disable fadeIn.
 
 things to note :
 * you cannot open a webLayer in a webLayer.
