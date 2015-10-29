@@ -70,12 +70,12 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 
 | property | type | default value | description |
 | -------- | ---- | ------------- | ----------- |
-| visible  | JSON | `{ top : false, bottom : false }`| Bars visibility |
-| backgroundColor  | String | System default | The hex color code of the background color of both bars. |
-| color  | String | System default | The hex color code of the text of titles and font icons. |
+| visible  | JSON | `{ top : true, bottom : false }` | Bars visibility |
+| backgroundColor  | String | App default | The hex color code of the background color of both bars. |
+| color  | String | App default | The hex color code of the text of titles and font icons. |
 | title  | String | `""` (empty string) | The title of the current page. Appears in the top bar |
-| androidIcon  | String | System default. | The icon to show on the left of the bar. If a androidNavigationIncon is defined, the icon is shown just at the right of it. It can be something like `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
-| androidNavigationIcon  | JSON | { enabled : true, icon : *systemDefault* } | The icon of the UP carret to show on the left of the bar. `icon` can be something like `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
+| androidIcon  | String | App default | The icon to show on the left of the bar. If a androidNavigationIncon is defined, the icon is shown just at the right of it. It can be something like `"icon"`, `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
+| androidNavigationIcon  | JSON | { enabled : true, icon : *appDefault* } | The icon of the UP carret to show on the left of the bar. `icon` can be something like `"icon"`, `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
 | **actions**  | Array | `undefined` | An array of action icons and text as described in the table below. |
 
 
@@ -89,7 +89,7 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 | iosPosition  | String | **that property is mandatory** | It can be `topLeft`, `topRight`, `bottom`. OS is stacking them in the order you gave them. See "action count limits" below for more informations. |
 | androidPosition  | String | **that property is mandatory** | It can be `top`, `bottom` or `overflow`. OS is stacking them in the order you gave them. See "action count limits" below for more informations.  |
 | icon  | String | `undefined` | The font icon you want to use. See below how to use font icons. |
-| androidIcon  | String | `undefined` | The Android icon ressource to use. For example `"com.example.app:icon"`. |
+| androidIcon  | String | `undefined` | The Android icon ressource to use. For example `"icon"` or `"com.example.app:icon"`. |
 | iosIcon  | String | `undefined` | The iOS icon to use. For example `"img.png"`. |
 | color  | String | Same as bar color | The  hex color code of the icon or text. |                         
 | visible  | Boolean | `true` | The button default visibility |
