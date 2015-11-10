@@ -201,7 +201,7 @@ exemple :
 
 ###cobalt.nativeBars.setBarContent(content)
 
-Set one of the property of the bar. You can only change `backgroundColor`, `color`, `androidIcon` and `title`.
+Set one of the property of the bar. You can only change `backgroundColor`, `color`,`androidIcon`, `androidNavigationIcon` and `title`.
 
 Exemple :
 
@@ -259,7 +259,7 @@ Set a specified action label text.
 
 Exemple :
 
-    cobalt.nativeBars.setActionBadge("myAction", "100+");
+    cobalt.nativeBars.setActionBadge('myAction', '100+');
     
 <!--
     { type : "ui", control : "bars", data : { action : "setActionBadge", name : name, badge : badge }}
@@ -275,7 +275,7 @@ Set one of the property of an action. You can only change `androidIcon`, `iosIco
 
 Exemple :
 
-    cobalt.nativeBars.setBarContent({
+    cobalt.nativeBars.setActionContent('myAction',{
         "icon": "fa fa-heart",
         "color" : "#FF6600",
         "title": "new action title"
@@ -283,7 +283,7 @@ Exemple :
 
 
 <!--
-    { type : "ui", control : "bars", data : { action : "setActionBadge", name : name, content : content }}
+    { type : "ui", control : "bars", data : { action : "setActionContent", name : name, content : content }}
 -->
 
 ###cobalt.nativeBars.setBars(barsObject)
