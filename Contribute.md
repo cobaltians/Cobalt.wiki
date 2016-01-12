@@ -30,7 +30,7 @@ Please add the link to the issue in the description field at least.
 
 If you are a programmer, skilled in JavaScript, Android (Java), iOS (Objective-C or Swift) or Node.js and want to bring your contribution to the next level, then join us and get ready to code!
 
-Start by looking at the [roadmap](roadmap) and ask us to invite you on our SCRUM tool [Taiga](https://tree.taiga.io/project/cobaltians-cobalt/backlog) to be part of the development team of the next releases. :)
+Start by looking at the [roadmap](roadmap) and ask us to invite you on our Kanban tool [Waffle](https://waffle.io/cobaltians/Cobalt) to be part of the development team of the next releases. :)
 
 ### Suggesting features
 
@@ -54,7 +54,7 @@ We encourage bug fixes, code patches, pull requests and other contributions.
 
 Get involved to the future of Cobalt by looking at the [Roadmap](roadmap)
 
-Sign in to taiga.io and join us on our [Scrum Tool](https://tree.taiga.io/project/cobaltians-cobalt/backlog) to help the development team on the next release.
+Join us on our [Kanban Tool](https://waffle.io/cobaltians/Cobalt) to help the development team on the next release.
 
 ## Need more information ?
 
