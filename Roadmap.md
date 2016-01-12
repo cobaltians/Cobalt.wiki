@@ -8,7 +8,7 @@ We plan to release a 1.0 this year. We are still in 0.x mode but you can already
 
 The release **0.5** will have the new cool nativeBars feature : top and bottom bar settings from cobalt.conf or javascript and icon fonts support in native bars.
 
-this should be released in **feb 15**
+this should be released in **february 2015**
 
 ## Next releases
 
