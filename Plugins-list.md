@@ -8,16 +8,17 @@ Highly tested and approved plugins.
 | ---- | ----------- | --------- | ---- |
 | Web Services | Native gateway for webservices with cache, filters, and native processing | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-WebServices) |
 | Pub Sub | Tool to publish and subscribe to messages sent between webviews of the same app. | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-PubSub) |
+| Action Picker | Make the user choose between actions | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-ActionPicker) |
+<!--
+# Experimental plugins
 
+Plugins that are not totally finished or tested.
 
 | Name | Description | Platforms | Site |
 | ---- | ----------- | --------- | ---- |
 | Action Picker | Make the user choose between actions | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-ActionPicker) |
 
-<!--
-# Experimental plugins
 
-Plugins that are not totally finished or tested.
 -->
 
 # Sample plugins
