@@ -10,15 +10,15 @@ Highly tested and approved plugins.
 | Pub Sub | Tool to publish and subscribe to messages sent between webviews of the same app. | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-PubSub) |
 
 
-# Experimental plugins
-
-Plugins that are not totally finished or tested.
-
 | Name | Description | Platforms | Site |
 | ---- | ----------- | --------- | ---- |
 | Action Picker | Make the user choose between actions | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-ActionPicker) |
 
+<!--
+# Experimental plugins
 
+Plugins that are not totally finished or tested.
+-->
 
 # Sample plugins
 
