@@ -20,7 +20,7 @@ We get a lot of questions from newcomers on the [bug tracker](https://github.com
 
 If you run into a problem with Cobalt, whatever its nature ([code](https://github.com/cobaltians/cobalt), [documentation](https://github.com/cobaltians/cobalt/wiki), etc.), feel free to open an issue on our [bug tracker](https://github.com/cobaltians/cobalt/issues).
 
-Please use the "bug" label and join the reproduction steps while you are reporting an issue. For documentation ones, use the "documentation" label instead.
+Please use the "bug" label and join the reproduction steps while you are reporting an issue. For documentation ones, use the "documentation" label instead. There is also "discussion" or "question" labels when asking for help.
 
 If you succeed to fix an issue after many hours of hard work, we will be honored to review and accept your pull request. :)
 
