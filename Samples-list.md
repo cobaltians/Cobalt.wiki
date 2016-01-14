@@ -23,6 +23,16 @@ This one can also be downloaded on the stores :
 * [Cobalt Catalog - on Google Play](https://play.google.com/store/apps/details?id=fr.cobaltians.cobaltcatalog)
 * [Cobalt Catalog - on the App Store](https://itunes.apple.com/us/app/catalog-cobalt/id992829591?mt=8)
 
+
+# SideMenu Sample
+
+This sample can be used as a starting block for an app with a side menu on the left.
+
+| Name | Plugins enabled | iOS repository | Android repository | Web repository |
+| ---- | ----------- | --------- | ---- | ---- |
+| SideMenu | none | [Samples-SideMenu-iOS](https://github.com/Cobaltians-Samples/Samples-SideMenu-iOS) | [Samples-SideMenu-Android](https://github.com/Cobaltians-Samples/Samples-SideMenu-Android) |[Samples-SideMenu-Web](https://github.com/Cobaltians-Samples/Samples-SideMenu-Web) |
+
+
 #How to try them ?
 
 All those samples can be used by the Cobalt CLI by specifying its name :
