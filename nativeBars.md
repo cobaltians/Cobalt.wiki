@@ -96,31 +96,6 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 | enabled  | Boolean | `true ` | Enable or disable the button. Disabled button is slightly transparent and does not fire any event when tapped. |
 | badge  | String | `undefined` | An optionnal red badge on the icon to set a number of unread messages or anything else. Keep it small, for big numbers set something like "100+". If you want to set it after page load, it must have been inited with at least an empty string (`badge : ""`).  |
 
-### actions groups
-
-Sometimes, you will have to show two or more actions with an insecable space between them, like this:
-
-<img src="pictures/bar_icon_and_label.png" alt="Drawing" style="width: 70px;"/>
-
-In this case, you will have to define a `group`. A `group` is a set of actions. Like actions, you will need to define its position with `androidPosition` and `iosPosition`. Obviously, you don't need to define position for any action in the group. These values will be ignored if specified.
-
-So if you want to define a group for these two actions, write this :
-
-```
-actions:[
-    { 
-        iosPosition : 'topRight', 
-        androidPosition : 'top', 
-        actions : [
-            {title : 'comments', name : 'comments', icon : 'comments'},
-            {title : '211', name : 'commentsCount'}
-        ]
-    }
-]
-
-```
-
-
 ### Colors 
 
 Supported formats are : `(#)RGB` or `(#)RRGGBB(AA)`.
@@ -201,7 +176,7 @@ exemple :
 
 ###cobalt.nativeBars.setBarContent(content)
 
-Set one of the property of the bar. You can only change `backgroundColor`, `color`, `androidIcon` and `title`.
+Set one of the property of the bar. You can only change `backgroundColor`, `color`,`androidIcon`, `androidNavigationIcon` and `title`.
 
 Exemple :
 
@@ -259,7 +234,7 @@ Set a specified action label text.
 
 Exemple :
 
-    cobalt.nativeBars.setActionBadge("myAction", "100+");
+    cobalt.nativeBars.setActionBadge('myAction', '100+');
     
 <!--
     { type : "ui", control : "bars", data : { action : "setActionBadge", name : name, badge : badge }}
@@ -275,7 +250,7 @@ Set one of the property of an action. You can only change `androidIcon`, `iosIco
 
 Exemple :
 
-    cobalt.nativeBars.setBarContent({
+    cobalt.nativeBars.setActionContent('myAction',{
         "icon": "fa fa-heart",
         "color" : "#FF6600",
         "title": "new action title"
@@ -283,7 +258,7 @@ Exemple :
 
 
 <!--
-    { type : "ui", control : "bars", data : { action : "setActionBadge", name : name, content : content }}
+    { type : "ui", control : "bars", data : { action : "setActionContent", name : name, content : content }}
 -->
 
 ###cobalt.nativeBars.setBars(barsObject)
