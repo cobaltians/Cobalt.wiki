@@ -12,7 +12,7 @@ Once you created your project with Xcode (if you are not familiar with it, follo
 
 **Note:** do not forget to tick **Copy items if needed** & **Create groups** options like below.
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/iOS-Framework-Import.png?raw=true)
+![Image](pictures/iOS-Framework-Import.png)
 
 ### ... with the project
 
@@ -20,21 +20,21 @@ Once you created your project with Xcode (if you are not familiar with it, follo
 
 Then, select the project file in the navigator and in the central pane, choose the application target, click on the **Build Phases** tab, expand the **Target dependencies** section and click the **+** button.
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/iOS-Import-01.png?raw=true)
+![Image](pictures/iOS-Import-01.png)
 
 Here, select the **Framework** target of the **Cobalt** project and click the **Add** button.
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/iOS-Import-02.png?raw=true)
+![Image](pictures/iOS-Import-02.png)
 
 Then expand one after the other the **Cobalt.xcodeproj** file and the **Products** folder in the navigator. 
 
 Expand the **Link Binary with Libraries** section and drag-and-drop the **libCobalt.a** from the navigator into the list.
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/iOS-Import-03.png?raw=true)
+![Image](pictures/iOS-Import-03.png)
 
 Then expand the **Copy Bunble Resources** section and drag-and-drop the **Cobalt.bundle** from the navigator into the list.
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/iOS-Import-04.png?raw=true)
+![Image](pictures/iOS-Import-04.png)
 
 ## Linking to a www folder
 
