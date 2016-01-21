@@ -212,14 +212,14 @@ Exemple :
 Set a specified action enabled or not.
 
 * name (String) : The action name.
-* label (Boolean) : The new enabled value.
+* enabled (Boolean) : The new enabled value.
 
 Exemple :
 
-    cobalt.nativeBars.setActionVisible("myAction", false);
+    cobalt.nativeBars.setActionEnabled("myAction", false);
 
 <!--
-    { type : "ui", control : "bars", data : { action : "setActionVisible", name : name, enabled : enabled }}
+    { type : "ui", control : "bars", data : { action : "setActionEnabled", name : name, enabled : enabled }}
 -->
 
 
