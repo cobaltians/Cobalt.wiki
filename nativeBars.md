@@ -1,4 +1,4 @@
-# Cobalt nativeBars
+# Cobalt nativeBars 
 
 ## what is this ?
 
@@ -35,7 +35,7 @@ In this exemple, the next page will have a top bar with a font-awesome heart ico
 
 ## Setting bars in cobalt.conf
 
-Or, you can also configure bars in the cobalt.conf file. Here is the same exemple :
+You can also configure bars in the cobalt.conf file. Here is the same exemple :
 
     {
         "controllers": {
@@ -76,7 +76,7 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 | title  | String | `""` (empty string) | The title of the current page. Appears in the top bar |
 | androidIcon  | String | App default | The icon to show on the left of the bar. If a androidNavigationIncon is defined, the icon is shown just at the right of it. It can be something like `"icon"`, `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
 | androidNavigationIcon  | JSON | { enabled : true, icon : *appDefault* } | The icon of the UP carret to show on the left of the bar. `icon` can be something like `"icon"`, `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
-| **actions**  | Array | `undefined` | An array of action icons and text as described in the table below. |
+| actions  | Array | `undefined` | An array of action icons and text as described in the table below. |
 
 
 
@@ -84,10 +84,10 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 
 | property | type | default value | description |
 | -------- | ---- | ------------- | ----------- |
-| name  | String |  **that property is mandatory** | The name of the action. An identifier that will be sent back to the web when the action is tapped by the user. |
-| title  | String | **that property is mandatory** | Used for accessibility |
-| iosPosition  | String | **that property is mandatory** | It can be `topLeft`, `topRight`, `bottom`. OS is stacking them in the order you gave them. See "action count limits" below for more informations. |
-| androidPosition  | String | **that property is mandatory** | It can be `top`, `bottom` or `overflow`. OS is stacking them in the order you gave them. See "action count limits" below for more informations.  |
+| name  | String |  **this property is mandatory** | The name of the action. An identifier that will be sent back to the web when the action is tapped by the user. |
+| title  | String | **this property is mandatory** | Used for accessibility |
+| iosPosition  | String | **this property is mandatory** | It can be `topLeft`, `topRight`, `bottom`. OS is stacking them in the order you gave them. See "action count limits" below for more informations. |
+| androidPosition  | String | **this property is mandatory** | It can be `top`, `bottom` or `overflow`. OS is stacking them in the order you gave them. See "action count limits" below for more informations.  |
 | icon  | String | `undefined` | The font icon you want to use. See below how to use font icons. |
 | androidIcon  | String | `undefined` | The Android icon ressource to use. For example `"icon"` or `"com.example.app:icon"`. |
 | iosIcon  | String | `undefined` | The iOS icon to use. For example `"img.png"`. |
@@ -112,7 +112,7 @@ Valid exemples : `#FF00BB`, `00FFEE`, `#666`, `1A3`, `#FF00BBAA` , `FF00BBAA`
 
 ### Action count limit and Android overflow menu
 
-On Android, there is room for 3 or 4 icons in the top bar. It depends on the device. When there is no more room in the top bar, Android adds an overflow dropdown menu and put your actions in it. The icons in this menu are dropped, it can only contains text entries. 
+On Android, there is room for 3 or 4 icons in the top bar. It depends on the device. When there is no more room in the top bar, Android adds an overflow dropdown menu and put your actions in it. The icons in this menu are ignored, it can only contains text entries. 
 
 With Cobalt nativeBars you can decide which action will be in the overlow menu and which won't. But if the OS decides that there is no more room in the bar, your icon will be in the overflow menu, no matter what.
 
@@ -124,16 +124,16 @@ On iOS, overflow menu is not coded in Cobalt. There is no hard-coded limit of th
 
 ## Custom fonts
 
-You can use custom fonts in your native bars with the `icon` property of an action. For this, you must define the fonts you will use as icons.
+You can use icon fonts in your native bars with the `icon` property of an action. For this, you must define in cobalt.conf the fonts that your app may use as icons.
 
-In the example below, we define FontAwesome as a custom font. The `fa` key will be used to match the icon to the corresponding font. `fa xx-heart` will try to display the `xx-heart` icon of the font `fa`.
+In the example below, we define FontAwesome as a custom font. The `fa` key will be used to match the icon to the corresponding font. `fa fa-heart` will try to display the `fa-heart` glyph of the font `fa`.
 
 
     {
         "fonts" : {
             "fa" : {
                 "ios" : "FontAwesome",
-                "android" : "com.myCompany.myApp.fonts.FontAwesome"
+                "android" : "org.cobaltians.fonts.FontAwesome"
             }    
         }
     }
@@ -141,27 +141,26 @@ In the example below, we define FontAwesome as a custom font. The `fa` key will 
 
 ### Existing custom fonts
 
-We already worked on some fonts to add the to Cobalt. You can find a list of them here :
+We already worked on some fonts and added them to Cobalt. You can find a list of them here :
 
 * Cobalt [Fonts-list](fonts-list)
 
 
 ### How to create your custom font
 
-**On iOS**, your custom font must inherit from `CobaltFont` and implement functions `setIcon(iconName)` and return a UIView that will be inserted in the UIButton.
+The best way is to use a tool like [Fontastic](http://fontastic.me/) or [Icomoon.io](https://icomoon.io/) to generate your font.
 
-**On Android**, TODO blablabla.
+Once you have it, use our script [here](https://github.com/Cobaltians-Fonts/fontToCobalt) to generate an Android and iOS package for your new cobalt font. If you put it in a public repository, tell us, we will add it to the Cobalt [Fonts-list](fonts-list).
 
-Then, you must add your font class to the project. TODO
+If you want to use your own pre-existing TTF font, have a look on the other font packages from [Cobaltians-Fonts](https://github.com/Cobaltians-Fonts). A Cobalt font package is quite simple to create.
 
+##Changing and setting bars from JavaScript
 
-##Calls from javascript
-
-You can change things once the page has been shown. hide or show button, change icons, colors and texts.
+You can set bars on page load, hide or show button, change icons, colors and texts directly from JavaScript.
 
 ###cobalt.nativeBars.setBarsVisible({ top : true, bottom: false})
 
-Change bar visibility. Both bars are hidden by default. You can change one bar visibility or both at the same time.
+Change bar visibility. You can change one bar visibility or both at the same time.
 
 exemple :
 
@@ -176,7 +175,7 @@ exemple :
 
 ###cobalt.nativeBars.setBarContent(content)
 
-Set one of the property of the bar. You can only change `backgroundColor`, `color`,`androidIcon`, `androidNavigationIcon` and `title`.
+Change one of the property of the bar. You can only change `backgroundColor`, `color`,`androidIcon`, `androidNavigationIcon` and `title`.
 
 Exemple :
 
@@ -193,7 +192,7 @@ Exemple :
 
 ###cobalt.nativeBars.setActionVisible(name,visible)
 
-Set a specified action visible or not.
+Change a specified action visibility.
 
 * name (String) : The action name.
 * visible (Boolean) : The new visible value.
@@ -209,7 +208,7 @@ Exemple :
 
 ###cobalt.nativeBars.setActionEnabled(name,enabled)
 
-Set a specified action enabled or not.
+Disable or enable a specified action.
 
 * name (String) : The action name.
 * enabled (Boolean) : The new enabled value.
@@ -225,12 +224,13 @@ Exemple :
 
 ###cobalt.nativeBars.setActionBadge(name,badge)
 
-Set a specified action label text. 
+Change the badge value of an action. A badge is a red number in the top-right corner of the icon. 
 
 * name (String) : The action name.
-* badge (String) : The new action badge.
+* badge (String) : The new action badge. If badge value is empty string, the red badge is hidden.
 
-**warning** : badge must have been specified (at least with `""`) on bar creation.
+**warning** : You can only change a badge value on an action that previously had a badge value (at least `""`) at bar creation time (cobalt.conf or setBars).
+
 
 Exemple :
 
@@ -243,7 +243,7 @@ Exemple :
 ###cobalt.nativeBars.setActionContent(name,content)
 
 
-Set one of the property of an action. You can only change `androidIcon`, `iosIcon` `icon`, `color`, and `title`.
+Change one of the properties of an action. You can only change `androidIcon`, `iosIcon` `icon`, `color`, and `title`.
 
 * name (String) : The action name.
 * content (JSON) : An object of properties to set.
@@ -263,7 +263,7 @@ Exemple :
 
 ###cobalt.nativeBars.setBars(barsObject)
 
-Set or reset the whole bars configuration. You should avoid this function as much as possible because it redraws the whole bars and may cause the top or bottom bars to blink when refreshed. If you just need to change a color or a text, use previous functions.
+Set or reset the whole bars configuration. Be conscious that this method redraws the whole bars and may cause the top or bottom bars to blink when refreshed. If you just need to change a color or a text, use previous methods.
 
 Exemple :
 
@@ -290,9 +290,7 @@ Exemple :
 
 
 
-
-
-##Event from the native side
+##Catching bars events in JavaScript
 
 When an action is tapped, the web side is notified. Here is how to catch this event :
 
@@ -320,19 +318,4 @@ received data is :
     { type : "ui", control : "bars", data : { action : "actionPressed", name : "myAction" }}
 --> 
 
-<!--
-TODO
-### In the init method
 
-You can also add them in the init method like this :
-
-    cobalt.init({
-        debug:true,
-        
-        onBarActionPressed : {
-            "add":function(){
-                //called when action with name "add" is pressed
-            }
-        }
-    });
--->
