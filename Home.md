@@ -9,10 +9,29 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 * [Install Cobalt](../)
 * [Organize your web code](Web-Setup)
 * [Develop and debug in the browser](Debugging-in-the-browser)
-* [Use Logs](log)
+* [Debugging on device](Debugging-on-device)
 * [Check out the samples](Samples-list)
 
-### Key Features
+### Cobalt Navigation Guide
+
+* [Introduction to Cobalt navigation](navigation)
+  * [Push](Navigation_Push) and [Pop](Navigation_Pop)
+  * [Pop-To](Navigation_Pop#popTo)
+  * [Modal](Navigation_Modals) and [Dismiss](Navigation_Modals)
+  * [Replace](Navigation_Replace)
+* [The cobalt.conf file](cobalt.conf)
+* [native navigation bars](nativeBars)
+* [Handling the Android back button](backEvent)
+
+### Cobalt Events Guide
+
+* [Introduction to Cobalt Events](Introduction-to-Cobalt-Events)
+* [Sending events](Sending-events)
+* [Receiving events](Receiving-events)
+* [Advanced events](Advanced-event-usage)
+* [Web Lifecycle Events](Cobalt-Web-Lifecycle-Events)
+
+### Other Features
 
 * [Pull-To-Refresh](PullToRefresh)
 * [Infinite Scroll](infinite-Scroll)
@@ -25,23 +44,6 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 * [OpenExternalUrl](openExternalUrl)
 * [PlatformInfos](platformInfos)
 
-### Cobalt Navigation Guide
-
-* [Introduction to Cobalt navigation](navigation)
-  * [Push](Navigation_Push) and [Pop](Navigation_Pop)
-  * [Pop-To](Navigation_Pop#popTo)
-  * [Modal](Navigation_Modals) and [Dismiss](Navigation_Modals)
-  * [Replace](Navigation_Replace)
-* [The cobalt.conf file](cobalt.conf)
-* [Handling the Android back button](backEvent)
-
-### Cobalt Events Guide
-
-* [Introduction to Cobalt Events](Introduction-to-Cobalt-Events)
-* [Sending events](Sending-events)
-* [Receiving events](Receiving-events)
-* [Advanced events](Advanced-event-usage)
-* [Web Lifecycle Events](Cobalt-Web-Lifecycle-Events)
 
 ### Hybrid Views Guide
 

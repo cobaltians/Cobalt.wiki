@@ -6,7 +6,7 @@ Here is how to build a cobalt app in the browser and test your code.
 
 The [cobalt.init](cobalt.init) function has a boolean to simplify most of the debugging job.
 
-If you launch you page without it, cobalt.js will think it is used in the device's browser. And try to call some inexisting Android class or do some redirect if you use the ios script.
+If you launch your page without it, cobalt.js will think it is used in the device's browser. And try to call some inexisting Android class or do some redirect if you use the ios script.
 
 Add this magic in cobalt.init :
 

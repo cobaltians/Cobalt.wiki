@@ -143,14 +143,14 @@ In the example below, we define FontAwesome as a custom font. The `fa` key will 
 
 We already worked on some fonts and added them to Cobalt. You can find a list of them here :
 
-* Cobalt [Fonts-list](fonts-list)
+* Cobalt [Fonts-list](Fonts-list)
 
 
 ### How to create your custom font
 
 The best way is to use a tool like [Fontastic](http://fontastic.me/) or [Icomoon.io](https://icomoon.io/) to generate your font.
 
-Once you have it, use our script [here](https://github.com/Cobaltians-Fonts/fontToCobalt) to generate an Android and iOS package for your new cobalt font. If you put it in a public repository, tell us, we will add it to the Cobalt [Fonts-list](fonts-list).
+Once you have it, use our script [here](https://github.com/Cobaltians-Fonts/fontToCobalt) to generate an Android and iOS package for your new cobalt font. If you put it in a public repository, tell us, we will add it to the Cobalt [Fonts-list](Fonts-list).
 
 If you want to use your own pre-existing TTF font, have a look on the other font packages from [Cobaltians-Fonts](https://github.com/Cobaltians-Fonts). A Cobalt font package is quite simple to create.
 
