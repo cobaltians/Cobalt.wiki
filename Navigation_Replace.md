@@ -18,6 +18,8 @@ You can use this for examples for a multiple steps form, an ad, or a side-menu i
 
 * _**animated**_ : Define if the page transition should be animated or not. Default to true.
 
+* _**clearHistory**_ : use this boolean to clear the whole navigation hystory while replacing the current view. This sets the next page as the root page of your app. You may use this for a signIn or signOut experience. Default is false.
+
 
 ### Examples
 
@@ -25,4 +27,7 @@ You can use this for examples for a multiple steps form, an ad, or a side-menu i
     cobalt.navigate.replace({ page : "next.html" });
 
     //replace the current page with next.html and a MyCustomControllerName controller with no animation.
-    cobalt.navigate.replace({ page : "next.html", controller:"myController", animated:false });
+    cobalt.navigate.replace({ page : "next.html", controller:"myController", animated:false });
+    
+    //load home.html and sets it as the new root page of your app
+    cobalt.navigate.replace({ page : "home.html", clearHistory : true });
