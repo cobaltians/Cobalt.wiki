@@ -31,19 +31,19 @@ No, it's not planned yet. But if you find that our documentation is lacking of s
 
 Yes you can. You can use any javascript framework you like. But keep in mind that every page will have to be in a separate html file, so you won't be able to use those frameworks navigation system.
 
-## How does Cobalt compare to PhoneGap?
+## How does Cobalt compare to Cordova?
 
-Cobalt is easier than PhoneGap to build hybrid apps with a lot of exchanges between web and native. It has a built-in native navigation which definitely adds a lot of speed to your app.
+Cobalt is easier than Cordova to build hybrid apps with a lot of exchanges between web and native. It has a built-in native navigation which definitely adds a lot of speed to your app.
 
-We think Cobalt is more flexible than PhoneGap too. 
+We think Cobalt is more flexible than Cordova too. 
 
-But we admit that PhoneGap has a way larger and complete API to access native resources and functionalities directly from the web.
+But we admit that Cordova has a way larger and complete API to access native resources and functionalities directly from the web.
 
 We hope that our plugin system will help to reduce this gap and solve more of the app-makers needs.
 
 ## How does cobalt compare to Sencha Touch?
 
-Sencha Touch is more a UI framework than an hybrid framework. The Sencha Build feature only encapsulates the web in a unique controller. So Sencha Touch has got, on mobile, the same drawbacks than PhoneGap : a lack of speed in page transitions and a lack of native feel.
+Sencha Touch is more a UI framework than an hybrid framework. The Sencha Build feature only encapsulates the web in a unique controller. So Sencha Touch has got, on mobile, the same drawbacks than Cordova : a lack of speed in page transitions and a lack of native feel.
 
 ## How does cobalt compare to trigger.io?
 
@@ -51,13 +51,22 @@ Well, we believe trigger.io is probably the hybrid framework that works the most
 
 Cobalt is free. Make your choice! :)
 
-## How does cobalt compare to ionic Framework?
+## How does Cobalt compare to ionic Framework?
 
-Despite the hype around Ionic Framework those days (Good work, guys!), Ionic is still a UI framework. No native components or navigation. Unless you have very good Javascript and CSS skills, you will hit the same limits than PhoneGap as much as your app grows.
+Despite the hype around Ionic Framework those days (Good work, guys!), Ionic is still a UI framework built on top of Cordova. No native navigation. So unless you have very good Javascript and CSS skills, you will hit the same limits than Cordova as much as your app grows.
+
+## How does Cobalt compare to NativeScript (Telerik)
+
+The global idea of the two framework are very distinct :
+
+* With Telerik you write your app in XML, a reduced set of CSS styles and a JavaScript API. The whole thing generate a native iOS and a native Android app.
+Main drawbacks are that there is a whole API to learn and maybe a lack of customization.
+
+* On the Cobalt side, apps are using classic HTML/CSS/JS and native code. There is a JS API to easily exchange with the native side and access some native components, and (most important feature) a JS API to use a native navigation between web pages.
 
 ## Who is behind Cobalt?
 
-The most active cobaltians are for the moment the [Kristal](http://www.kristal.io) crew. People at [Yool](http://getyool.co) are also helping a lot. 
+The most active cobaltians are for the moment the [Kristal](http://www.kristal.io) crew. People at Yool are also helping a lot. 
 
 As an Open Source project, we are more than happy to work with others! Have a look on our [contribute page](contribute).
 

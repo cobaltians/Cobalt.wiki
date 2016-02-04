@@ -20,7 +20,7 @@ We get a lot of questions from newcomers on the [bug tracker](https://github.com
 
 If you run into a problem with Cobalt, whatever its nature ([code](https://github.com/cobaltians/cobalt), [documentation](https://github.com/cobaltians/cobalt/wiki), etc.), feel free to open an issue on our [bug tracker](https://github.com/cobaltians/cobalt/issues).
 
-Please use the "bug" label and join the reproduction steps while you are reporting an issue. For documentation ones, use the "documentation" label instead.
+Please use the "bug" label and join the reproduction steps while you are reporting an issue. For documentation ones, use the "documentation" label instead. There is also "discussion" or "question" labels when asking for help.
 
 If you succeed to fix an issue after many hours of hard work, we will be honored to review and accept your pull request. :)
 
@@ -30,7 +30,7 @@ Please add the link to the issue in the description field at least.
 
 If you are a programmer, skilled in JavaScript, Android (Java), iOS (Objective-C or Swift) or Node.js and want to bring your contribution to the next level, then join us and get ready to code!
 
-Start by looking at the [roadmap](roadmap) and ask us to invite you on our SCRUM tool [Taiga](https://tree.taiga.io/project/cobaltians-cobalt/backlog) to be part of the development team of the next releases. :)
+Start by looking at the [roadmap](roadmap) and ask us to invite you on our Kanban tool [Waffle](https://waffle.io/cobaltians/Cobalt) to be part of the development team of the next releases. :)
 
 ### Suggesting features
 
@@ -54,7 +54,7 @@ We encourage bug fixes, code patches, pull requests and other contributions.
 
 Get involved to the future of Cobalt by looking at the [Roadmap](roadmap)
 
-Sign in to taiga.io and join us on our [Scrum Tool](https://tree.taiga.io/project/cobaltians-cobalt/backlog) to help the development team on the next release.
+Join us on our [Kanban Tool](https://waffle.io/cobaltians/Cobalt) to help the development team on the next release.
 
 ## Need more information ?
 
