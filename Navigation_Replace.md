@@ -2,6 +2,8 @@ This function is part of the [navigate functions](Navigation) to switch between 
 
 ### Replace
 
+![](pictures/replace.png)
+
 _**cobalt.navigate.replace(options)**_ will replace the current page with the page you want without changing the app history. 
 
 The whole Activity or controller is replaced, it means the current page won't be in the navigation stack and you will not be able to pop to it.
@@ -20,6 +22,7 @@ You can use this for examples for a multiple steps form, an ad, or a side-menu i
 
 * _**clearHistory**_ : use this boolean to clear the whole navigation hystory while replacing the current view. This sets the next page as the root page of your app. You may use this for a signIn or signOut experience. Default is false.
 
+![](pictures/replaceClearHistory.png)
 
 ### Examples
 

@@ -1,6 +1,7 @@
 This function is part of the [navigate functions](Navigation) to switch between views in a Cobalt application.
 
 ### Push
+![](pictures/push.png)
 
 _**cobalt.navigate.push(options)**_ create a new page and push it in front of the user. On Android, a new Activity is started. 
 On iOS, the new view slides-in from the right of the screen.

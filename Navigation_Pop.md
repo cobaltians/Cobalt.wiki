@@ -1,5 +1,6 @@
 This function is part of the [navigate functions](Navigation) to switch between views in a Cobalt application.
 
+![](pictures/pop.png)
 
 ### Pop
 
