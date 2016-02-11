@@ -1,34 +1,22 @@
-If you want to remove the top bar from your view, you have to write some native code.
-This will be configurable in [cobalt.conf](cobalt.conf) file in a next release.
+If you want to remove the top bar from your view, you dont have to write native code anymore.
 
-##On iOS
+Change the bars with the Cobalt [nativeBars](nativeBars) feature straight from the [cobalt.conf](cobalt.conf) file.
 
-Locate the viewDidLoad function of the view controller and add the following line of code at the end of the function
-
-```
-[self.navigationController setNavigationBarHidden:YES];
-```
-
-in order to make it looks like something like that
+Sample configuration bellow.
 
 ```
-- (void)viewDidLoad
 {
-    [super viewDidLoad];
-    // Do any additional setup after loading the view from its nib.
-    
-    [self.navigationController setNavigationBarHidden:YES];
+    "controllers": {
+        "default": {
+            "ios": "ViewController",
+            "android": ".activities.MainActivity",
+            "pullToRefresh": true,
+            "bars":{
+                "visible" : {
+                    "top": false
+                }
+            }
+        }
+    }
 }
 ```
-
-##On Android
-
-Override the `onCreate` method of your `CobaltActivity`, get the ActionBar and hide it this way : 
-
-    @Override
-    protected void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-
-        ActionBar actionBar = getActionBar();
-        if (actionBar != null) actionBar.hide();
-    }
