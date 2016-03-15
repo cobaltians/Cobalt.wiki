@@ -2,18 +2,59 @@
 
 This page describes how to add Cobalt to an existing iOS Project with XCode.
 
-If you want to create a new project, you'd better use the CLI, as described [here](https://github.com/cobaltians/cobalt), it's a way more easy technique for newcomers.
+If you want to create a new project, you should better use the CLI, as described [here](https://github.com/cobaltians/cobalt), it is the easiest way for newcomers.
 
+## Adding Cobalt...
 
-## Adding Cobalt 
+### ... with binaries
 
-Once you created your project with Xcode (if you are not familiar with it, follow the steps in the **Create a New Project** section at [Apple documentation](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/RoadMapiOS/FirstTutorial.html)), and cloned the [Cobalt-iOS](https://github.com/cobaltians/Cobalt-iOS) repository, drag-and-drop the **Cobalt.xcodeproj** file into your project workspace.
+Once you created your project with Xcode (if you are not familiar with it, follow the steps in the **Create a New Project** section at [Apple documentation](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/RoadMapiOS/FirstTutorial.html)), and cloned the [Cobalt-iOS-Framework](https://github.com/cobaltians/Cobalt-iOS-Framework) repository, drag-and-drop the **Cobalt.framework** & **Cobalt.bundle** files into your project navigator. 
 
-**Note:** if you have not already saved your project in a workspace, you will be prompted to do it.
+**Note:** do not forget to tick **Copy items if needed** & **Create groups** options like below.
 
-Then, in the **General** tab in your app target in your project file, click on the add button of the **Embedded Binaries** section as below and select the **Cobalt.framework**.
+![Image](pictures/iOS-Framework-Import.png)
 
-![Image](https://raw.github.com/wiki/cobaltians/cobalt/pictures/ios_cobalt_framework.png?raw=true)
+### ... with the project
+
+Once you created your project with Xcode (if you are not familiar with it, follow the steps in the **Create a New Project** section at [Apple documentation](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/RoadMapiOS/FirstTutorial.html)), and cloned the [Cobalt-iOS](https://github.com/cobaltians/Cobalt-iOS) repository, drag-and-drop the **Cobalt.xcodeproj** into the project navigator.
+
+Then, select the project file in the navigator and in the central pane, choose the application target, click on the **Build Phases** tab, expand the **Target dependencies** section and click the **+** button.
+
+![Image](pictures/iOS-Import-01.png)
+
+Here, select the **Framework** target of the **Cobalt** project and click the **Add** button.
+
+![Image](pictures/iOS-Import-02.png)
+
+Then expand one after the other the **Cobalt.xcodeproj** file and the **Products** folder in the navigator. 
+
+Expand the **Link Binary with Libraries** section and drag-and-drop the **libCobalt.a** from the navigator into the list.
+
+![Image](pictures/iOS-Import-03.png)
+
+Then expand the **Copy Bunble Resources** section and drag-and-drop the **Cobalt.bundle** from the navigator into the list.
+
+![Image](pictures/iOS-Import-04.png)
+
+Finally, in order to enable Cobalt to send [Application Lifecycle events](Cobalt-Web-Lifecycle-Events#application-state-events) to the Web, you need to complete the following methods with these instructions:
+
+    - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+        // Override point for customization after application launch.
+        [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppStarted object:nil];
+
+        return YES;
+    }
+    
+    - (void)applicationDidEnterBackground:(UIApplication *)application {
+        // Use this method to release shared resources, save user data, invalidate timers, and store enough application state information to restore your application to its current state in case it is terminated later.
+        // If your application supports background execution, this method is called instead of applicationWillTerminate: when the user quits.
+        [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppBackgroundNotification object:nil];
+    }
+    
+    - (void)applicationWillEnterForeground:(UIApplication *)application {
+        // Called as part of the transition from the background to the inactive state; here you can undo many of the changes made on entering the background.
+         [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppForegroundNotification object:nil];
+    }
 
 Finally, in order to enable Cobalt to send [Application Lifecycle events](Cobalt-Web-Lifecycle-Events#application-state-events) to the Web, you need to complete the following methods with these instructions:
 

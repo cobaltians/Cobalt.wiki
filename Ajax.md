@@ -5,6 +5,7 @@ In most of the case, just use your regular $.ajax() stuff, or the other method u
 **but**, there is a "but"...
 
 ## Android security tip
+
 Add a permission in your manifest.xml :
 ```
 <uses-permission android:name="android.permission.INTERNET" />
