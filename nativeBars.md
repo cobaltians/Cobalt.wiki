@@ -114,7 +114,7 @@ Valid exemples : `#FF00BB`, `00FFEE`, `#666`, `1A3`, `#FF00BBAA` , `FF00BBAA`
 
 ### Icon tints
 
-If you use a regular asset for your icons using `androidIcon` and `iosIcon` you can change its tint with the `color` attribute. Image should be white (or black on Android) for better results. There is a sample in the Catalog app.
+If you use a regular asset for your icons using `androidIcon` and `iosIcon` you can change its tint with the `color` attribute. Image should be white or black for better results. There is a sample in the Catalog app.
 
 ### Action count limit and Android overflow menu
 
