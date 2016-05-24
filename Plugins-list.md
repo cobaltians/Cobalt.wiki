@@ -2,13 +2,15 @@ Here is a list of plugins hosted on the [Cobaltians Plugins Repository](https://
 
 # Stable plugins
 
-Highly tested and approved plugins.
+Tested and approved plugins.
 
 | Name | Description | Platforms | Site |
 | ---- | ----------- | --------- | ---- |
 | Web Services | Native gateway for webservices with cache, filters, and native processing | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-WebServices) |
 | Pub Sub | Tool to publish and subscribe to messages sent between webviews of the same app. | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-PubSub) |
 | Action Picker | Make the user choose between actions | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-ActionPicker) |
+| Network Status | Detect network connectivity | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-NetworkStatus) |
+| Battery Status | Get battery level and charging state | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-BatteryStatus) |
 <!--
 # Experimental plugins
 
