@@ -82,6 +82,8 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 
 ### Action items properties
 
+Bars `actions` property is an array of objects. Here is the properties you can use in each of them.
+
 | property | type | default value | description |
 | -------- | ---- | ------------- | ----------- |
 | name  | String |  **this property is mandatory** | The name of the action. An identifier that will be sent back to the web when the action is tapped by the user. |
@@ -104,11 +106,15 @@ Valid exemples : `#FF00BB`, `00FFEE`, `#666`, `1A3`, `#FF00BBAA` , `FF00BBAA`
 
 `AA` represents the opacity of the color. Maximum opacity (`FF`) is opaque. `00` is transparent.
 
+
 ### Icons priority
 
 * If `androidIcon` or `iosIcon` are set, `icon` will be ignored.
 * If no platform icon (`androidIcon`, `iosIcon`) and no `icon` are set, `title` is used as a label button.
 
+### Icon tints
+
+If you use a regular asset for your icons using `androidIcon` and `iosIcon` you can change its tint with the `color` attribute. Image should be white or black for better results. There is a sample in the Catalog app.
 
 ### Action count limit and Android overflow menu
 
