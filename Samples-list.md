@@ -20,7 +20,7 @@ This sample contains a developper demonstration of all features and plugins avai
 
 This one can also be downloaded on the stores :
 
-* [Cobalt Catalog - on Google Play](https://play.google.com/store/apps/details?id=fr.cobaltians.cobaltcatalog)
+* [Cobalt Catalog - on Google Play](https://play.google.com/store/apps/details?id=org.cobaltians.catalog)
 * [Cobalt Catalog - on the App Store](https://itunes.apple.com/us/app/catalog-cobalt/id992829591?mt=8)
 
 
