@@ -8,6 +8,8 @@ There is lots of options like bar colors, badges, icon positions and you can als
 
 If you are on the rush or if you don't know how to code for Android or iOS, that's for you. :)
 
+![](pictures/nativeBars.png)
+
 
 ## Setting bars on navigation calls.
 
@@ -115,6 +117,8 @@ Valid exemples : `#FF00BB`, `00FFEE`, `#666`, `1A3`, `#FF00BBAA` , `FF00BBAA`
 ### Icon tints
 
 If you use a regular asset for your icons using `androidIcon` and `iosIcon` you can change its tint with the `color` attribute. Image should be white or black for better results. There is a sample in the Catalog app.
+
+![](pictures/nativeBarsTint.png)
 
 ### Action count limit and Android overflow menu
 
@@ -323,5 +327,4 @@ received data is :
 
     { type : "ui", control : "bars", data : { action : "actionPressed", name : "myAction" }}
 --> 
-
 
