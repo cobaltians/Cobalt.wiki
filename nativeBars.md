@@ -24,7 +24,9 @@ Quick exemple :
             {
                 "name": "love",
                 "icon" : "fa fa-heart",
-                "color" : "#FF69B4",
+                "title" : "Love love",
+                "backgroundColor": "#FF4444",
+                "color": "FFF",
                 "iosPosition": "topRight",
                 "androidPosition": "top"
             }
@@ -48,7 +50,9 @@ You can also configure bars in the cobalt.conf file. Here is the same exemple :
                     "visible": {
                         "top" : true
                     },
-                    "title": "page title",                    
+                    "title": "page title",
+                    "backgroundColor": "#FF4444",
+                    "color": "FFF",                 
                     "actions": [
                         {
                             "name": "love",
