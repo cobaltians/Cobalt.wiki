@@ -106,12 +106,7 @@ Bars `actions` property is an array of objects. Here is the properties you can u
 
 ### Colors 
 
-Supported formats are : `(#)RGB` or `(#)RRGGBB(AA)`.
-
-Valid exemples : `#FF00BB`, `00FFEE`, `#666`, `1A3`, `#FF00BBAA` , `FF00BBAA`
-
-`AA` represents the opacity of the color. Maximum opacity (`FF`) is opaque. `00` is transparent.
-
+See supported colors at [Cobalt Colors](colors) page.
 
 ### Icons priority
 

@@ -31,7 +31,7 @@ Each view, named here "controller" is defined by a few keys :
 
 * _**pullToRefresh**_ (optional): If set to true, a pullToRefresh is added to the webview. Default is false. Read more about pull to refresh [here](pulToRefresh)
 
-* **background** (optional) : The background color of the native webview. This background is visible (quickly) when the webview is loading, and when the user does a [pulToRefresh](pulToRefresh) on iOS. Default depends on your app native styles.
+* **background** (optional) : The background color of the native webview. This background is visible (quickly) when the webview is loading, and when the user does a [pulToRefresh](pulToRefresh) on iOS. Default depends on your app native styles. See supported colors at [Cobalt Colors](colors) page.
 
 * _**infiniteScroll**_ (optional) : If set to true, a pullToRefresh is added to the webview. Default is false. Read more about infinite scroll [here](infiniteScroll)
 
