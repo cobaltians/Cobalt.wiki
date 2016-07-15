@@ -12,8 +12,7 @@ Quick exemple :
 
     statusBar : {
         visible : true,
-        iosLightText : true,
-        androidBackgroundColor : '#008FD6'
+        lightText : true
     }
     
 
@@ -22,12 +21,11 @@ Quick exemple :
 | property | type | default value | description |
 | -------- | ---- | ------------- | ----------- |
 | visible  | Boolean | `true` | status bar visibility |
-| iosLightText  | Boolean | `false` | iOS text color can be dark or light. default is dark. |
-| androidBackgroundColor  | String | App default | The hex color code of the background color of status bar. |
+| lightText  | Boolean | `false` on iOS. `true` on Android | text color can be dark or light. |
 
+## status bar color
 
-### Colors 
+On android status bar color is black by default. It will automatically be **darker** than the color you specified in [native bars](nativeBars) or than the color you specified as `backgroundColor`  for your controller in [cobalt.conf](cobalt.conf). You can still change this color manually in your native app android styles by setting the `[COMPLETE THIS]` style.
 
-See supported colors at [Cobalt Colors](colors) page.
-
+On iOS status bar color is light by default (TRANSPARENT??). Its background color will be **the same** as the color you specified in [native bars](nativeBars) or the one you specified in [cobalt.conf](cobalt.conf). 
 
