@@ -31,13 +31,13 @@ Each view, named here "controller" is defined by a few keys :
 
 * _**pullToRefresh**_ (optional): If set to true, a pullToRefresh is added to the webview. Default is false. Read more about pull to refresh [here](pulToRefresh)
 
-* **background** (optional) : The background color of the native webview. This background is visible (quickly) when the webview is loading, and when the user does a [pulToRefresh](pulToRefresh) on iOS. Default depends on your app native styles. See supported colors at [Cobalt Colors](colors) page.
+* **backgroundColor** (optional) : The background color of the native webview. This background is visible (quickly) when the webview is loading, and when the user does a [pulToRefresh](pulToRefresh) on iOS. Default depends on your app native styles. See supported colors at [Cobalt Colors](colors) page.
 
 * _**infiniteScroll**_ (optional) : If set to true, a pullToRefresh is added to the webview. Default is false. Read more about infinite scroll [here](infiniteScroll)
 
 * _**iosNib**_ (for iOs, optional): The name of the .xib file to use with the class name defined in _ios'_. Default is the same name as the ios
 
-* _**iosScrollToTop**_ (for iOs, optional) : On iOS, if you set this to true, you can tap on the status bar to scroll to the top of the webview. Default is false.
+* _**iosScrollToTop**_ (for iOs, optional) : On iOS, you can tap on the status bar to scroll to the top of the webview. Setting this to false disable the feature. Default is true.
 
 
 
