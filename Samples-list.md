@@ -33,6 +33,21 @@ This sample can be used as a starting block for an app with a side menu on the l
 | SideMenu | none | [Samples-SideMenu-iOS](https://github.com/Cobaltians-Samples/Samples-SideMenu-iOS) | [Samples-SideMenu-Android](https://github.com/Cobaltians-Samples/Samples-SideMenu-Android) |[Samples-SideMenu-Web](https://github.com/Cobaltians-Samples/Samples-SideMenu-Web) |
 
 
+# Angular2 Sample
+
+This sample can be used as a starting block for an app using Angular2. It shows you how it is possible to replace the Angular2 router by a native navigation.
+
+| Name | Plugins enabled | iOS repository | Android repository | Web repository |
+| ---- | ----------- | --------- | ---- | ---- |
+| Angular2 | none | [Samples-Angular2-iOS](https://github.com/Cobaltians-Samples/Samples-Angular2-iOS) | [Samples-Angular2-Android](https://github.com/Cobaltians-Samples/Samples-Angular2-Android) |[Samples-Angular2-Web](https://github.com/Cobaltians-Samples/Samples-Angular2-Web) |
+
+To run this sample, you'll have to install all dependencies Angular2 needs. 
+
+* Follow the steps which are defined in the section below
+* Browse to the folder created, then browse to the www/common folder.
+* Run `npm-install` to install dependencies. A new `node_modules` folder was created.
+
+
 #How to try them ?
 
 All those samples can be used by the Cobalt CLI by specifying its name :
