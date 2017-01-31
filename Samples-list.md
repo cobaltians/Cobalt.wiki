@@ -43,7 +43,7 @@ Or you can build them from sources, following a few steps :
 
 * `git clone` the iOS or Android repository
 * browse to the folder created.
-* run `git submodule init` and `git submodule update` to retrieve the web folders and Cobalt dependencies
+* run `git submodule update --init` to retrieve the web folders and Cobalt dependencies
 
 In both cases, open the project with XCode or Android Studio
 
