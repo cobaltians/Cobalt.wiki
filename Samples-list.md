@@ -35,17 +35,21 @@ This sample can be used as a starting block for an app with a side menu on the l
 
 #How to try them ?
 
-All those samples can be used by the Cobalt CLI by specifying its name :
 
-    cobaltians create myWonderfullApp [SampleName]
+###3) Try out a sample
+
+Use [Git](https://git-scm.com/) to try a sample from its platform repository :
+
+    git clone https://github.com/Cobaltians-Samples/Samples-HelloWorld-Android.git
+    //or
+    git clone https://github.com/Cobaltians-Samples/Samples-HelloWorld-iOS.git
     
-Or you can build them from sources, following a few steps :
+Then **go to the created folder** and don't forget to init git submodules : 
 
-* `git clone` the iOS or Android repository
-* browse to the folder created.
-* run `git submodule update --init` to retrieve the web folders and Cobalt dependencies
+    git submodule update --init
 
-In both cases, open the project with XCode or Android Studio
+
+Then, open the project with XCode or Android Studio
 
  * Xcode : double click on the xcworkspace file if present or the xcodeproj otherwise
  * Android Studio : select "Import project (Eclipse ADT, Gradle, etc.)" and select the project folder.
