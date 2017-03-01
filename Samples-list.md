@@ -35,10 +35,7 @@ This sample can be used as a starting block for an app with a side menu on the l
 
 #How to try them ?
 
-
-###3) Try out a sample
-
-Use [Git](https://git-scm.com/) to try a sample from its Android or iOS repository url from the tables above :
+Use [Git](https://git-scm.com/) to try a sample from its **Android** or **iOS** repository url from the tables above (the Web folder is just if you wan to see the common web content) :
 
     git clone https://github.com/Cobaltians-Samples/Samples-HelloWorld-Android.git
     //or
