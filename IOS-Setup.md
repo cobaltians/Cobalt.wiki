@@ -2,8 +2,6 @@
 
 This page describes how to add Cobalt to an existing iOS Project with XCode.
 
-If you want to create a new project, you should better use the CLI, as described [here](https://github.com/cobaltians/cobalt), it is the easiest way for newcomers.
-
 ## Adding Cobalt...
 
 ### ... with binaries

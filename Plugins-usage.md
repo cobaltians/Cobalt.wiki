@@ -51,7 +51,3 @@ Here is a quick example :
 ## That's it !
 
 Check out each plugin documentation for any further configuration.
-
-## Can I do this with cobaltians CLI ?
-
-No, not yet, but we hope to add the feature to the CLI soon.
