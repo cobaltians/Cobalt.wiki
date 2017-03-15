@@ -134,40 +134,6 @@ An icon priority depends of its order in the actions array.
 
 On iOS, overflow menu is not coded in Cobalt. There is no hard-coded limit of the icon count. You are responsible and you decide. Apple advice is that you should limit to 2 icons per side on the top bar and 5 icons in the bottom bar.
 
-
-
-## Custom fonts
-
-You can use icon fonts in your native bars with the `icon` property of an action. For this, you must define in cobalt.conf the fonts that your app may use as icons.
-
-In the example below, we define FontAwesome as a custom font. The `fa` key will be used to match the icon to the corresponding font. `fa fa-heart` will try to display the `fa-heart` glyph of the font `fa`.
-
-
-    {
-        "fonts" : {
-            "fa" : {
-                "ios" : "FontAwesome",
-                "android" : "org.cobaltians.fonts.FontAwesome"
-            }    
-        }
-    }
-    
-
-### Existing custom fonts
-
-We already worked on some fonts and added them to Cobalt. You can find a list of them here :
-
-* Cobalt [Fonts-list](Fonts-list)
-
-
-### How to create your custom font
-
-The best way is to use a tool like [Fontastic](http://fontastic.me/) or [Icomoon.io](https://icomoon.io/) to generate your font.
-
-Once you have it, use our script [here](https://github.com/Cobaltians-Fonts/fontToCobalt) to generate an Android and iOS package for your new cobalt font. If you put it in a public repository, tell us, we will add it to the Cobalt [Fonts-list](Fonts-list).
-
-If you want to use your own pre-existing TTF font, have a look on the other font packages from [Cobaltians-Fonts](https://github.com/Cobaltians-Fonts). A Cobalt font package is quite simple to create.
-
 ## Changing and setting bars from JavaScript
 
 You can set bars on page load, hide or show button, change icons, colors and texts directly from JavaScript.
@@ -331,4 +297,38 @@ received data is :
 
     { type : "ui", control : "bars", data : { action : "actionPressed", name : "myAction" }}
 --> 
+
+
+
+## Custom fonts
+
+You can use icon fonts in your native bars with the `icon` property of an action. For this, you must define in cobalt.conf the fonts that your app may use as icons.
+
+In the example below, we define FontAwesome as a custom font. The `fa` key will be used to match the icon to the corresponding font. `fa fa-heart` will try to display the `fa-heart` glyph of the font `fa`.
+
+
+    {
+        "fonts" : {
+            "fa" : {
+                "ios" : "FontAwesome",
+                "android" : "org.cobaltians.fonts.FontAwesome"
+            }    
+        }
+    }
+    
+
+### Existing custom fonts
+
+We already worked on some fonts and added them to Cobalt. You can find a list of them here :
+
+* Cobalt [Fonts-list](Fonts-list)
+
+
+### How to create your custom font
+
+The best way is to use a tool like [Fontastic](http://fontastic.me/) or [Icomoon.io](https://icomoon.io/) to generate your font.
+
+Once you have it, use our script [here](https://github.com/Cobaltians-Fonts/fontToCobalt) to generate an Android and iOS package for your new cobalt font. If you put it in a public repository, tell us, we will add it to the Cobalt [Fonts-list](Fonts-list).
+
+If you want to use your own pre-existing TTF font, have a look on the other font packages from [Cobaltians-Fonts](https://github.com/Cobaltians-Fonts). A Cobalt font package is quite simple to create.
 
