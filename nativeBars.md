@@ -168,11 +168,11 @@ Once you have it, use our script [here](https://github.com/Cobaltians-Fonts/font
 
 If you want to use your own pre-existing TTF font, have a look on the other font packages from [Cobaltians-Fonts](https://github.com/Cobaltians-Fonts). A Cobalt font package is quite simple to create.
 
-##Changing and setting bars from JavaScript
+## Changing and setting bars from JavaScript
 
 You can set bars on page load, hide or show button, change icons, colors and texts directly from JavaScript.
 
-###cobalt.nativeBars.setBarsVisible({ top : true, bottom: false})
+### cobalt.nativeBars.setBarsVisible({ top : true, bottom: false})
 
 Change bar visibility. You can change one bar visibility or both at the same time.
 
@@ -187,7 +187,7 @@ exemple :
                     }}}
 -->
 
-###cobalt.nativeBars.setBarContent(content)
+### cobalt.nativeBars.setBarContent(content)
 
 Change one of the property of the bar. You can only change `backgroundColor`, `color`,`androidIcon`, `androidNavigationIcon` and `title`.
 
@@ -204,7 +204,7 @@ Exemple :
     { type : "ui", control : "bars", data : { action : "setBarContent", content : content }}
 -->
 
-###cobalt.nativeBars.setActionVisible(name,visible)
+### cobalt.nativeBars.setActionVisible(name,visible)
 
 Change a specified action visibility.
 
@@ -220,7 +220,7 @@ Exemple :
     { type : "ui", control : "bars", data : { action : "setActionVisible", name : name, visible : visible }}
 -->
 
-###cobalt.nativeBars.setActionEnabled(name,enabled)
+### cobalt.nativeBars.setActionEnabled(name,enabled)
 
 Disable or enable a specified action.
 
@@ -236,7 +236,7 @@ Exemple :
 -->
 
 
-###cobalt.nativeBars.setActionBadge(name,badge)
+### cobalt.nativeBars.setActionBadge(name,badge)
 
 Change the badge value of an action. A badge is a red number in the top-right corner of the icon. 
 
@@ -254,7 +254,7 @@ Exemple :
     { type : "ui", control : "bars", data : { action : "setActionBadge", name : name, badge : badge }}
 -->
 
-###cobalt.nativeBars.setActionContent(name,content)
+### cobalt.nativeBars.setActionContent(name,content)
 
 
 Change one of the properties of an action. You can only change `androidIcon`, `iosIcon` `icon`, `color`, and `title`.
@@ -304,7 +304,7 @@ Exemple :
 
 
 
-##Catching bars events in JavaScript
+## Catching bars events in JavaScript
 
 When an action is tapped, the web side is notified. Here is how to catch this event :
 
