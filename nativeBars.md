@@ -298,7 +298,13 @@ received data is :
     { type : "ui", control : "bars", data : { action : "actionPressed", name : "myAction" }}
 --> 
 
+### To debug in the browser
 
+Once your handler is set you can use this to test you clicks on an item : 
+
+```
+cobalt.nativeBars.handler('create'); // to simulate a click on the item named "create"
+```
 
 ## Custom fonts
 
