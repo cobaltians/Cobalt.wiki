@@ -241,7 +241,7 @@ Exemple :
     { type : "ui", control : "bars", data : { action : "setActionContent", name : name, content : content }}
 -->
 
-###cobalt.nativeBars.setBars(barsObject)
+### cobalt.nativeBars.setBars(barsObject)
 
 Set or reset the whole bars configuration. Be conscious that this method redraws the whole bars and may cause the top or bottom bars to blink when refreshed. If you just need to change a color or a text, use previous methods.
 
