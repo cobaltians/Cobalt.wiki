@@ -6,7 +6,7 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 
 ### Get Started
 
-* [Install Cobalt](../)
+* [Prerequisites](../)
 * [Organize your web code](Web-Setup)
 * [Develop and debug in the browser](Debugging-in-the-browser)
 * [Debugging on device](Debugging-on-device)

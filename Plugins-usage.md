@@ -13,7 +13,7 @@ To use a plugin in your project you will have to download and add it in your iOS
 
 * Git clone the repository `Plugins-[myPluginName]-iOS ` in a folder of your iOS project folder.
 * Add it to your XCode project
-  * Drag&drop the plugin folder containing the plugins classes (.h & .m) to the framework folder of your project.
+  * Drag&drop the plugin folder containing the plugins classes (.h & .m) to the framework folder of your project and select "create groups".
 
 
 ## Adding the Web plugin
@@ -51,7 +51,3 @@ Here is a quick example :
 ## That's it !
 
 Check out each plugin documentation for any further configuration.
-
-## Can I do this with cobaltians CLI ?
-
-No, not yet, but we hope to add the feature to the CLI soon.

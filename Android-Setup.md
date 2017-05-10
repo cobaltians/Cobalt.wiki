@@ -2,8 +2,6 @@
 
 This page describes how to add Cobalt to an existing Android Project with Android Studio.
 
-If you want to create a new project, you'd better use the CLI, as described [here](https://github.com/cobaltians/cobalt), it's a way more easy technique for newcomers.
-
 ## Adding Cobalt 
 
 Import the Cobalt module into your project:

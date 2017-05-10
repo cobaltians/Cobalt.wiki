@@ -8,12 +8,12 @@ We plan to release a 1.0 this year. We are still in beta but you can already rel
 
 The **0.6** release will have better interface, simpler usage on both the native and the web side.
 
-Coming on **April/May 2016**!
+Coming on **April/May 2017**!
 
 ## Further releases
 
 * Cobalt as a public lib (aar & pod),
-* CLI enhancement (plugin management, etc.),
+* new CLI (reworked git clone, plugin management, etc.),
 * Transition settings and modal/weblayer cleanup,
 * Doxygen and a sexy documentation website,
 * Cobalt Storage V3: real BDD and native access.

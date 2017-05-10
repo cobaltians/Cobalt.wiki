@@ -129,7 +129,177 @@ An icon priority depends of its order in the actions array.
 
 On iOS, overflow menu is not coded in Cobalt. There is no hard-coded limit of the icon count. You are responsible and you decide. Apple advice is that you should limit to 2 icons per side on the top bar and 5 icons in the bottom bar.
 
+## Changing and setting bars from JavaScript
 
+You can set bars on page load, hide or show button, change icons, colors and texts directly from JavaScript.
+
+### cobalt.nativeBars.setBarsVisible({ top : true, bottom: false})
+
+Change bar visibility. You can change one bar visibility or both at the same time.
+
+exemple :
+
+    cobalt.nativeBars.setBarsVisible({ top : true, bottom: true})
+
+<!--
+    { type : "ui", control : "bars", data : { action : "setBarsVisible", visible : {
+                        top : true,
+                        bottom : false,
+                    }}}
+-->
+
+### cobalt.nativeBars.setBarContent(content)
+
+Change one of the property of the bar. You can only change `backgroundColor`, `color`,`androidIcon`, `androidNavigationIcon` and `title`.
+
+Exemple :
+
+    cobalt.nativeBars.setBarContent({
+        "backgroundColor": "#FF69B4",
+        "color" : "#FFFFFF",
+        "androidIcon": "fa fa-heart",
+        "title": "page title"
+    });
+
+<!--
+    { type : "ui", control : "bars", data : { action : "setBarContent", content : content }}
+-->
+
+### cobalt.nativeBars.setActionVisible(name,visible)
+
+Change a specified action visibility.
+
+* name (String) : The action name.
+* visible (Boolean) : The new visible value.
+
+Exemple :
+
+    cobalt.nativeBars.setActionVisible("myAction", false);
+
+
+<!--
+    { type : "ui", control : "bars", data : { action : "setActionVisible", name : name, visible : visible }}
+-->
+
+### cobalt.nativeBars.setActionEnabled(name,enabled)
+
+Disable or enable a specified action.
+
+* name (String) : The action name.
+* enabled (Boolean) : The new enabled value.
+
+Exemple :
+
+    cobalt.nativeBars.setActionEnabled("myAction", false);
+
+<!--
+    { type : "ui", control : "bars", data : { action : "setActionEnabled", name : name, enabled : enabled }}
+-->
+
+
+### cobalt.nativeBars.setActionBadge(name,badge)
+
+Change the badge value of an action. A badge is a red number in the top-right corner of the icon. 
+
+* name (String) : The action name.
+* badge (String) : The new action badge. If badge value is empty string, the red badge is hidden.
+
+**warning** : You can only change a badge value on an action that previously had a badge value (at least `""`) at bar creation time (cobalt.conf or setBars).
+
+
+Exemple :
+
+    cobalt.nativeBars.setActionBadge('myAction', '100+');
+    
+<!--
+    { type : "ui", control : "bars", data : { action : "setActionBadge", name : name, badge : badge }}
+-->
+
+### cobalt.nativeBars.setActionContent(name,content)
+
+
+Change one of the properties of an action. You can only change `androidIcon`, `iosIcon` `icon`, `color`, and `title`.
+
+* name (String) : The action name.
+* content (JSON) : An object of properties to set.
+
+Exemple :
+
+    cobalt.nativeBars.setActionContent('myAction',{
+        "icon": "fa fa-heart",
+        "color" : "#FF6600",
+        "title": "new action title"
+    }
+
+
+<!--
+    { type : "ui", control : "bars", data : { action : "setActionContent", name : name, content : content }}
+-->
+
+### cobalt.nativeBars.setBars(barsObject)
+
+Set or reset the whole bars configuration. Be conscious that this method redraws the whole bars and may cause the top or bottom bars to blink when refreshed. If you just need to change a color or a text, use previous methods.
+
+Exemple :
+
+    cobalt.nativeBars.setBars({
+      "visible": {
+        "top" : true
+      },
+      "title": "page title",
+      "actions": [
+        {
+          "name": "love",
+          "icon" : "fa fa-heart",
+          "color" : "#FF69B4",
+          "iosPosition": "topRight",
+          "androidPosition": "top"
+        }
+      ]
+    });
+
+
+<!--
+    { type : "ui", control : "bars", data : { action : "setBars", bars : barsObject }}
+-->
+
+
+
+## Catching bars events in JavaScript
+
+When an action is tapped, the web side is notified. Here is how to catch this event :
+
+### With cobalt.nativeBars.setEventListener(handler)
+
+exemple :
+
+    cobalt.nativeBars.setEventListener(function(itemName,event){
+        switch (itemName){
+            case "add":
+            //called when action with name "add" is pressed
+            break;
+        }
+    });
+    
+    
+The only event catched at the moment is `actionPressed` which occurs when the user is tapping an item.
+
+The Android UP button is a special case : You can catch it with a  `androidUp` case.
+ 
+   
+<!--
+received data is :
+
+    { type : "ui", control : "bars", data : { action : "actionPressed", name : "myAction" }}
+--> 
+
+### To debug in the browser
+
+Once your handler is set you can use this to test you clicks on an item : 
+
+```
+cobalt.nativeBars.handler('create'); // to simulate a click on the item named "create"
+```
 
 ## Custom fonts
 
@@ -162,168 +332,4 @@ The best way is to use a tool like [Fontastic](http://fontastic.me/) or [Icomoon
 Once you have it, use our script [here](https://github.com/Cobaltians-Fonts/fontToCobalt) to generate an Android and iOS package for your new cobalt font. If you put it in a public repository, tell us, we will add it to the Cobalt [Fonts-list](Fonts-list).
 
 If you want to use your own pre-existing TTF font, have a look on the other font packages from [Cobaltians-Fonts](https://github.com/Cobaltians-Fonts). A Cobalt font package is quite simple to create.
-
-##Changing and setting bars from JavaScript
-
-You can set bars on page load, hide or show button, change icons, colors and texts directly from JavaScript.
-
-###cobalt.nativeBars.setBarsVisible({ top : true, bottom: false})
-
-Change bar visibility. You can change one bar visibility or both at the same time.
-
-exemple :
-
-    cobalt.nativeBars.setBarsVisible({ top : true, bottom: true})
-
-<!--
-    { type : "ui", control : "bars", data : { action : "setBarsVisible", visible : {
-                        top : true,
-                        bottom : false,
-                    }}}
--->
-
-###cobalt.nativeBars.setBarContent(content)
-
-Change one of the property of the bar. You can only change `backgroundColor`, `color`,`androidIcon`, `androidNavigationIcon` and `title`.
-
-Exemple :
-
-    cobalt.nativeBars.setBarContent({
-        "backgroundColor": "#FF69B4",
-        "color" : "#FFFFFF",
-        "androidIcon": "fa fa-heart",
-        "title": "page title"
-    });
-
-<!--
-    { type : "ui", control : "bars", data : { action : "setBarContent", content : content }}
--->
-
-###cobalt.nativeBars.setActionVisible(name,visible)
-
-Change a specified action visibility.
-
-* name (String) : The action name.
-* visible (Boolean) : The new visible value.
-
-Exemple :
-
-    cobalt.nativeBars.setActionVisible("myAction", false);
-
-
-<!--
-    { type : "ui", control : "bars", data : { action : "setActionVisible", name : name, visible : visible }}
--->
-
-###cobalt.nativeBars.setActionEnabled(name,enabled)
-
-Disable or enable a specified action.
-
-* name (String) : The action name.
-* enabled (Boolean) : The new enabled value.
-
-Exemple :
-
-    cobalt.nativeBars.setActionEnabled("myAction", false);
-
-<!--
-    { type : "ui", control : "bars", data : { action : "setActionEnabled", name : name, enabled : enabled }}
--->
-
-
-###cobalt.nativeBars.setActionBadge(name,badge)
-
-Change the badge value of an action. A badge is a red number in the top-right corner of the icon. 
-
-* name (String) : The action name.
-* badge (String) : The new action badge. If badge value is empty string, the red badge is hidden.
-
-**warning** : You can only change a badge value on an action that previously had a badge value (at least `""`) at bar creation time (cobalt.conf or setBars).
-
-
-Exemple :
-
-    cobalt.nativeBars.setActionBadge('myAction', '100+');
-    
-<!--
-    { type : "ui", control : "bars", data : { action : "setActionBadge", name : name, badge : badge }}
--->
-
-###cobalt.nativeBars.setActionContent(name,content)
-
-
-Change one of the properties of an action. You can only change `androidIcon`, `iosIcon` `icon`, `color`, and `title`.
-
-* name (String) : The action name.
-* content (JSON) : An object of properties to set.
-
-Exemple :
-
-    cobalt.nativeBars.setActionContent('myAction',{
-        "icon": "fa fa-heart",
-        "color" : "#FF6600",
-        "title": "new action title"
-    }
-
-
-<!--
-    { type : "ui", control : "bars", data : { action : "setActionContent", name : name, content : content }}
--->
-
-###cobalt.nativeBars.setBars(barsObject)
-
-Set or reset the whole bars configuration. Be conscious that this method redraws the whole bars and may cause the top or bottom bars to blink when refreshed. If you just need to change a color or a text, use previous methods.
-
-Exemple :
-
-    cobalt.nativeBars.setBars({
-      "visible": {
-        "top" : true
-      },
-      "title": "page title",
-      "actions": [
-        {
-          "name": "love",
-          "icon" : "fa fa-heart",
-          "color" : "#FF69B4",
-          "iosPosition": "topRight",
-          "androidPosition": "top"
-        }
-      ]
-    });
-
-
-<!--
-    { type : "ui", control : "bars", data : { action : "setBars", bars : barsObject }}
--->
-
-
-
-##Catching bars events in JavaScript
-
-When an action is tapped, the web side is notified. Here is how to catch this event :
-
-### With cobalt.nativeBars.setEventListener(handler)
-
-exemple :
-
-    cobalt.nativeBars.setEventListener(function(itemName,event){
-        switch (itemName){
-            case "add":
-            //called when action with name "add" is pressed
-            break;
-        }
-    });
-    
-    
-The only event catched at the moment is `actionPressed` which occurs when the user is tapping an item.
-
-The Android UP button is a special case : You can catch it with a  `androidUp` case.
- 
-   
-<!--
-received data is :
-
-    { type : "ui", control : "bars", data : { action : "actionPressed", name : "myAction" }}
---> 
 
