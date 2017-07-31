@@ -31,9 +31,9 @@ Each view, named here "controller" is defined by a few keys :
 
 * _**android**_ (mandatory for Android apps): The name of the class to use. You can set the full package name like `com.example.myApp.myActivity` or use the `.` shortcut to start from your app package.
 
-* _**pullToRefresh**_ (optional): If set to true, a pullToRefresh is added to the webview. Default is false. Read more about pull to refresh [here](pulToRefresh)
+* _**pullToRefresh**_ (optional): If set to true, a pullToRefresh is added to the webview. Default is false. Read more about pull to refresh [here](pull-To-Refresh)
 
-* _**infiniteScroll**_ (optional) : If set to true, a pullToRefresh is added to the webview. Default is false. Read more about infinite scroll [here](infiniteScroll)
+* _**infiniteScroll**_ (optional) : If set to true, a pullToRefresh is added to the webview. Default is false. Read more about infinite scroll [here](infinite-Scroll)
 
 ## the default key
 
