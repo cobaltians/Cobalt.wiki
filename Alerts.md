@@ -62,7 +62,7 @@ Example
 
 ## When debugging
 
-When using the debugInBrowser boolean for debugging in the browser, the browser will show a prompt. Read more in the [Debuging in the browser page](Debugging-in-the-browser)
+When debugging in the browser, the browser will show a prompt. Read more in the [Debuging in the browser page](Debugging-in-the-browser)
 
 <!--
 ## Under the hood

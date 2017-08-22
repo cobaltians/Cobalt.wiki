@@ -76,7 +76,6 @@ See [cobalt.init](cobalt.init) for documentation, or copy/paste the code below
                     
                     cobalt.init({
                         debug : true
-                        //debugInBrowser : true
                         events : {
                             //add your own handlers here, if any
                             "pullToRefresh" : function(data,callback){

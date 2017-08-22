@@ -2,22 +2,10 @@ When you create an hybrid app, you probably won't test every line of code on a r
 
 Here is how to build a cobalt app in the browser and test your code.
 
-### Enable debugInBrowser
+### Open files in your browser or use a small local webserver
 
-The [cobalt.init](cobalt.init) function has a boolean to simplify most of the debugging job.
-
-If you launch your page without it, cobalt.js will think it is used in the device's browser. And try to call some inexisting Android class or do some redirect if you use the ios script.
-
-Add this magic in cobalt.init :
-
-    cobalt.init({
-        debug : true,
-        debugInBrowser : true,
-    });
-
-Everything you send to the native side will now be logged in the javascript console.
-
-**Don't forget to set back this boolean to false when testing on the device!** I have written this in bold but I'm sure you will ;)
+Cobalt pages can be loaded in directly in the browser except if they contain some ajax calls because of crossdomain issues.
+If your app uses Ajax, use a small server like wamp/mamp or event apache to serve your local files.
 
 ### Test an event handler
 
@@ -25,7 +13,6 @@ Let say you have set a nice event handler in your web page and you want to test 
 
     cobalt.init({
         debug : true,
-        debugInBrowser : true,
         events : {
             "sayHello" : function( data, callback ){
                 cobalt.log('native is saying hello and sent data=', data)
@@ -62,7 +49,8 @@ Or, easier, you can call the latest defined callback like this :
 
 ### Navigation
 
-Navigation is disabled in debugInBrowser mode. But if you press the 'ctrl' key of your keyboard while doing a cobalt.navigate command, we try to open or close the page in your browser. Give it a try, you may need to disable popup blocking to make it work.
+Navigation is disabled in the browser. You have to open the file in another browser tab to mimic the page push.
+But if you press the 'ctrl' key of your keyboard while doing a cobalt.navigate command, we try to open or close the page in your browser. Give it a try, you may need to disable popup blocking to make it work.
 
 ### Alerts
 
@@ -84,4 +72,4 @@ Reply with your choice index.
 
 ### For hard times, there is more
 
-There is also a **debugInDiv** boolean to track down more things. Read more about it in [cobalt.init](cobalt.init).
+There is a **debugInDiv** boolean to track down more things. It logs everything into a div appended to the body. we hope you won't need this.

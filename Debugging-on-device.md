@@ -14,7 +14,7 @@ This function take one or many parameters and log them in the native IDE console
 
 It is only executed if `cobalt.debug` has been set in `cobalt.init` function to avoid unneaded works for production builds. 
 
-If [debugInBrowser](Debugging-in-the-browser) boolean is on, this is forwarded to `console.log` so use this everywhere.
+If you [debug your app in your browser](Debugging-in-the-browser) this is forwarded to `console.log` so you can use this everywhere.
 
 A few examples :
 
