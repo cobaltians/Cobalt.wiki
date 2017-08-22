@@ -6,26 +6,43 @@ You can use this to change a setting, add a comment, display tutorials... Having
 
 ## Using webLayer on the Web side
 
-### _**cobalt.webLayer(action,page_or_data,fadeDuration)**_
+### cobalt.webLayer.show(page,fadeDuration)
 
-you can open and dismiss a webLayer with this function.
+this method create a weblayer and move it foreground, on top of the main webview.
 
-_**action**_ : "show" / "dismiss"
+- **page** (required) is the name of the html file to load in the webLayer. For example "myWebLayer.html"
 
-* if action="**show**" : create and show a webLayer on top of the current page.
-* if action="**dismiss**" : close the current webLayer (called from the webLayer page itself).
+- **fadeDuration** (optional) : set the fadeIn duration (in seconds) of the webLayer. default is 0.3. Set 0 to disable fadeIn.
 
-_**page_or_data**_ :
+Things to know :
 
-* if action="**show**" (required) :  page name of the html file to load in the webLayer. For example "myWebLayer.html"
-* if action="**dismiss**" (optional)  : a JSON object to send back to the html page behind the layer. For example : { value :"toto"}. The page behind will receive it in the "onWebLayerDismissed" event (see below).
-
-_**fadeDuration**_ (optional) : if action="**show**", set the fadeIn duration (in seconds) of the webLayer. default is 0.3. Set 0 to disable fadeIn.
-
-things to note :
 * you cannot open a webLayer in a webLayer.
 * you cannot open multiple webLayer, webLayer is replaced.
 * you cannot push/pop in a webLayer.
+
+
+### cobalt.webLayer.dismiss(data)
+
+this method destroy a weblayer.
+
+- **data** (optional)  : a JSON object to send back to the html page behind the layer. For example : { value :"toto"}. The page behind will receive it in the "onWebLayerDismissed" event (see below).
+
+This can be called from both main and weblayer webviews.
+
+### cobalt.webLayer.sendToBack()
+
+this method moves the current weblayer to the background, just behind the main webview.
+
+This can be called from both main and weblayer webviews.
+
+### cobalt.webLayer.bringToFront()
+
+this method moves the current weblayer to the forground, on top of the main webview.
+
+This can be called from both main and weblayer webviews.
+
+### Examples 
+
 
 Examples :
 
@@ -43,7 +60,9 @@ in the webLayer page itself :
     //close the current webLayer and send something to the page below
     cobalt.webLayer("dismiss", { some : "thing" });
 
-### be warned when a webLayer is closed
+### Events sent to the main webview
+
+#### onWebLayerDismissed
 
 An event "onWebLayerDismissed" is fired on the page that was below the webLayer when a webLayer is dismissed.
 This event receives two args :
@@ -64,7 +83,22 @@ Example :
         }
     });
 
-## Handle webLayer events on the native side
+
+#### onWebLayerLoading
+
+While the weblayer is loading
+
+
+#### onWebLayerLoaded
+
+Once the weblayer is loaded
+
+#### onWebLayerLoadFailed
+
+If loading the weblayer failed
+
+
+## Handle webLayer cobalt events on the native side
 
 webLayers events are not sent to the parent page. They are catched in another fragment/controller. You should create your own and inherit from cobalt to catch them.
 
@@ -140,3 +174,7 @@ These are the messages sent to native to show / dismiss a Web layer.
         action: "dismiss"
     }
 -->
+
+## What about nativeBars ?
+
+nativeBars are shared between the main webview and the weblayer webview. Both can set and change it, but touch events on buttons will always be sent to the main webview.
