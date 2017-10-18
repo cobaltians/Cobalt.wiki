@@ -11,6 +11,9 @@ Tested and approved plugins.
 | Action Picker | Make the user choose between actions | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-ActionPicker) |
 | Network Status | Detect network connectivity | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-NetworkStatus) |
 | Battery Status | Get battery level and charging state | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-BatteryStatus) |
+| Firebase Analytics | Use native firebase analytics from the web | iOS / Android | [Cobaltians-Plugins](https://github.com/Cobaltians-Plugins/Plugins-FirebaseAnalytics) |
+
+
 <!--
 # Experimental plugins
 
