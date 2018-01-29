@@ -33,7 +33,7 @@ This sample can be used as a starting block for an app with a side menu on the l
 | SideMenu | none | [Samples-SideMenu-iOS](https://github.com/Cobaltians-Samples/Samples-SideMenu-iOS.git) | [Samples-SideMenu-Android](https://github.com/Cobaltians-Samples/Samples-SideMenu-Android.git) |[Samples-SideMenu-Web](https://github.com/Cobaltians-Samples/Samples-SideMenu-Web.git) |
 
 
-#How to try them ?
+# How to try them ?
 
 Use [Git](https://git-scm.com/) to try a sample from its **Android** or **iOS** repository url from the tables above (the Web folder is just if you wan to see the common web content) :
 
