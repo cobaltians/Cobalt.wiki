@@ -80,7 +80,7 @@ In this exemple, the default controller will have a top bar with a font-awesome 
 | backgroundColor  | String | App default | The hex color code of the background color of both bars. |
 | color  | String | App default | The hex color code of the text of titles and font icons. |
 | title  | String | `""` (empty string) | The title of the current page. Appears in the top bar |
-| androidIcon  | String | App default | The icon to show on the left of the bar. If a androidNavigationIncon is defined, the icon is shown just at the right of it. It can be something like `"icon"`, `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
+| androidIcon  | String | App default | The icon to show on the left of the bar. If a androidNavigationIcon is defined, the icon is shown just at the right of it. It can be something like `"icon"`, `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
 | androidNavigationIcon  | JSON | { enabled : true, icon : *appDefault* } | The icon of the UP carret to show on the left of the bar. `icon` can be something like `"icon"`, `"com.example.app:icon"` or `"fa fa-heart"` with custom font icons (see below).  |
 | actions  | Array | `undefined` | An array of action icons and text as described in the table below. |
 
