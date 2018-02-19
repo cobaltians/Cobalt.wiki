@@ -74,7 +74,7 @@ Example :
     cobalt.init({
         debug: true,
         events : {
-            "onWebLayerDismissed" : function( data, callback ){
+            "onWebLayerDismissed" : function( data ){
                 cobalt.toast( 'webLayer' + data.page + 'closed' );
                 if ( data.data ){
                     cobalt.toast( 'webLayer result is ' + JSON.stringify( data.data ) );
