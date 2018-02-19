@@ -74,10 +74,10 @@ Example :
     cobalt.init({
         debug: true,
         events : {
-            "onWebLayerDismissed" : function( data ){
-                cobalt.toast( 'webLayer' + data.page + 'closed' );
-                if ( data.data ){
-                    cobalt.toast( 'webLayer result is ' + JSON.stringify( data.data ) );
+            "onWebLayerDismissed" : function( weblayer ){
+                cobalt.toast( 'webLayer' + weblayer.page + 'closed' );
+                if ( weblayer.data ){
+                    cobalt.toast( 'webLayer result is ' + JSON.stringify( weblayer.data ) );
                 }
             }
         }
