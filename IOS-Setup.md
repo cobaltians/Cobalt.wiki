@@ -34,27 +34,13 @@ Then expand the **Copy Bunble Resources** section and drag-and-drop the **Cobalt
 
 ![Image](pictures/iOS-Import-04.png)
 
-Finally, in order to enable Cobalt to send [Application Lifecycle events](Cobalt-Web-Lifecycle-Events#application-state-events) to the Web, you need to complete the following methods with these instructions:
+Finally, in order to enable Cobalt to send [Application Lifecycle events](Cobalt-Web-Lifecycle-Events#application-state-events) to the Web, you need add this in in AppDelegate : 
 
-    - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
-        // Override point for customization after application launch.
-        [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppStarted object:nil];
+```
+#import "Cobalt/CobaltViewController.h"
+```
 
-        return YES;
-    }
-    
-    - (void)applicationDidEnterBackground:(UIApplication *)application {
-        // Use this method to release shared resources, save user data, invalidate timers, and store enough application state information to restore your application to its current state in case it is terminated later.
-        // If your application supports background execution, this method is called instead of applicationWillTerminate: when the user quits.
-        [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppBackgroundNotification object:nil];
-    }
-    
-    - (void)applicationWillEnterForeground:(UIApplication *)application {
-        // Called as part of the transition from the background to the inactive state; here you can undo many of the changes made on entering the background.
-         [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppForegroundNotification object:nil];
-    }
-
-Finally, in order to enable Cobalt to send [Application Lifecycle events](Cobalt-Web-Lifecycle-Events#application-state-events) to the Web, you need to complete the following methods with these instructions:
+... and to complete the following methods with these instructions:
 
     - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
         // Override point for customization after application launch.
@@ -107,7 +93,7 @@ In your controller header file, import "CobaltViewController.h" and make the Vie
 Then you need to implement methods required by the CobaltDelegate protocol in the ViewController: 
 
 ```
-#import "ViewController.h"
+#import "Cobalt/ViewController.h"
 
 @implementation ViewController
 
@@ -134,8 +120,8 @@ Then you need to implement methods required by the CobaltDelegate protocol in th
 Finally, you have to declare your web folder location and load your ViewController from the AppDelegate:
 
 ```
-#import "Cobalt.h"
-#import "CobaltViewController.h"
+#import "Cobalt/Cobalt.h"
+#import "Cobalt/CobaltViewController.h"
 
 @implementation AppDelegate
 
