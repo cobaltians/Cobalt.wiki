@@ -56,6 +56,7 @@ You can also configure bars in the cobalt.conf file. Here is the same exemple :
                     "actions": [
                         {
                             "name": "love",
+                            "title": "Coeur",
                             "icon" : "fa fa-heart",
                             "color" : "#FF69B4",
                             "iosPosition": "topRight",
