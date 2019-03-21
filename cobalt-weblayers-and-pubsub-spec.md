@@ -32,8 +32,8 @@ cobalt.subscribe('channel', listener)
 Pour subscribe les deux webview, il faut faire un :
 
 ```
-cobalt.subscribe('channel', listener)
-cobalt.subscribeWeblayer('channel', listener)
+myCobaltController.subscribe('channel', listener)
+myCobaltController.subscribeWeblayer('channel', listener)
 ````
 
 Dans tous les cas le listener reçoit en params
@@ -55,15 +55,21 @@ Dans tous les cas le listener reçoit en params
 cobalt.init({ viewId: 'maVuePrincipale' })
 ```
 
--> permetre de définir un id pour cette webview.
+-> permet de définir un id pour cette webview.
 
 ## Côté natif
 
 avoir en + (ou à la place de subscribeWeblayer)
 
 ```
-cobalt.subscribe('channel', "webId", listener)
+myCobaltController.subscribe('channel', "webId", listener)
 ```
 
 -> permet d'enregister un listener natif uniquement sur ce webId.
 
+# COTE Android
+
+On fait comme pour iOS ?
+On ajoute des methodes this.subscribe sur le fragment uniquement ?
+On ajoute des methodes this.subscribe sur l'activity aussi et on mimic iOS ?
+On ajoute pas de methode this.subscribe et on utilise cobalt.subscribe et on peut appeler ça de n'importe quelle classe ?
