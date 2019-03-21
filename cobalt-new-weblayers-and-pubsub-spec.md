@@ -63,7 +63,7 @@ A la réception d'un subscribe web, on enregistre cette webview uniquement aux e
 Si par contre c'est le natif qui fait un subscribe : 
 
 ```
-[Cobalt subscribeToChannel @"channel" withBlock ^ void (JSON dict) {
+[Cobalt subscribeToChannel @"channel" withBlock ^(NSDictionary * data) {
     Cobalt.log(@"Recevied dict", dict)
 }]
 ```
