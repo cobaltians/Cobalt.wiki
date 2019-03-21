@@ -69,7 +69,6 @@ myCobaltController.subscribe('channel', "webId", listener)
 
 # COTE Android
 
-On fait comme pour iOS ?
-On ajoute des methodes this.subscribe sur le fragment uniquement ?
-On ajoute des methodes this.subscribe sur l'activity aussi et on mimic iOS ?
-On ajoute pas de methode this.subscribe et on utilise cobalt.subscribe et on peut appeler ça de n'importe quelle classe ?
+- On ajoute des methodes this.subscribe sur le fragment uniquement ?
+- On ajoute des methodes this.subscribe sur l'activity aussi et on mimic iOS ?
+- On ajoute pas de methode this.subscribe et on utilise cobalt.subscribe et on peut appeler ça de n'importe quelle classe ?
