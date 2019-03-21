@@ -65,7 +65,7 @@ avoir en + (ou à la place de subscribeWeblayer)
 myCobaltController.subscribe('channel', "webId", listener)
 ```
 
--> permet d'enregister un listener natif uniquement sur ce webId.
+-> permet d'enregister un listener natif uniquement sur ce webId du controller courant.
 
 # COTE Android
 
