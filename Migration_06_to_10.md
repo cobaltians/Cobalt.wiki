@@ -8,10 +8,9 @@ Bye bye events, callbacks, onUnhandledEvent etc.
 
 ## On web side 
 
-### Sending event and handling callbacks
+### cobalt.sendEvent removed
 
-
-#### Sending simple event 
+You must use `cobalt.publish` instead.
 
 Before
 
@@ -21,28 +20,11 @@ After
 
     cobalt.publish('channelName', { hip:1, hop:2 })
 
-*warning : all subscribers will receive it.*
+*warning : behavior is not the same : all webviews or native controllers that subscribed to this channel will receive your message.*
 
-#### Sending event with callback
+### cobalt.addEventListener removed
 
-Before
-
-    cobalt.sendEvent('eventName', { hip:1, hop:2 }, function(result){
-      console.log('result is', result)
-    })
-
-After
-
-    cobalt.subscribe('myResultChannel#42', function(result){
-      console.log('result is', result)
-    });
-    cobalt.publish('channelName', { hip:1, hop:2, replyTo:'myResultChannel#42' })
-
-*warning : if you don't want side effects, be sure that replyTo channel name is unique.*
-
-### Receiving events
-
-#### Receiving simple event 
+You must use `cobalt.subscribe` here.
 
 Before
 
@@ -57,102 +39,55 @@ After
       console.log('data is', data)
     })
 
-*warning : you will receive all messages sent to this channel.*
+*warning : behavior is not the same : you will receive all messages sent to this channel including messages from other webviews or native controllers that published to it.*
 
-#### Receiving event with callback
+### cobalt.init : defining events removed
 
-Before
+You can't define event handler in cobalt.init anymore.
 
-    cobalt.addEventListener('eventName', function(data, callback){
-      console.log('data is', data)
-	  cobalt.sendCallback(callback, { result: 42 })
-    })
+You must use `cobalt.subscribe` now as described in the previous paragraph.
 
-
-After
-
-    cobalt.subscribe('channelName', function(data){
-      console.log('data is', data)
-      cobalt.publish(data.replyTo, { result: 42 })
-    })
-    
-*warning : native side will have to give a replyTo channel name.*
-
-#### Receiving simple events in cobalt.init
-
-Before
+Before : 
 
     cobalt.init({
         events: {
-           "eventName": function(data, callback) {
-               console.log('data is', data)
-           }
+            "eventName" : function(data){
+              console.log('received data', data)
+            }
         }
     })
-
-
-After
+    
+After : 
 
     cobalt.init();
     cobalt.subscribe('channelName', function(data){
       console.log('data is', data)
     })
 
-#### Receiving events with callback in cobalt.init
+*warning : behavior is not the same : you will receive all messages sent to this channel including messages from other webviews or native controllers that published to it.*
 
-Before
-
-    cobalt.init({
-        events: {
-           "eventName": function(data, callback) {
-               console.log('data is', data)
-               cobalt.sendCallback(callback, { result : 42})
-           }
-        }
-    })
-
-
-After
-
-    cobalt.init();
-    cobalt.subscribe('channelName', function(data){
-      console.log('data is', data)
-      cobalt.publish(data.replyTo, { result: 42 })
-    })
-    
-*warning : native side will have to give a replyTo channel name.*
-
-### Receiving page lifecycle events
+### Lifecycle events prefixed and sent to pubsub
 
 All [lifecycle events](Cobalt-Web-Lifecycle-Events) are now virtually sent to `lifecycle:eventName` channels
 
 Before
 
-    cobalt.init({
-        events: {
-           "onPageShown": function(data) {
-               console.log('page is shown')
-           },
-           "onAppStarted": function(data) {
-               console.log('app just started')
-           },
-           "onAppBackground": function(data) {
-               console.log('app is moved to background')
-           }
-           "onAppForeground": function(data) {
-               console.log('page is back at front')
-           }
-        }
-    })
-    // or 
-    cobalt.addEventListener("onBackButtonPressed", function(data, callback){
-        cobalt.log('you pressed back button');
-        cobalt.sendCallback(callback,{value : true});
+    cobalt.addEventListener("onPageShown", function(data) {
+        console.log('page is shown')
     });
+    cobalt.addEventListener("onAppStarted", function(data) {
+        console.log('app just started')
+    });
+    cobalt.addEventListener("onAppBackground", function(data) {
+        console.log('app is moved to background')
+    });
+    cobalt.addEventListener(onAppForeground", function(data) {
+        console.log('page is back at front')
+    });
+
 
 After
 
-    cobalt.init();
     cobalt.subscribe('lifecycle:onPageShown', function (data){
         console.log('page is shown')
     });
@@ -165,9 +100,50 @@ After
     cobalt.subscribe('lifecycle:onAppForeground', function (data){
         console.log('page is back at front')
     });
+
+
+*Note that you can't subscribe to lifecycle events of other pages here.*
+
+
+### cobalt.sendCallback removed
+
+You must use `cobalt.publish` here again. This mean that the native side may give you a channel string somewhere, that you may use to reply. 
+
+Before
+
+    cobalt.addEventListener('eventName', function(data, callback){
+        console.log('data is', data)
+        cobalt.sendCallback(callback, { result: 42 })
+    })
+
+
+After
+
+    cobalt.subscribe('channelName', function(data){
+      console.log('data is', data)
+      cobalt.publish(data.replyTo, { result: 42 })
+    })
+
+*In this example, you decided that native side sends a channel id in a `replyTo` key of the message. `replyTo` is here just an example, it could have been `callbackChannel` or even any string you wanted.*
+
+
+### onBackButtonPressed updated
+
+Event `onBackButtonPressed` is now part of the lifecycle events and should be catched in the `lifecycle:onBackButtonPressed` channel.
+
+Use `return true` or `return false` to allow or disallow the app to go back. If you don't return anything or if you don't catch the lifecycle message, the app is allowed to go back.
+
+Before
+
+    cobalt.addEventListener("onBackButtonPressed", function(data, callback){
+        cobalt.log('you pressed back button');
+        cobalt.sendCallback(callback,{value : true});
+    });
+    
+After
+
     cobalt.subscribe('lifecycle:onBackButtonPressed', function (data){
         cobalt.log('you pressed back button');
-        cobalt.publish(data.callback, {value : true});
+        return true; //or false to disallow this back button use
     });
 
-*Note that these events are just received for your page. This means for example that you can't listen to every "onPageShown" of the app.*
