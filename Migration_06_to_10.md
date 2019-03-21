@@ -170,3 +170,4 @@ After
         cobalt.publish(data.callback, {value : true});
     });
 
+*Note that these events are just received for your page. This means for example that you can't listen to every "onPageShown" of the app.*
