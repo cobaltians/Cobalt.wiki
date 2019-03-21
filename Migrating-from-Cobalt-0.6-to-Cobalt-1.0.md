@@ -1,6 +1,4 @@
 
-# Migrating From 0.6 to 1.0
-
 We removed cobalt events. Now, we use a publish/subscribe pattern for all exchanges between web and native.
 
 Bye bye events, callbacks, onUnhandledEvent etc.
