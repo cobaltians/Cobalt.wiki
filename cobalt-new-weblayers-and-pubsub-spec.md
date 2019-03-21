@@ -1,8 +1,4 @@
 
-
-PB IOS subscribe et weblayers
-
-
 # COTE WEB
 
 ```
@@ -16,7 +12,6 @@ cobalt.subscribe('channel', listener)
 cobalt.publish('channel', data)
 ```
 
-
 # COTE IOS
 
 A la réception d'un subscribe web, on enregistre cette webview uniquement aux events du channel.
@@ -24,10 +19,10 @@ A la réception d'un subscribe web, on enregistre cette webview uniquement aux e
 Si par contre c'est le natif qui fait un subscribe : 
 
 ```
-myCobaltController.subscribe('channel', listener)
+[Cobalt subscribeToChannel @"channel" withBlock ^ void (JSON dict) {
+    Cobalt.log(@"Recevied dict", dict)
+}]
 ```
-
-=> enregistre ce listener.
 
 
 # COTE Android
