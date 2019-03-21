@@ -29,16 +29,6 @@ myCobaltController.subscribe('channel', listener)
 
 => enregistre ce listener.
 
-Dans tous les cas le listener reçoit en params
-
-- data : `{ les données envoyée dans le publish }`
-- extra : 
-
-```
-{
-    webviewType : "main"/"weblayer" (de la vue qui reçoit)
-}
-```
 
 # COTE Android
 
