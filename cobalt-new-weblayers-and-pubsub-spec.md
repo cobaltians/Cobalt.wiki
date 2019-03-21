@@ -9,7 +9,7 @@ PB IOS subscribe et weblayers
 cobalt.init();
 ```
 
--> génère aléatoirement un viewId qui sera envoyé au natif dans l'event cobaltIsReady
+-> génère aléatoirement un viewId qui sera envoyé au natif dans l'event cobaltIsReady. cet id servira au natif.
 
 ```
 cobalt.subscribe('channel', listener)
