@@ -27,8 +27,20 @@ Si par contre c'est le natif qui fait un subscribe :
 
 # COTE Android
 
-- On ajoute des methodes `this.subscribe` sur le fragment uniquement ?
-- On ajoute des methodes `this.subscribe` sur l'activity aussi ?
+```
+Int subscribeReference = Cobalt.Subscribe("channel", new Cobalt.PubSubReceiver() {
+    @Override
+    public void onMessage(JSONObject data) {
+        Log.d("Received message", data)
+    }
+};
+```
+
+```
+Cobalt.unsubscribe(subscribeReference);
+Cobalt.unsubscribe(channel, receiver);
+```
+
 
 # Autre questions
 
