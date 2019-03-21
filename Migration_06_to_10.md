@@ -31,7 +31,6 @@ Before
       console.log('result is', result)
     })
 
-
 After
 
     cobalt.subscribe('myResultChannel#42', function(result){
@@ -40,7 +39,6 @@ After
     cobalt.publish('channelName', { hip:1, hop:2, replyTo:'myResultChannel#42' })
 
 *warning : if you don't want side effects, be sure that replyTo channel name is unique.*
-
 
 ### Receiving events
 
