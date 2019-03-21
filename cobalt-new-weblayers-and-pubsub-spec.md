@@ -24,7 +24,7 @@ A la réception d'un subscribe web, on enregistre cette webview uniquement aux e
 Si par contre c'est le natif qui fait un subscribe, par défaut on ne subscribe QUE la vue principale : 
 
 ```
-cobalt.subscribe('channel', listener)
+myCobaltController.subscribe('channel', listener)
 ```
 
 => enregistre ce listener uniquement sur la webview principale.
