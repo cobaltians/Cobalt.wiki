@@ -72,3 +72,8 @@ myCobaltController.subscribe('channel', "webId", listener)
 - On ajoute des methodes `this.subscribe` sur le fragment uniquement ?
 - On ajoute des methodes `this.subscribe` sur l'activity aussi et on mimic iOS (subscribe et subscribeWeblayer) ?
 - On ajoute pas de methode `this.subscribe` et on utilise `cobalt.subscribe` et on peut appeler ça de n'importe quelle classe ?
+
+
+# Autre questions
+
+sous iOS, serait-ce possible d'imaginer des Coablt.subscribe à la place de myCobaltController.subscribe ??
