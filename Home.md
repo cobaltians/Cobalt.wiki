@@ -40,7 +40,6 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 * [Custom alerts](alerts)
 * [Toasts](toasts)
 * [Web Layers](webLayers)
-* [DatePicker](datePicker)
 * [OpenExternalUrl](openExternalUrl)
 * [PlatformInfos](platformInfos)
 

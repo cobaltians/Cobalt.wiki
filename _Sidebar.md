@@ -36,7 +36,6 @@
 * [Custom alerts](alerts)
 * [Toasts](toasts)
 * [Web Layers](webLayers)
-* [DatePicker](datePicker)
 * [OpenExternalUrl](openExternalUrl)
 * [PlatformInfos](platformInfos)
 
