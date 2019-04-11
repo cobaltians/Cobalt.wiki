@@ -9,6 +9,26 @@ Import the Cobalt module into your project:
 * Browse to the Cobalt directory and then to the Android sources folder `<cobalt>/sources/Android/cobalt/` and click **Choose**,
 * Click **Finish** to import the module.
 
+## Adding global variable for Cobalt
+
+In your project `build.graddle` file, add `project.ext` as shown below : 
+
+```
+allprojects {
+    repositories {
+        ...
+    }
+
+    project.ext {
+        buildToolsVersion="28.0.1"
+        minSdkVersion=19 //Android 4.4.0
+        targetSdkVersion=28
+        compileSdkVersion=28
+    }
+}
+
+```
+
 ## Adding the Web resources folder
 
 This folder contains the Web side of your app: Web pages, styles, javascript libraries and so on. 
