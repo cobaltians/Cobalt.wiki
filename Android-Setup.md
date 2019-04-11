@@ -9,7 +9,7 @@ Import the Cobalt module into your project:
 * Browse to the Cobalt directory and then to the Android sources folder `<cobalt>/sources/Android/cobalt/` and click **Choose**,
 * Click **Finish** to import the module.
 
-## Adding global variable for Cobalt
+## Adding global variable for Cobalt and its plugins
 
 In your project `build.graddle` file, add `project.ext` as shown below : 
 
