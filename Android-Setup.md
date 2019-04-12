@@ -21,6 +21,8 @@ allprojects {
 
     project.ext {
         buildToolsVersion="28.0.1"
+        androidSupportAppCompatVersion="28.0.0"
+        androidSupportDesignVersion="28.0.0"
         minSdkVersion=19 //Android 4.4.0
         targetSdkVersion=28
         compileSdkVersion=28
