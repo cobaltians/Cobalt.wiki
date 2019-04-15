@@ -4,16 +4,6 @@ This page describes how to add Cobalt to an existing iOS Project with XCode.
 
 ## Adding Cobalt...
 
-### ... with binaries
-
-Once you created your project with Xcode (if you are not familiar with it, follow the steps in the **Create a New Project** section at [Apple documentation](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/RoadMapiOS/FirstTutorial.html)), and cloned the [Cobalt-iOS-Framework](https://github.com/cobaltians/Cobalt-iOS-Framework) repository, drag-and-drop the **Cobalt.framework** & **Cobalt.bundle** files into your project navigator. 
-
-**Note:** do not forget to tick **Copy items if needed** & **Create groups** options like below.
-
-![Image](pictures/iOS-Framework-Import.png)
-
-### ... with the project
-
 Once you created your project with Xcode (if you are not familiar with it, follow the steps in the **Create a New Project** section at [Apple documentation](https://developer.apple.com/library/ios/referencelibrary/GettingStarted/RoadMapiOS/FirstTutorial.html)), and cloned the [Cobalt-iOS](https://github.com/cobaltians/Cobalt-iOS) repository, drag-and-drop the **Cobalt.xcodeproj** into the project navigator.
 
 Then, select the project file in the navigator and in the central pane, choose the application target, click on the **Build Phases** tab, expand the **Target dependencies** section and click the **+** button.
