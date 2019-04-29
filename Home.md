@@ -1,15 +1,13 @@
 Welcome to the cobalt documentation !
 
-First, please, read this little intro of Cobalt Framework to understand the basic principles :
-
 * [Introduction to Cobalt](Cobalt-intro)
+
 
 ### Get Started
 
 * [Prerequisites](../)
 * [Organize your web code](Web-Setup)
-* [Develop and debug in the browser](Debugging-in-the-browser)
-* [Debugging on device](Debugging-on-device)
+* [Debugging](Debugging)
 * [Check out the samples](Samples-list)
 
 ### Cobalt Navigation Guide

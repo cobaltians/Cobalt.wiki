@@ -4,8 +4,7 @@
 
 * [Prerequisites](../)
 * [Organize your web code](Web-Setup)
-* [Develop and debug in the browser](Debugging-in-the-browser)
-* [Debugging on device](Debugging-on-device)
+* [Debugging](Debugging)
 * [Check out the samples](Samples-list)
 
 ### Cobalt Navigation Guide
