@@ -57,7 +57,6 @@ Welcome to the cobalt documentation !
 ### Cobalt Plugins Guide
 
 * [Introduction to Cobalt plugins](Plugins)
-* [Plugins list](Plugins-list)
 * [Using plugins](Plugins-usage)
 * [Creating plugins](Plugins-creation)
 
