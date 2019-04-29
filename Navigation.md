@@ -12,11 +12,11 @@ All navigation commands are in the cobalt.navigate scope :
 * [cobalt.navigate.modal](Navigation_Modals) and [cobalt.navigate.dismiss](Navigation_Modals), for an alternative navigation
 * [cobalt.navigate.replace](Navigation_Replace), to replace the current page with another
 
-## cobalt.conf
+## cobalt.json
 
-All of theses commands rely on the existence of a cobalt.conf file in the www folder, wich tells what native controller correspond to the named pages.
+All of theses commands rely on the existence of a cobalt.json file in the www folder, wich tells what native controller correspond to the named pages.
 
-See [cobalt.conf](cobalt.conf) documentation
+See [cobalt.json](cobalt.json) documentation
 
 <!--
 ## Under the hood

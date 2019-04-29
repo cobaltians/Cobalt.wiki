@@ -33,7 +33,7 @@ As you can see, in a Cordova application, all views are shown into a unique WebV
 
 Each view can be customized with native components or options. 
 
-For this, you will have to name your views into the [cobalt.conf](cobalt.conf) file, at the root of your www folder. 
+For this, you will have to name your views into the [cobalt.json](cobalt.json) file, at the root of your www folder. 
 
 In this file you will be able to define the native controller you use for each view and options that are attached to it.
 

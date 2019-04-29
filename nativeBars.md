@@ -37,9 +37,9 @@ Quick exemple :
 In this exemple, the next page will have a top bar with a font-awesome heart icon on the right.
 
 
-## Setting bars in cobalt.conf
+## Setting bars in cobalt.json
 
-You can also configure bars in the cobalt.conf file. Here is the same exemple :
+You can also configure bars in the cobalt.json file. Here is the same exemple :
 
     {
         "controllers": {
@@ -205,7 +205,7 @@ Change the badge value of an action. A badge is a red number in the top-right co
 * name (String) : The action name.
 * badge (String) : The new action badge. If badge value is empty string, the red badge is hidden.
 
-**warning** : You can only change a badge value on an action that previously had a badge value (at least `""`) at bar creation time (cobalt.conf or setBars).
+**warning** : You can only change a badge value on an action that previously had a badge value (at least `""`) at bar creation time (cobalt.json or setBars).
 
 
 Exemple :
@@ -304,7 +304,7 @@ cobalt.nativeBars.handler('create'); // to simulate a click on the item named "c
 
 ## Custom fonts
 
-You can use icon fonts in your native bars with the `icon` property of an action. For this, you must define in cobalt.conf the fonts that your app may use as icons.
+You can use icon fonts in your native bars with the `icon` property of an action. For this, you must define in cobalt.json the fonts that your app may use as icons.
 
 In the example below, we define FontAwesome as a custom font. The `fa` key will be used to match the icon to the corresponding font. `fa fa-heart` will try to display the `fa-heart` glyph of the font `fa`.
 

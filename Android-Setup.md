@@ -27,7 +27,7 @@ Jump to the [Web Setup](Web-Setup) page and come back later ;-).
 
 ## Loading your first HTML page
 
-Welcome back! Now that you have configured Cobalt and added your Web resources, you have to create all your Activity classes referenced in the [cobalt.conf](cobalt.conf) file.
+Welcome back! Now that you have configured Cobalt and added your Web resources, you have to create all your Activity classes referenced in the [cobalt.json](cobalt.json) file.
 
 For each activity meant to be hybrid:
 * Inherit it from `CobaltActivity`, 

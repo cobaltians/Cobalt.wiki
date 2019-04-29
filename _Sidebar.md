@@ -14,7 +14,7 @@
   * [Pop-To](Navigation_Pop#popTo)
   * [Modal](Navigation_Modals) and [Dismiss](Navigation_Modals)
   * [Replace](Navigation_Replace)
-* [The cobalt.conf file](cobalt.conf)
+* [The cobalt.json file](cobalt.json)
 * [native navigation bars](nativeBars)
 * [Handling the Android back button](backEvent)
 

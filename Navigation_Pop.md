@@ -12,7 +12,7 @@ With _**cobalt.navigate.pop(options)**_, the current view is closed and Cobalt c
 
 * _**page**_ (optionnal) is the html page on which you want to go back. Cobalt will go backward and stop on the first matching couple of `page` and `controller` it found.
 
-* _**controller**_ (optionnal) is the name of the view on which you want to go back. This view should be defined in the [cobalt.conf](cobalt.conf) file. Default to any Cobalt controller.
+* _**controller**_ (optionnal) is the name of the view on which you want to go back. This view should be defined in the [cobalt.json](cobalt.json) file. Default to any Cobalt controller.
 
 
 
@@ -26,4 +26,4 @@ With _**cobalt.navigate.pop(options)**_, the current view is closed and Cobalt c
     cobalt.navigate.pop({ data: { foo: 'bar'}}); 
     
     //pop to the previous index page with controller myController
-    cobalt.navigate.popTo({ page : "index.html", controller:"myController" });
+    cobalt.navigate.popTo({ page : "index.html", controller:"myController" });
