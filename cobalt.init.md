@@ -8,20 +8,8 @@ See the [web setup](Web-Setup) page for where to call it.
 
 **options** is an optional key/value javascript object where every key is optional. That's why it is called "options". great.
 
+
 Here is what you can add into **options** :
 
-_**debug**_ : Boolean that allows [debugging on device](Debugging-on-device). `cobalt.log` should be used as a replacement to `console.log` in your habits. Default is false.
-
-_**events**_ : A key/value javascript object to set a first set of handlers to catch events from the native side. See the [receiving events](Receiving-events) page for more details.
-
-Example :
-
-    cobalt.init({
-        debug : true,        
-        events : {
-           "hello" : function(data,callback){
-                cobalt.log('native said hello!');
-           }
-        }
-    });
+- _**debug**_ : Boolean used to disable logs for production. See [Debugging section](Debugging) for more. Default is true.
 

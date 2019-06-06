@@ -13,15 +13,15 @@
 
 ## status bar color
 
-On android status bar color is black by default. It will automatically be **darker** than the color you specified in [native bars](nativeBars) or as `backgroundColor` in [cobalt.conf](cobalt.conf). You can still change this color manually in your native app android styles by setting the `[COMPLETE THIS]` style.
+On android status bar color is black by default. It will automatically be **darker** than the color you specified in [native bars](nativeBars) or as `backgroundColor` in [cobalt.json](cobalt.json). You can still change this color manually in your native app android styles by setting the `[COMPLETE THIS]` style.
 
-On iOS status bar color is white by default. Its background color will be **the same** than the color you specified in [native bars](nativeBars) or as `backgroundColor` in [cobalt.conf](cobalt.conf). 
+On iOS status bar color is white by default. Its background color will be **the same** than the color you specified in [native bars](nativeBars) or as `backgroundColor` in [cobalt.json](cobalt.json). 
 
 
 
-## Setting status bar in cobalt.conf
+## Setting status bar in cobalt.json
 
-You can set the status bar visibility straight from the [cobalt.conf](cobalt.conf)
+You can set the status bar visibility straight from the [cobalt.json](cobalt.json)
 
 Quick exemple :
 

@@ -4,8 +4,7 @@
 
 * [Prerequisites](../)
 * [Organize your web code](Web-Setup)
-* [Develop and debug in the browser](Debugging-in-the-browser)
-* [Debugging on device](Debugging-on-device)
+* [Debugging](Debugging)
 * [Check out the samples](Samples-list)
 
 ### Cobalt Navigation Guide
@@ -15,7 +14,7 @@
   * [Pop-To](Navigation_Pop#popTo)
   * [Modal](Navigation_Modals) and [Dismiss](Navigation_Modals)
   * [Replace](Navigation_Replace)
-* [The cobalt.conf file](cobalt.conf)
+* [The cobalt.json file](cobalt.json)
 * [native navigation bars](nativeBars)
 * [Handling the Android back button](backEvent)
 
@@ -36,7 +35,6 @@
 * [Custom alerts](alerts)
 * [Toasts](toasts)
 * [Web Layers](webLayers)
-* [DatePicker](datePicker)
 * [OpenExternalUrl](openExternalUrl)
 * [PlatformInfos](platformInfos)
 
@@ -56,7 +54,6 @@
 ### Cobalt Plugins Guide
 
 * [Introduction to Cobalt plugins](Plugins)
-* [Plugins list](Plugins-list)
 * [Using plugins](Plugins-usage)
 * [Creating plugins](Plugins-creation)
 

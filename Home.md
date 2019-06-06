@@ -1,15 +1,13 @@
 Welcome to the cobalt documentation !
 
-First, please, read this little intro of Cobalt Framework to understand the basic principles :
-
 * [Introduction to Cobalt](Cobalt-intro)
+
 
 ### Get Started
 
 * [Prerequisites](../)
 * [Organize your web code](Web-Setup)
-* [Develop and debug in the browser](Debugging-in-the-browser)
-* [Debugging on device](Debugging-on-device)
+* [Debugging](Debugging)
 * [Check out the samples](Samples-list)
 
 ### Cobalt Navigation Guide
@@ -19,7 +17,7 @@ First, please, read this little intro of Cobalt Framework to understand the basi
   * [Pop-To](Navigation_Pop#popTo)
   * [Modal](Navigation_Modals) and [Dismiss](Navigation_Modals)
   * [Replace](Navigation_Replace)
-* [The cobalt.conf file](cobalt.conf)
+* [The cobalt.json file](cobalt.json)
 * [native navigation bars](nativeBars)
 * [Handling the Android back button](backEvent)
 
@@ -40,7 +38,6 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 * [Custom alerts](alerts)
 * [Toasts](toasts)
 * [Web Layers](webLayers)
-* [DatePicker](datePicker)
 * [OpenExternalUrl](openExternalUrl)
 * [PlatformInfos](platformInfos)
 
@@ -60,7 +57,6 @@ First, please, read this little intro of Cobalt Framework to understand the basi
 ### Cobalt Plugins Guide
 
 * [Introduction to Cobalt plugins](Plugins)
-* [Plugins list](Plugins-list)
 * [Using plugins](Plugins-usage)
 * [Creating plugins](Plugins-creation)
 

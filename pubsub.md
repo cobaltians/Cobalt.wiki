@@ -1,3 +1,8 @@
+Cobalt PubSub system allows you to exchange messages between web views or between web and native following the [Publish/Subscribe pattern](https://en.wikipedia.org/wiki/Publish%E2%80%93subscribe_pattern).
+
+You can send messages to channels and subscribe to them whenever you are on native or web side. 
+
+
 # Web side
 
 ## cobalt.publish
@@ -6,8 +11,8 @@ Publish a given message in the specified channel.
 
 **cobalt.publish(channel, message)**
 
-* `channel`: (string) The name of the channel in which you want to send your message.
-* `message`: (JSON object) The message that will be sent in the channel.
+* `channel`: (string, mandatory) The name of the channel in which you want to send your message.
+* `message`: (JSON object, optional) The message that will be sent to the channel.
 
 **Example:**
 

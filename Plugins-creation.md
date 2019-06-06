@@ -12,19 +12,19 @@ Here is what a javascript Cobalt plugin looks like :
     (function(cobalt){
         var plugin={
             name:"myPlugin",
+            classe: {
+                android : "com.example.myPlugin",
+                ios: "MyPluginController"
+            }
             init:function(options){
                 //create shortcuts
-                cobalt.doSomething=this.doSomething.bind(this);
-    
+                cobalt.doSomething=this.doSomething.bind(this);    
             },
             doSomething:function(foo, bar){
-                this.send("doSomething", { foo : foo, bar : bar });
+                cobalt.plugins.send(this, "doSomething", { foo : foo, bar : bar });
             },
             handleEvent:function(json){
                 cobalt.log(this.name, ' plugin event received :', json)
-            },
-            send:function(action, data, callback){
-                cobalt.send({ type : "plugin", name : this.name, action : action, data : data }, callback);
             }
         };
         cobalt.plugins.register(plugin);
@@ -33,27 +33,19 @@ Here is what a javascript Cobalt plugin looks like :
     
 There is many things to note, that I'll explain below.
 
-### A plugin has a name
-This name is shared between web and native to identify the plugin.
+#### param : name (mandatory)
 
-### It must have a init function
+This name must be unique and shared between web and native to identify the plugin.
+
+#### method : init (mandatory)
 
 This function is automatically called by Cobalt on page creation. 
 
-You can use it to enhance the cobalt namespace with your own function. The example shows a shortcut creation for the `doSomething` function.
+Use it to complete the cobalt namespace with your own functions. 
+The example shows a shortcut creation for the `doSomething` function.
 
-You can set plugins options in cobalt.init. In this case, the object set will be received by the plugin in the `options` parameter. Here is a sample of cobalt.init with options for the plugin
 
-    cobalt.init({
-        debug : true,
-        plugins :{
-            myPlugin :{
-                some : "configuration"
-            }
-        }
-    });
-
-### It may have a handleEvent function.
+#### method :handleEvent (optionnal)
 
 If the native part sends a message to the web like this :
 
@@ -61,17 +53,14 @@ If the native part sends a message to the web like this :
     
 Then, the `handleEvent ` of the web part of the plugin will receive data in this function.
 
-### It works in both way
+#### Sending something to the native side
 
-Just like the hanldeEvent function, the send function of the plugin makes sure to send messages with the format below :
+To send events to the native code, you can use `cobalt.plugins.send(this, action, data, callback)`
 
-    { type : "plugin", name : "myPlugin", action : "myAction", data : {some : "data"} }
-    
-This allows the native plugin to receive your data.
+In this method, `this` and `action` are mandatory. `data` is the eventual data you want to send. 
 
-### It must register itself to cobalt
+`callback` is a function you may want to call once native side is done. On the native side you will receive this as a `callbackChannel` : a pubsub chanel in which you will send your result for the web.
 
-That is the purpose of the `cobalt.plugins.register(plugin);` line. If you forget this, your plugin will not be known by Cobalt, and won't work.
 
 ### That's it.
 
@@ -89,44 +78,63 @@ It should look like below at least:
     public class MyPlugin extends CobaltAbstractPlugin {
 
         @Override
-        public void onMessage(CobaltPluginWebContainer webContainer, JSONObject message) { }
-    }
-
-## Add the singleton getter
-
-Your plugin class is the unique entry point to your Cobalt plugin from the Web, so it must implement the singleton design pattern.
-In order to fit this design pattern, you will have to add the following method with this minimal code: 
-
-    public static CobaltAbstractPlugin getInstance(CobaltPluginWebContainer webContainer) {
-        if (sInstance == null) {
-            sInstance = new MyPlugin();
+        public void onMessage(@NonNull CobaltPluginWebContainer webContainer, @NonNull String action,
+        		@Nullable JSONObject data, @Nullable String callbackChannel)
+        {
         }
-        
-        sInstance.addWebContainer(webContainer);
-        
-        return sInstance;
     }
-
-The `CobaltPluginWebContainer` class contains a `CobaltFragment` & `Activity` pair to allow you to answer to Web messages and display your own plugin content.
-The `addWebContainer` method updates the `mWebContainerVector` vector containing every `CobaltPluginWebContainer` which sent at least a message to your plugin.
 
 ## Override the onMessage method
 
-Like the [`onUnhandledMessage`](Advanced-event-usage#catching-message) method for `CobaltFragment`, `onMessage` receives the raw `JSONObject` message from the Web but also the `CobaltPluginWebContainer` containing the `CobaltFragment` & `Activity` pair which hosts the `WebView`.
+`onMessage` receives : 
 
-    @Override
-    public void onMessage(CobaltPluginWebContainer webContainer, JSONObject message) { }
+- `webContainer` : contains a `CobaltFragment` & `Activity` pair to allow you to send Web messages and display your own plugin content. can't be null.
+- `action` : the action string sent by web. can't be null.
+- `data` : a JSONObject of data sent by the web. can be empty.
+- `callbackChannel` : a Cobalt PubSub channel name string that you may user to send your results to the web.. can be null.
 
-To reply to the Web, you just have to get the `CobaltFragment` hosting the `WebView` and call one of the `send` methods:
+Example of answer using the Cobalt callbackChannel : 
 
-    CobaltFragment fragment = webContainer.getFragment();
-    fragment.sendCallback(webCallback, data);
+```
+import org.cobaltians.cobalt.Cobalt;
+
+...
+
+JSONObject data = new JSONObject();
+data.put("value", 42);
+Cobalt.publishMessage(data, callbackChannel);
+```
+
 
 # Creating your iOS plugin library
 
 You just have to create a class that extends from `CobaltAbstractPlugin`.
 
-This class can override the init message and has to override the `onMessageFromCobaltController:andData:` message whose first parameter is the `CobaltViewController` that sends data to the plugin and second parameter is the raw `JSONObject` data.
+This class has to override at least this method : 
 
-To reply to the Web, you just have to use the `sendCallBack:withData` message on the viewController called as first parameter of `onMessageFromCobaltController:andData` message.
+```
+- (void)onMessageFromWebView:(WebViewType)webView
+          inCobaltController:(nonnull CobaltViewController *)viewController
+                  withAction:(nonnull NSString *)action
+                        data:(nullable NSDictionary *)data
+          andCallbackChannel:(nullable NSString *)callbackChannel{
+          
+          }
+```
 
+- `viewController` : the `ViewController` that sent the message that you can use to send back events or to display your plugin. can't be null.
+- `action` : the action string sent by web. can't be null.
+- `data` : a JSONObject of data sent by the web. can be empty.
+- `callbackChannel` : a Cobalt PubSub channel name string that you may user to send your results to the web. can be null.
+
+Example of answer using the Cobalt callbackChannel :
+
+```
+#import <Cobalt/PubSub.h>
+
+...
+
+NSDictionary * data = @{@"result": @42};
+[[PubSub sharedInstance] publishMessage:data
+                                      toChannel:callbackChannel];
+```

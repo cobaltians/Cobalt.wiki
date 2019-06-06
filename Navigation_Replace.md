@@ -14,7 +14,7 @@ You can use this for examples for a multiple steps form, an ad, or a side-menu i
 
 * _**page**_ (required) is the html page you want to load from the root web folder. This parameter is required for the "push" and "modal" types.
 
-* _**controller**_ is the name of the view you want to load. This view should be defined in the [cobalt.conf](cobalt.conf) file. Default to a Cobalt controller.
+* _**controller**_ is the name of the view you want to load. This view should be defined in the [cobalt.json](cobalt.json) file. Default to a Cobalt controller.
 
 * _**data**_ Optionnal data to send to the next page. The next page will receive this data in the [onPageShown event](Cobalt-Web-Lifecycle-Events#OnPageShown).
 
@@ -33,4 +33,5 @@ You can use this for examples for a multiple steps form, an ad, or a side-menu i
     cobalt.navigate.replace({ page : "next.html", controller:"myController", animated:false });
     
     //load home.html and sets it as the new root page of your app
-    cobalt.navigate.replace({ page : "home.html", clearHistory : true });
+    cobalt.navigate.replace({ page : "home.html", clearHistory : true });
+

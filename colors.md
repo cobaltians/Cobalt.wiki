@@ -4,7 +4,7 @@
 
 Cobalt Colors can be used in :
 
-* [cobalt.conf](cobalt.conf) for webview backgrounds
+* [cobalt.json](cobalt.json) for webview backgrounds
 * [nativeBars](nativeBars) for bars and icon colors or background
 
 ## What color format can I use ?
