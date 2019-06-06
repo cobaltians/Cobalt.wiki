@@ -28,9 +28,11 @@ Please add the link to the issue in the description field at least.
 
 ### Coding with us
 
-If you are a programmer, skilled in JavaScript, Android (Java), iOS (Objective-C or Swift) or Node.js and want to bring your contribution to the next level, then join us and get ready to code!
+If you are a programmer, skilled in JavaScript, Android (Java), iOS (Objective-C or Swift) and want to bring your contribution to the next level, then join us and get ready to code!
 
-Start by looking at the [roadmap](roadmap) and ask us to invite you on our Kanban tool [Waffle](https://waffle.io/cobaltians/Cobalt) to be part of the development team of the next releases. :)
+Start by looking at the [roadmap](roadmap) and ask us to invite you on repositories to be part of the development team of the next releases. :)
+
+We encourage bug fixes, code patches, pull requests and other contributions. 
 
 ### Suggesting features
 
@@ -41,20 +43,6 @@ If you have an idea about a feature you would like to see in a future version, s
 We might have outdated informations which need to be cleaned up on the [documentation](https://github.com/cobaltians/cobalt/wiki). 
 
 Contribute by fixing it, producing clean and meaningful diagrams or organizing content.
-
-### Sharing your experience
-
-Our [blog](http://cobaltians.org/blog/) is open to you to share your experience with mobile apps, hybrid development and Cobalt usages. Just ask us to invite you on! :)
-
-## Contributing Code to Cobalt
-
-If you’re a programmer and are skilled in JavaScript, Java, Objectiv C or NodeJS, then dive in and see if you can help further.
-
-We encourage bug fixes, code patches, pull requests and other contributions. 
-
-Get involved to the future of Cobalt by looking at the [Roadmap](roadmap)
-
-Join us on our [Kanban Tool](https://waffle.io/cobaltians/Cobalt) to help the development team on the next release.
 
 ## Need more information ?
 
