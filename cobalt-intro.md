@@ -43,30 +43,30 @@ That's important. Cobalt is not a UI framework. Cobalt is a tool to display web 
 
 It provides a set of tool to abstract the platforms and stay coherent to their user guidelines.
 
-The web view content is up to YOU. It is your role to make the UI, keep it clean and respect the platforms guidelines for the page content. 
+The web view content is up to YOU. It is your role to make the User Interface, keep it clean and respect the platforms guidelines for the page content. 
 
-But you can use some cool libraries like ionics or EmberJs and so on to do this for you. Just use the Cobalt navigation system instead of the one they provide.
+If you want, you can use some cool libraries like ionics or EmberJs to do the User Interface but try to use the Cobalt components for alerts and bars and the Cobalt navigation at least.
 
 
-## You can use Cobalt your own way
+## You can use Cobalt your own way:
 
 There is no unique way to use Cobalt in your app. 
 
-### Full Web
+#### Full Web
 
 You can create a Cobalt app with 100% of web code and writing 0 lines of native code!
 
-### Only a few Web
+#### Only a little bit of Web
 
-You can create a native app and use Cobalt for a single page, or two.
+You can create a native app and use Cobalt for just for a single page, or two.
 
-### Web hidden in background
+#### Web hidden in background
 
 You can use Cobalt as a background helper for some web tasks, like some WebRTC stuff or some calculations you don't want to rewrite on each platform. 
 
 The Cobalt WebView doesn't need to be shown on screen to work.
 
-### Mixed views
+#### Mixed views
 
 You can create hybrid views with, for example, a native video player and a list of tracks in a Cobalt WebView.
 
@@ -76,19 +76,13 @@ You can also have multiple webviews on screen. Have them in a horizontal swiping
 
 Creating a Cobalt application implies some changes in what you may have learned when creating websites.
 
-### There is no PHP
+#### There is no PHP
 
-You will have to use your own way to display content as HTML from your data (Have a look at HandlebarsJS, EmberJS or AngularJS). 
+You will have to use your own way to display content as HTML from your data (Have a look at VueJS, ReactJS, HandlebarsJS or AngularJS). 
 
 You can also generate your HTML content from a server but you will loose the offline possibilities of a native app.
 
-### You will need storage
-
-To work with your data in your Cobalt app you will have to use a storage for your currently modified data.
-
-Cobalt provide an enhanced [localStorage](LocalStorage) and a [WebServices plugin](https://github.com/Cobaltians-Plugins/plugins-Webservices) to store your data offline, filter them, and so forth.
-
-### You will be happy
+## You will be happy
 
 Once you've made the jump, Cobalt offers a good way to create hybrid apps that compete with full native apps.
 
