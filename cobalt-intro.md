@@ -45,7 +45,7 @@ It provides a set of tool to abstract the platforms and stay coherent to their u
 
 The web view content is up to YOU. It is your role to make the User Interface, keep it clean and respect the platforms guidelines for the page content. 
 
-If you want, you can use some cool libraries like ionics or EmberJs to do the User Interface but try to use the Cobalt components for alerts and bars and the Cobalt navigation at least.
+If you want, you can use some cool libraries like ionics, reactJS or Angular to do the User Interface but try to use the Cobalt components for alerts and bars and the Cobalt navigation at least.
 
 
 ## You can use Cobalt your own way:
@@ -72,19 +72,11 @@ You can create hybrid views with, for example, a native video player and a list 
 
 You can also have multiple webviews on screen. Have them in a horizontal swiping system and so on.
 
-## Adapt and enjoy
+## You will be happy
 
 Creating a Cobalt application implies some changes in what you may have learned when creating websites.
 
-#### There is no PHP
-
-You will have to use your own way to display content as HTML from your data (Have a look at VueJS, ReactJS, HandlebarsJS or AngularJS). 
-
-You can also generate your HTML content from a server but you will loose the offline possibilities of a native app.
-
-## You will be happy
-
-Once you've made the jump, Cobalt offers a good way to create hybrid apps that compete with full native apps.
+But once you've made the jump, Cobalt offers a good way to create hybrid apps that compete with full native apps.
 
 Cobalt is in constant enhancement and there is still a lot to do, but we are facing the sun with magic sunglasses so we won't be hurt.
 
