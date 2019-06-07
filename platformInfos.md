@@ -12,7 +12,7 @@ Just like the previous one, this property equals `true` on iOS devices.
 
 ### `cobalt.platform.name`
 
-This string contains either `iOS` or `Android`, depending on the platform the application is running on.
+This string contains either `"iOS"` or `"Android"`, depending on the platform the application is running on.
 
 All these properties are hard coded and do not trigger any native call, so you can call them as much as you want without degrading performances.
 
