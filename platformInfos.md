@@ -16,9 +16,7 @@ This string contains either `"iOS"` or `"Android"`, depending on the platform th
 
 All these properties are hard coded and do not trigger any native call, so you can call them as much as you want without degrading performances.
 
-## Use cases
-
-Typically, add a "android" or "ios" CSS class via Javascript to your `body` on page load. You can then create specific styles for each platforms.
+**Tip** : Add the platform name as CSS class via Javascript to your `body` on page load. You can then create specific styles for each platforms.
 
 ## Need more?
 
