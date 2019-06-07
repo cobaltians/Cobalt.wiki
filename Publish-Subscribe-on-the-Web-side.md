@@ -1,10 +1,10 @@
-This page is part of the Cobalt PubSub pages. Don't miss the others.
+This page is part of the Cobalt Publish/Subscribe pages. Don't miss the others.
 
 * [Introduction to Cobalt PubSub messages](Introduction-to-Cobalt-PubSub-messages)
 * [Publish/Subscribe on Android](Publish-Subscribe-on-Android)
 * [Publish/Subscribe on iOS](Publish-Subscribe-on-the-iOS)
 
-## Using Cobalt PubSub on the web side 
+## Using Cobalt Publish/Subscribe
 
 ### cobalt.publish
 
