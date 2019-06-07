@@ -1,6 +1,6 @@
 This page is part of the Cobalt Publish/Subscribe pages. Don't miss the others.
 
-* [Introduction to Cobalt PubSub messages](Introduction-to-Cobalt-PubSub-messages)
+* [Introduction to Cobalt PubSub messages](Introduction-to-Cobalt-messages)
 * [Publish/Subscribe on the Web side](Publish-Subscribe-on-the-Web-side)
 * [Publish/Subscribe on Android](Publish-Subscribe-on-Android)
 * [Web Lifecycle messages](Cobalt-Web-Lifecycle-Messages)
