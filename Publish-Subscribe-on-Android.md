@@ -7,12 +7,12 @@ This page is part of the Cobalt Publish/Subscribe pages. Don't miss the others.
 
 ## Using Cobalt Publish
 
-first, import the PubSub class : 
+first, import the Cobalt class : 
 
-    import org.cobaltians.cobalt.pubsub.PubSub;
+    import org.cobaltians.cobalt.Cobalt;
 
 
-### PubSub.getInstance().publishMessage(message, channel);
+### Cobalt.publishMessage(message, channel);
 
 * `message` : (JSONObject) The message that will be sent in the channel.
 * `channel` : (string) The name of the channel in which you want to send your message.
@@ -25,7 +25,7 @@ first, import the PubSub class :
     } catch (JSONException e) {
         e.printStackTrace();
     }
-    PubSub.getInstance().publishMessage(message, "myChannel");
+    Cobalt.publishMessage(message, "myChannel");
 
 ## Using Cobalt Subscribe
 
@@ -36,7 +36,7 @@ To use the PubSubInterface, import it :
     import org.cobaltians.cobalt.pubsub.PubSubInterface;
 
 
-### PubSub.getInstance().subscribeToChannel(channel, pubSubInterface);
+### Cobalt.subscribeToChannel(channel, pubSubInterface);
 
 * `channel` : (string) The name of the channel you want to subscribe.
 * `pubSubInterface` : (PubSubInterface) A Cobalt PubSubInterface to handle the messages when they'll come. This PubSubInterface has one method `onMessageReceived` receiving message and channel.
@@ -45,7 +45,7 @@ To use the PubSubInterface, import it :
 
 This method is cool if you only subscribe to a few messages.
 
-    PubSub.getInstance().subscribeToChannel("myChannel", new PubSubInterface() {
+    Cobalt.subscribeToChannel("myChannel", new PubSubInterface() {
         @Override
         public void onMessageReceived(@Nullable JSONObject message, @NonNull String channel) {
             // Do something with the message
@@ -62,7 +62,7 @@ This method is better if you subscribe to a lot of messages in your class.
     ...
     // later somewhere : 
     public void myFunction() {
-        PubSub.getInstance().subscribeToChannel("myChannel", this);
+        Cobalt.subscribeToChannel("myChannel", this);
     }
 
     // later again : 
@@ -83,12 +83,12 @@ This method is better if you subscribe to a lot of messages in your class.
 
 Unsubscribe a PubSubInterface to messages from the specified channel.
 
-### PubSub.getInstance().unsubscribeFromChannel(channel, pubSubInterface)
+### Cobalt.unsubscribeFromChannel(channel, pubSubInterface)
 
 * `channel` : (string) The name of the channel you want to unsubscribe.
 * `pubSubInterface` : (PubSubInterface) The Cobalt PubSubInterface you created to handle the messages.
 
 #### Example :
 
-    PubSub.getInstance().unsubscribeFromChannel("myChannel", this)
+    Cobalt.unsubscribeFromChannel("myChannel", this)
 
