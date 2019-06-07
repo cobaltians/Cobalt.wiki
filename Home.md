@@ -21,7 +21,7 @@ Welcome to the cobalt documentation !
 
 ### Cobalt Messages Guide
 
-* [Introduction to Cobalt PubSub messages](Introduction-to-Cobalt-PubSub-messages)
+* [Introduction to Cobalt messages](Introduction-to-Cobalt-messages)
 * [Publish/Subscribe on the Web side](Publish-Subscribe-on-the-Web-side)
 * [Publish/Subscribe on Android](Publish-Subscribe-on-Android)
 * [Publish/Subscribe on iOS](Publish-Subscribe-on-iOS)
