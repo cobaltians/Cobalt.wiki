@@ -8,9 +8,9 @@ Each web page or native controller or class can publish messages to a channel an
 
 The pages below detail how to use them :
 
-* [Publish/Subscribe on the Web side](PubSub-Web)
-* [Publish/Subscribe on the Android side](PubSub-Android)
-* [Publish/Subscribe on the iOS side](PubSub-iOS)
+* [Publish/Subscribe on the Web side](Publish-Subscribe-on-the-Web-side)
+* [Publish/Subscribe on Android](Publish-Subscribe-on-Android)
+* [Publish/Subscribe on iOS](Publish-Subscribe-on-the-iOS)
 
 There is a few special messages sent from cobalt to the web side to monitor page lifecycle.
 * [Web Lifecycle messages](Cobalt-Web-Lifecycle-Messages)
