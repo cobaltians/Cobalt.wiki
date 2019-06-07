@@ -86,16 +86,16 @@ Before
 
 After
 
-    cobalt.subscribe('lifecycle:onPageShown', function (data){
+    cobalt.subscribe('cobalt:onPageShown', function (data){
         console.log('page is shown')
     });
-    cobalt.subscribe('lifecycle:onAppStarted', function (data){
+    cobalt.subscribe('cobalt:onAppStarted', function (data){
         console.log('app just started')
     });
-    cobalt.subscribe('lifecycle:onAppBackground', function (data){
+    cobalt.subscribe('cobalt:onAppBackground', function (data){
         console.log('app is moved to background')
     });
-    cobalt.subscribe('lifecycle:onAppForeground', function (data){
+    cobalt.subscribe('cobalt:onAppForeground', function (data){
         console.log('page is back at front')
     });
 

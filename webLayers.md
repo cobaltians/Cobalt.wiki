@@ -25,7 +25,7 @@ Things to know :
 
 this method destroy a weblayer.
 
-- **data** (optional)  : a JSON object to send back to the html page behind the layer. For example : { value :"toto"}. The page behind will receive it in the "cobalt:onWebLayerDismissed" event (see below).
+- **data** (optional)  : a JSON object to send back to the html page behind the layer. For example : { value :"toto"}. The page behind will receive it in the "cobalt:onWebLayerDismissed" message (see below).
 
 This can be called from both main and weblayer webviews.
 
@@ -60,12 +60,12 @@ in the webLayer page itself :
     //close the current webLayer and send something to the page below
     cobalt.webLayer("dismiss", { some : "thing" });
 
-### Events sent to the main webview
+### Messages sent to the main webview
 
 #### cobalt:onWebLayerDismissed
 
-An event "cobalt:onWebLayerDismissed" is fired on the page that was below the webLayer when a webLayer is dismissed.
-This event receives two args :
+A message "cobalt:onWebLayerDismissed" is fired on the page that was below the webLayer when a webLayer is dismissed.
+This message receives two args :
 * **page** : the filename that was loaded into the webLayer. "myLayer.html" for example.
 * **data** : the data object that was set when calling _cobalt.webLayer('dismiss',data)_ in the webLayer.
 

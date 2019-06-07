@@ -80,4 +80,4 @@ We have fixed this by using an Android database and redirecting all requests to 
 
 Well, it's not available right now. It **may** work for iOS but probably not on Android.
 
-Meanwhile, you can delete all the keys you have used or make a `clear` at application start-up with the ["onAppStarted" Page Event](Cobalt-Web-Lifecycle-Events).
+Meanwhile, you can delete all the keys you have used or make a `clear` at application start-up with the ["cobalt:onAppStarted" message](Cobalt-Web-Lifecycle-Events).

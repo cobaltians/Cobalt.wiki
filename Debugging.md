@@ -37,8 +37,10 @@ Alerts are shown in a rought window.prompt. This will help you check if your cal
 
 #### Some things won't work
 
-All cobalt events (cobalt:onPageShown, cobalt:onAppStarted, etc) are not simulated. 
+All cobalt page lifecycle messages (cobalt:onPageShown, cobalt:onAppStarted, etc) are not simulated. 
 You have to fire them yourself to try your handlers.
+
+     cobalt.publish("cobalt:onPageShown", {some : "values" })
 
 
 # Displaying logs in Android/iOS IDE

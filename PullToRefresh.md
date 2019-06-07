@@ -20,12 +20,12 @@ Here is an example :
 
 For more details on this file, see [cobalt.json](cobalt.json) and [navigation](navigation).
 
-## Handle the event on the web side
+## Handle the message on the web side
 
 When you enable the pull-to-refresh in the config file, the webview will receive an event when the user pulls the webview.
 
 You will have to :
-* catch this event,
+* catch this message,
 * refresh your content (call a webservice or anything),
 * call a function to dismiss the native spinner once content is here.
 
@@ -34,7 +34,7 @@ If you don't do this last step, the pull-to-refresh control will stay deployed, 
 Here is how you do that, in javascript :
 
 	cobalt.subscribe('cobalt:onPullToRefresh', function(){
-		// event is catched! now, update your content !
+		// message is catched! now, update your content !
 		myApp.update();
 		// then, release the control :
 	    cobalt.pullToRefresh.dismiss();

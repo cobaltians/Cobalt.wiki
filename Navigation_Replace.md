@@ -16,7 +16,7 @@ You can use this for examples for a multiple steps form, an ad, or a side-menu i
 
 * _**controller**_ is the name of the view you want to load. This view should be defined in the [cobalt.json](cobalt.json) file. Default to a Cobalt controller.
 
-* _**data**_ Optionnal data to send to the next page. The next page will receive this data in the [onPageShown event](Cobalt-Web-Lifecycle-Events#OnPageShown).
+* _**data**_ Optionnal data to send to the next page. The next page will receive this data in the [cobalt:onPageShown message](Cobalt-Web-Lifecycle-Events).
 
 * _**animated**_ : Define if the page transition should be animated or not. Default to true.
 

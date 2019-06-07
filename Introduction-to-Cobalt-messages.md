@@ -1,4 +1,4 @@
-Cobalt events allow you to build real **hybrid** app; hybrid meaning using both web and native technologies together.
+Cobalt messages allow you to build real **hybrid** app; hybrid meaning using both web and native technologies together.
 
 It is a solid communication layer between web pages and the native controllers that host them.
 

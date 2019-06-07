@@ -23,7 +23,7 @@ first, import the Cobalt class in your .h file :
 
 ## Using Cobalt Subscribe
 
-Subscribe needs a delegate to catch the event. Add the delegate to your class : 
+Subscribe needs a delegate to catch the message. Add the delegate to your class : 
 
     @interface MyClass : MyParentClass <PubSubDelegate>
 

@@ -8,7 +8,7 @@ With _**cobalt.navigate.pop(options)**_, the current view is closed and Cobalt c
 
 **options** is an optionnal object parameter that may contains the folowing keys:
 
-* _**data**_ (optionnal) data to send back to the previous page. The previous page will receive this data in the [onPageShown event](Cobalt-Web-Lifecycle-Events#OnPageShown).
+* _**data**_ (optionnal) data to send back to the previous page. The previous page will receive this data in the [cobalt:onPageShown message](Cobalt-Web-Lifecycle-Events).
 
 * _**page**_ (optionnal) is the html page on which you want to go back. Cobalt will go backward and stop on the first matching couple of `page` and `controller` it found.
 

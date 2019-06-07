@@ -4,7 +4,7 @@ The app first loads a first set of data. When the user scrolls down and hits the
 In Cobalt, Infinite Scroll doesn't work exactly the same as Pull-To-Refresh :
 * Cobalt tells the webview that the user has hit the bottom of the page
 * The web shows a button or a loader at the bottom of the page and loads the next content
-* When content is added, the web should remove its button or spinner and release the event with a callback so that the hits on the bottom are detected again.
+* When content is added, the web should remove its button or spinner and release the controll by calling a method so that the hits on the bottom are detected again.
 
 As you see, Cobalt is **not** adding a small loader at the end of the page, the web should do it. We should probably [enhance this in the future](https://github.com/cobaltians/cobalt/issues/7).
 
@@ -29,22 +29,22 @@ Here is an example :
 
 For more details on this file, see [cobalt.json](cobalt.json) and [navigation](navigation).
 
-## Handle the event on the web side
+## Handle the message on the web side
 
-Once you have enabled the Infinite Scroll in the config file, the webview will receive an event when the user hits the bottom of the webview.
+Once you have enabled the Infinite Scroll in the config file, the webview will receive a message when the user hits the bottom of the webview.
 
 You will have to :
-* catch this event,
+* catch this message,
 * show a spinner or something to the user,
 * refresh your content (call a webservice or anything),
-* call the event callback to release.
+* call the dismiss method to release the control.
 
-If you don't do this last step, the next user hits on the bottom of the page won't be detected and the event won't be fired again.
+If you don't do this last step, the next user hits on the bottom of the page won't be detected and the message won't be sent again to the webview.
 
 Here is how you do that, in javascript :
 
 	cobalt.subscribe('cobalt:onInfiniteScroll', function(){
-		// event is catched! now, add more content to your webpage
+		// message is catched! now, add more content to your webpage
 		myApp.loadNextContent();
 		// then, release the control :
 		cobalt.infiniteScroll.dismiss();
