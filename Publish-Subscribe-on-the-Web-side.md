@@ -44,7 +44,7 @@ You can only set one listener for your webview. if you subscribe multiple time, 
 
 Unsubscribe the current WebView to messages from the specified channel.
 
-### cobalt.subscribe( channel )
+### cobalt.unsubscribe( channel )
 
 * `channel` : (string) The name of the channel you want to unsubscribe.
 
