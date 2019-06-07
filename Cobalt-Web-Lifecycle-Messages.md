@@ -1,12 +1,12 @@
 
-Cobalt automatically sends events to the webpages to notice te web developper about the application state changes.
+Cobalt automatically sends messages to the webpages to notice te web developper about the application state changes.
 
-There is two category of events which are explained below:
+There is two category of messages which are explained below:
 
-* Application state events
-* Page State Events
+* Application state messages
+* Page state messages
 
-All those events are classic [Cobalt Events](Receiving-events) sent to the web side only.
+All those events are classic [PubSub messages](Introduction-to-Cobalt-PubSub-messages) sent to the web side only.
 
 ## Events workflow
 
