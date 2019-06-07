@@ -38,9 +38,9 @@ Subscribe the current WebView to messages in the specified channel.
        cobalt.log('received something on myChannel', message);
     });
 
-**Gotcha :**
+**Note :**
 
-* You can only set one listener for your webview. if you subscribe multiple time, only the latest listener will be called.
+You can only set one listener for your webview. if you subscribe multiple time, only the latest listener will be called.
 
 ### cobalt.unsubscribe
 
