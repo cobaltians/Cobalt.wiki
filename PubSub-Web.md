@@ -54,3 +54,7 @@ Unsubscribe the current WebView to messages from the specified channel.
 
     cobalt.unsubscribe("myChannel");
 
+## Special channels for web lifecycle 
+
+There is a few special messages sent from cobalt to the web side to monitor page lifecycle.
+* [Web Lifecycle messages](Cobalt-Web-Lifecycle-Messages)
