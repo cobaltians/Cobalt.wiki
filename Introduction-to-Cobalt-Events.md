@@ -21,7 +21,7 @@ There is a few special messages sent from cobalt to the web side to monitor page
 Cobalt uses [JSON](http://www.json.org/) to communicate between native and web.
 You can pass any combination of Objects, Arrays, Strings, Booleans and Numbers that you like.
 
-On the native side, Cobalt Events are translated to the nearest type possible to JSON : "dict"  type on iOS, JSONObject in Java.
+On the native side, Cobalt Events are translated to the nearest type possible to JSON : "dict"  type on iOS, JSONObject in Java. You can't send classes that can't be translated into JSON to the web side.
 
 ## How fast is it ?
 
