@@ -25,7 +25,7 @@ Things to know :
 
 this method destroy a weblayer.
 
-- **data** (optional)  : a JSON object to send back to the html page behind the layer. For example : { value :"toto"}. The page behind will receive it in the "onWebLayerDismissed" event (see below).
+- **data** (optional)  : a JSON object to send back to the html page behind the layer. For example : { value :"toto"}. The page behind will receive it in the "cobalt:onWebLayerDismissed" event (see below).
 
 This can be called from both main and weblayer webviews.
 
@@ -71,15 +71,11 @@ This event receives two args :
 
 Example :
 
-    cobalt.init({
-        debug: true,
-        events : {
-            "onWebLayerDismissed" : function( weblayer ){
-                cobalt.toast( 'webLayer' + weblayer.page + 'closed' );
-                if ( weblayer.data ){
-                    cobalt.toast( 'webLayer result is ' + JSON.stringify( weblayer.data ) );
-                }
-            }
+    
+    cobalt.subscribe('cobalt:onWebLayerDismissed', function(data){
+        cobalt.toast( 'webLayer' + weblayer.page + 'closed' );
+        if ( weblayer.data ){
+            cobalt.toast( 'webLayer result is ' + JSON.stringify( weblayer.data ) );
         }
     });
 
@@ -98,32 +94,6 @@ Once the weblayer is loaded
 If loading the weblayer failed
 
 
-
-<!--
-## Under the hood
-
-These are the messages sent to native to show / dismiss a Web layer.
-
-### Show a Web layer
-
-    {
-        type: "webLayer",
-        action: "show",
-        data: {
-            page: "myPage.hmtl",
-            fadeDuration: 0.3
-        }
-    }
-
-`fadeDuration` field is optional with default value of 0.3.
-
-### Dismiss a Web layer
-
-    {
-        type: "webLayer",
-        action: "dismiss"
-    }
--->
 
 ## What about nativeBars ?
 
