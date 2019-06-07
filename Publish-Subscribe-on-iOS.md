@@ -28,7 +28,7 @@ Subscribe needs a delegate to catch the event. Add the delegate to your class :
     @interface MyClass : MyParentClass <PubSubDelegate>
 
 
-### [[PubSub sharedInstance] unsubscribeDelegate:delegate fromChannel:channel];
+### [[PubSub sharedInstance] subscribeDelegate:delegate toChannel:channel];
 
 * `channel` : (string) The name of the channel you want to subscribe.
 * `delegate` : (PubSubDelegate) A Cobalt PubSubDelegate to handle the messages when they'll come. This PubSubDelegate has one method `didReceiveMessage` receiving message and channel.
