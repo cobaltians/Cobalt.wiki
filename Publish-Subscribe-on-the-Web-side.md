@@ -3,6 +3,7 @@ This page is part of the Cobalt Publish/Subscribe pages. Don't miss the others.
 * [Introduction to Cobalt PubSub messages](Introduction-to-Cobalt-PubSub-messages)
 * [Publish/Subscribe on Android](Publish-Subscribe-on-Android)
 * [Publish/Subscribe on iOS](Publish-Subscribe-on-the-iOS)
+* [Web Lifecycle messages](Cobalt-Web-Lifecycle-Messages)
 
 ## Using Cobalt Publish
 
@@ -51,7 +52,3 @@ Unsubscribe the current WebView to messages from the specified channel.
 
     cobalt.unsubscribe("myChannel");
 
-## Special channels for web lifecycle 
-
-There is a few special messages sent from cobalt to the web side to monitor page lifecycle.
-* [Web Lifecycle messages](Cobalt-Web-Lifecycle-Messages)
