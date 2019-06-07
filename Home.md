@@ -13,10 +13,8 @@ Welcome to the cobalt documentation !
 ### Cobalt Navigation Guide
 
 * [Introduction to Cobalt navigation](navigation)
-  * [Push](Navigation_Push) and [Pop](Navigation_Pop)
-  * [Pop-To](Navigation_Pop#popTo)
-  * [Modal](Navigation_Modals) and [Dismiss](Navigation_Modals)
-  * [Replace](Navigation_Replace)
+  * [Push](Navigation_Push), [Pop](Navigation_Pop), [Replace](Navigation_Replace)
+  * [Modal](Navigation_Modals), [Dismiss](Navigation_Modals), [Web Layers](webLayers)
 * [The cobalt.json file](cobalt.json)
 * [native navigation bars](nativeBars)
 * [Handling the Android back button](backEvent)
@@ -31,16 +29,12 @@ Welcome to the cobalt documentation !
 
 ### Other Features
 
-* [Pull-To-Refresh](PullToRefresh)
-* [Infinite Scroll](infinite-Scroll)
-* [Ajax](ajax)
+* [Pull-To-Refresh](PullToRefresh) and [Infinite Scroll](infinite-Scroll)
+* [Custom alerts](alerts) and [Toasts](toasts)
 * [LocalStorage](LocalStorage)
-* [Custom alerts](alerts)
-* [Toasts](toasts)
-* [Web Layers](webLayers)
 * [OpenExternalUrl](openExternalUrl)
 * [PlatformInfos](platformInfos)
-
+* [Ajax](ajax)
 
 ### Hybrid Views Guide
 
