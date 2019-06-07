@@ -1,4 +1,4 @@
-Pull-To-Refresh is now accepted as a common tool to refresh content since Apple and Google supports it natively. Sure, there has been fights about whether pull-to-refresh should be accepted on Android or not. But it's over now, it's time to refresh, and accept it.
+Pull-To-Refresh is now accepted as a common tool to refresh content since Apple and Google supports it natively. 
 
 Cobalt provides an easy way to enable pull-to-refresh on your webviews. The gesture and the pull-to-refresh small header is done on the native side so it is smooth as you like, it is prepackaged and it can be customized.
 
@@ -22,31 +22,27 @@ For more details on this file, see [cobalt.json](cobalt.json) and [navigation](n
 
 ## Handle the event on the web side
 
-Once you enable the pull-to-refresh in the config file, the webview will receive an event when the user pulls the webview.
+When you enable the pull-to-refresh in the config file, the webview will receive an event when the user pulls the webview.
 
 You will have to :
 * catch this event,
 * refresh your content (call a webservice or anything),
-* call the event callback to release.
+* call a function to dismiss the native spinner once content is here.
 
 If you don't do this last step, the pull-to-refresh control will stay deployed, in the "refreshing" state.
 
 Here is how you do that, in javascript :
 
-	cobalt.init({                    	
-	    events:{
-	        "pullToRefresh" : function(data, callback){
-	            //event is catched! now, update your content !
-                    myApp.update();
-	            //then, release the control :
-	            cobalt.sendCallback(callback);	            
-	        }
-	    }
-	});
+	cobalt.subscribe('cobalt:onPullToRefresh', function(){
+		// event is catched! now, update your content !
+		myApp.update();
+		// then, release the control :
+	    cobalt.pullToRefresh.dismiss();
+	 });
 
-If your app calls a webservice to refresh its content, be sure to send the callback only once it's over. It will seem more natural for your users. They will see the loading message and be happy to have a feedback when it's done.
+If your app calls a webservice to refresh its content, be sure to call `cobalt.pullToRefresh.dismiss` only once it's over. It will seems more natural for your users. They will see the loading message and be happy to have a feedback when it's done.
 
-that's all ! If you are satisfied with the default pull-to-refresh we implemented, you can jump to the next functionality of your app.
+That's all ! If you are satisfied with the default pull-to-refresh we implemented, you can jump to the next functionality of your app.
 
 Check the HelloWorld in the sample directory for a working example.
 
