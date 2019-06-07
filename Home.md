@@ -21,13 +21,12 @@ Welcome to the cobalt documentation !
 * [native navigation bars](nativeBars)
 * [Handling the Android back button](backEvent)
 
-### Cobalt Events Guide
+### Cobalt Messages Guide
 
-* [Introduction to Cobalt Events](Introduction-to-Cobalt-Events)
-* [Sending events](Sending-events)
-* [Receiving events](Receiving-events)
-* [Advanced events](Advanced-event-usage)
-* [Web Lifecycle Events](Cobalt-Web-Lifecycle-Events)
+* [Introduction to Cobalt PubSub messages](Introduction-to-Cobalt-PubSub)
+* [Publish/Subscribe on the Web side](PubSub-Web)
+* [Publish/Subscribe on the Android side](PubSub-Android)
+* [Publish/Subscribe on the iOS side](PubSub-iOS)
 
 ### Other Features
 
