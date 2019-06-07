@@ -43,17 +43,13 @@ If you don't do this last step, the next user hits on the bottom of the page won
 
 Here is how you do that, in javascript :
 
-	cobalt.init({                    	
-	    events:{
-	        "infiniteScroll" : function(data, callback){
-	            //event is catched! now, enlarge your webpage ;) 
-                    myApp.loadNextContent();
-	            //then, release the control :
-	            cobalt.sendCallback(callback);	            
-	        }
-	    }
+	cobalt.subscribe('cobalt:onInfiniteScroll', function(){
+		// event is catched! now, add more content to your webpage
+		myApp.loadNextContent();
+		// then, release the control :
+		cobalt.infiniteScroll.dismiss();
 	});
 
-If your app is calling a webservice to refresh its content, be sure to send the callback only when it's over, and add a spinner at the bottom of the page. It will feel more natural for your users, they will see the loading stuff and be happy to have the feedback when it's done.
+If your app is calling a webservice to complete its content, be sure to send the callback only when it's over, and add a spinner at the bottom of the page. It will feel more natural for your users, they will see the loading stuff and be happy to have the feedback when it's done.
 
 The Catalog App in the sample directory contains a working example.
