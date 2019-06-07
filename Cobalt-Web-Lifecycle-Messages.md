@@ -13,7 +13,7 @@ All those messages are [PubSub messages](Introduction-to-Cobalt-PubSub-messages)
 
 Here is a workflow of all lifecycle messages.
 
-![capture d ecran 2015-03-23 a 17 42 23](https://cloud.githubusercontent.com/assets/534697/6785112/090259aa-d184-11e4-8a19-5dec6ccc9639.png)
+![workflow](pictures/WebLifecycleEvents.png)
 
 ## Application State messages 
 
