@@ -7,9 +7,7 @@ This page is part of the Cobalt Publish/Subscribe pages. Don't miss the others.
 
 ## Using Cobalt Publish
 
-Publish a JSON message to the specified channel.
-
-Import Cobalt PubSub class first : 
+first, import the PubSub class : 
 
     import org.cobaltians.cobalt.pubsub.PubSub;
 
@@ -30,8 +28,6 @@ Import Cobalt PubSub class first :
     PubSub.getInstance().publishMessage(message, "myChannel");
 
 ## Using Cobalt Subscribe
-
-Subscribe a PubSubInterface to messages in the specified channel.
 
 You can either create an interface on the fly, either add the interface to your current class and add specified method to catch the message.
 
