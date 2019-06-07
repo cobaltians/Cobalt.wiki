@@ -13,7 +13,7 @@ The pages below detail how to use them :
 * [Publish/Subscribe on the iOS side](PubSub-iOS)
 
 There is a few special messages sent from cobalt to the web side to monitor page lifecycle.
-* [Web Lifecycle Events](Cobalt-Web-Lifecycle-Events)
+* [Web Lifecycle messages](Cobalt-Web-Lifecycle-Messages)
 
 
 ## JSON powered
@@ -21,12 +21,12 @@ There is a few special messages sent from cobalt to the web side to monitor page
 Cobalt uses [JSON](http://www.json.org/) to communicate between native and web.
 You can pass any combination of Objects, Arrays, Strings, Booleans and Numbers that you like.
 
-On the native side, Cobalt Events are translated to the nearest type possible to JSON : "dict"  type on iOS, JSONObject in Java. You can't send classes that can't be translated into JSON to the web side.
+On the native side, Cobalt messages are translated to the nearest type possible to JSON : "dict"  type on iOS, JSONObject in Java. You can't send classes that can't be translated into JSON to the web side.
 
 ## How fast is it ?
 
-Our tests show that an event goes from the web to the native side in approximatively 20ms. It goes down to the web side in 40ms.
+Our tests show that a message goes from the web to the native side in approximatively 20ms. It goes down to the web side in 40ms.
 
-The events speed depends on the message size too.
+The message speed depends on the message JSON size too.
 
 
