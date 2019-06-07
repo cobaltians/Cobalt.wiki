@@ -27,6 +27,7 @@ Welcome to the cobalt documentation !
 * [Publish/Subscribe on the Web side](PubSub-Web)
 * [Publish/Subscribe on the Android side](PubSub-Android)
 * [Publish/Subscribe on the iOS side](PubSub-iOS)
+* [Web Lifecycle messages](Cobalt-Web-Lifecycle-Messages)
 
 ### Other Features
 
