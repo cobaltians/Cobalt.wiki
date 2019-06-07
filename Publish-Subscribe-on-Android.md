@@ -39,7 +39,7 @@ To use the PubSubInterface, import it :
 ### PubSub.getInstance().subscribeToChannel(channel, pubSubInterface);
 
 * `channel` : (string) The name of the channel you want to subscribe.
-* `pubSubInterface` : (function) A Cobalt PubSubInterface to handle the messages when they'll come. This PubSubInterface has one method `onMessageReceived` receiving message and channel.
+* `pubSubInterface` : (PubSubInterface) A Cobalt PubSubInterface to handle the messages when they'll come. This PubSubInterface has one method `onMessageReceived` receiving message and channel.
 
 #### Example with an inline PubSubInterface :
 
@@ -86,7 +86,7 @@ Unsubscribe a PubSubInterface to messages from the specified channel.
 ### PubSub.getInstance().unsubscribeFromChannel(channel, pubSubInterface)
 
 * `channel` : (string) The name of the channel you want to unsubscribe.
-* `pubSubInterface` : (function) The Cobalt PubSubInterface you created to handle the messages.
+* `pubSubInterface` : (PubSubInterface) The Cobalt PubSubInterface you created to handle the messages.
 
 #### Example :
 
