@@ -1,4 +1,4 @@
-To use a plugin in your project you will have to download and add it in your iOS project, your Android project and your web folder. Then update the `cobalt.json` and you are done.
+To use a plugin in your project you will have to download and add it in your iOS project, your Android project and your web folder.
 
 ## Adding the Android plugin
 
