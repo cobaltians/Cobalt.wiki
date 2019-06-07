@@ -1,8 +1,8 @@
 This page is part of the Cobalt PubSub pages. Don't miss the others.
 
 * [Introduction to Cobalt PubSub messages](Introduction-to-Cobalt-PubSub-messages)
-* [Publish/Subscribe on the Android side](PubSub-Android)
-* [Publish/Subscribe on the iOS side](PubSub-iOS)
+* [Publish/Subscribe on Android](Publish-Subscribe-on-Android)
+* [Publish/Subscribe on iOS](Publish-Subscribe-on-the-iOS)
 
 ## Using Cobalt PubSub on the web side 
 
