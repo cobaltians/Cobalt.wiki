@@ -152,7 +152,7 @@ After
 
 ## On Android side 
 
-### removed `onUnhandledEvent`, `onUnhandledCallback` and `onUnhandledMessage`
+### removed onUnhandledEvent
 
 - Now use `PubSubInterface` to subscribe to messages from the web.
 - There is no build-in callback system anymore. send messages instead.
@@ -173,23 +173,6 @@ public class myClass extends CobaltFragment {
 After : 
 
 ```
-public class myClass extends CobaltFragment implements PubSubReceiver {
-
-    @Override
-    public void onCreate(Bundle savedInstanceState) {
-        super.onCreate(savedInstanceState);
-        Cobalt.subscribeToChannel("myChannel", this);
-    }
-
-    @Override
-    public void onMessageReceived(@Nullable JSONObject message, @NonNull String channel) {
-        switch (channel) {
-        ...
-        }
-    }
-```
-or 
-```
 public class myClass extends CobaltFragment {
 
     @Override
@@ -204,8 +187,16 @@ public class myClass extends CobaltFragment {
         });
         
     }
-
 ```
+Alternatively you can make your class implement `PubSubInterface` if you find it prettier.
+
+### removed onUnhandledCallback
+
+There is no build-in callback system anymore. send messages instead.
+
+### removed onUnhandledMessage
+
+Nobody used that.
 
 ### removed `sendEvent`
 
