@@ -6,6 +6,11 @@ Bye bye events, callbacks, onUnhandledEvent etc.
 
 ## On web side 
 
+### cobalt.conf
+
+- File has been renamed to `cobalt.json`
+- You can remove "plugins" list from cobalt.json, plugins are now automatically detected once they where added on web and native side.
+
 ### cobalt.sendEvent removed
 
 You must use `cobalt.publish` instead.
@@ -144,4 +149,98 @@ After
         cobalt.log('you pressed back button');
         return true; //or false to disallow this back button use
     });
+
+## On Android side 
+
+### removed `onUnhandledEvent`, `onUnhandledCallback` and `onUnhandledMessage`
+
+- Now use `PubSubInterface` to subscribe to messages from the web.
+- There is no build-in callback system anymore. send messages instead.
+
+Before : 
+
+```
+public class myClass extends CobaltFragment {
+
+    @Override
+    protected boolean onUnhandledEvent(String event, JSONObject data, final String callback) {
+        switch (event) {
+        ...
+        }
+    }
+```
+
+After : 
+
+```
+public class myClass extends CobaltFragment implements PubSubReceiver {
+
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+        Cobalt.subscribeToChannel("myChannel", this);
+    }
+
+    @Override
+    public void onMessageReceived(@Nullable JSONObject message, @NonNull String channel) {
+        switch (channel) {
+        ...
+        }
+    }
+```
+or 
+```
+public class myClass extends CobaltFragment {
+
+    @Override
+    public void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        Cobalt.subscribeToChannel("myEvent", new PubSubInterface() {
+            @Override
+            public void onMessageReceived(@Nullable JSONObject message, @NonNull String channel) {
+            ...
+            }
+        });
+        
+    }
+
+```
+
+### removed `sendEvent`
+
+- Now use `Cobalt.publish` to send messages to the web.
+- There is no build-in callback system anymore. send messages instead.
+
+Before : 
+
+```
+sendEvent("myEvent", data);
+```
+
+After : 
+
+```
+Cobalt.publishMessage(data, "myChannel");
+```
+
+### removed `sendCallback`
+
+- Now use `Cobalt.publish` to send messages to the web.
+- There is no build-in callback system anymore. send messages instead.
+
+Before : 
+
+```
+sendCallback(callback, data);
+```
+
+After : 
+
+```
+Cobalt.publishMessage(data, "myCallbackChannel");
+```
+
+
+## On iOS side 
 
