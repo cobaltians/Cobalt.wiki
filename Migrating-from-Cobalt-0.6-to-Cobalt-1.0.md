@@ -66,7 +66,7 @@ After :
 
 ### Lifecycle events prefixed and sent to pubsub
 
-All [lifecycle events](Cobalt-Web-Lifecycle-Events) are now virtually sent to `lifecycle:eventName` channels
+All [lifecycle events](Cobalt-Web-Lifecycle-Events) are now virtually sent to `cobalt:eventName` channels
 
 Before
 
@@ -127,7 +127,7 @@ After
 
 ### onBackButtonPressed updated
 
-Event `onBackButtonPressed` is now part of the lifecycle events and should be catched in the `lifecycle:onBackButtonPressed` channel.
+Event `onBackButtonPressed` is now part of the lifecycle events and should be catched in the `cobalt:onBackButtonPressed` channel.
 
 Use `return true` or `return false` to allow or disallow the app to go back. If you don't return anything or if you don't catch the lifecycle message, the app is allowed to go back.
 
@@ -140,7 +140,7 @@ Before
     
 After
 
-    cobalt.subscribe('lifecycle:onBackButtonPressed', function (data){
+    cobalt.subscribe('cobalt:onBackButtonPressed', function (data){
         cobalt.log('you pressed back button');
         return true; //or false to disallow this back button use
     });
