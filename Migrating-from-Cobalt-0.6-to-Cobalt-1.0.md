@@ -150,6 +150,39 @@ After
         return true; //or false to disallow this back button use
     });
 
+### alert callback
+
+Button clicked index is now sent directly to callback.
+
+Before : 
+
+```
+cobalt.alert({
+	title: 'Alert title',
+	message: 'Alert detailed message',
+	buttons: ['Button 1', 'Button 2'],
+	callback: function(result) {
+	  if (result.index === 0) {
+	    //clicked on first button
+	  }
+	}
+});
+```
+
+After : 
+```
+cobalt.alert({
+	title: 'Alert title',
+	message: 'Alert detailed message',
+	buttons: ['Button 1', 'Button 2'],
+	callback: function(index) {
+	  if (index === 0) {
+	    //clicked on first button
+	  }
+	}
+});
+```
+
 ## On Android side 
 
 ### removed onUnhandledEvent
