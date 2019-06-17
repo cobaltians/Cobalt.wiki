@@ -150,7 +150,7 @@ After
         return true; //or false to disallow this back button use
     });
 
-### alert callback
+### alert and actionPicker callback now returns index
 
 Button clicked index is now sent directly to callback.
 
@@ -167,6 +167,13 @@ cobalt.alert({
 	  }
 	}
 });
+
+cobalt.actionPicker({
+    actions: ['one', 'two', 'three']
+  }, function(data) {
+    // use data.index
+  });
+});
 ```
 
 After : 
@@ -180,6 +187,13 @@ cobalt.alert({
 	    //clicked on first button
 	  }
 	}
+});
+
+cobalt.actionPicker({
+    actions: ['one', 'two', 'three']
+  }, function(index) {
+    // now, use index
+  });
 });
 ```
 
