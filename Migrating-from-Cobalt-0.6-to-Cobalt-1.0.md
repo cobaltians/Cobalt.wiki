@@ -366,15 +366,16 @@ After :
 - (void)viewDidLoad
 {
     [super viewDidLoad];
-    [Cobalt subscribeDelegate:self toChannel:@"dismiss"];
+    [Cobalt subscribeDelegate:self toChannel:@"myEvent"];
 }
 
 - (void)didReceiveMessage:(nullable NSDictionary *)message
                 onChannel:(nonnull NSString *)channel {
-    if ([channel isEqualToString:@"dismiss"]) {
+    if ([channel isEqualToString:@"myChannel"]) {
         
     }
 }
+```
 
 ### Removed `onUnhandledCallback`
 
