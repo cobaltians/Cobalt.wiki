@@ -282,3 +282,43 @@ Cobalt.publishMessage(data, "myCallbackChannel");
 
 ## On iOS side 
 
+### Update appDelegate events
+
+Before : 
+
+```
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
+    [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppStarted object:nil];
+    return YES;
+}
+
+- (void)applicationDidEnterBackground:(UIApplication *)application {
+    [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppBackgroundNotification object:nil];
+}
+
+- (void)applicationWillEnterForeground:(UIApplication *)application {
+     [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppForegroundNotification object:nil];
+}
+```
+
+After : 
+
+```
+#import <Cobalt/Cobalt.h>
+
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
+{
+    [Cobalt onAppStarted];
+    return YES;
+}
+
+- (void)applicationDidEnterBackground:(UIApplication *)application
+{
+    [Cobalt onAppBackground];
+}
+
+- (void)applicationWillEnterForeground:(UIApplication *)application {
+    [Cobalt onAppForeground];
+}
+```
+
