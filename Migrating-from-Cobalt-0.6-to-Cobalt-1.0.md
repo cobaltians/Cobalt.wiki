@@ -379,12 +379,12 @@ After :
 
 ### Removed `onUnhandledCallback`
 
-- Now use `PubSubInterface` to subscribe to messages from the web.
+- Now use Cobalt `subscribeDelegate toChannel` to subscribe to messages from the web.
 - There is no build-in callback system anymore. send messages instead.
 
 ### Removed onUnhandledCallback
 
-- Now use `PubSubInterface` to subscribe to messages from the web.
+- Now use Cobalt `subscribeDelegate toChannel` to subscribe to messages from the web.
 - There is no build-in callback system anymore. send messages instead.
 
 
