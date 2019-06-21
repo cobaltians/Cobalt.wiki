@@ -29,7 +29,7 @@ Then expand the **Copy Bunble Resources** section and drag-and-drop the **Cobalt
 Finally, in order to enable Cobalt to send [Application Lifecycle events](Cobalt-Web-Lifecycle-Events#application-state-events) to the Web, you need add this in in AppDelegate : 
 
 ```
-#import "Cobalt/CobaltViewController.h"
+#import <Cobalt/Cobalt.h>
 ```
 
 ... and to complete the following methods with these instructions:
