@@ -282,7 +282,7 @@ Cobalt.publishMessage(data, "myCallbackChannel");
 
 ## On iOS side 
 
-### Update appDelegate events
+### appDelegate events simplified
 
 Before : 
 
@@ -323,4 +323,106 @@ After :
     [Cobalt onAppForeground];
 }
 ```
+
+### Controller delegates updated
+
+Before : 
+```
+#import <Cobalt/CobaltViewController.h>
+
+@interface DefaultViewController : CobaltViewController <CobaltDelegate>
+```
+
+After : 
+```
+#import <Cobalt/CobaltViewController.h>
+#import <Cobalt/Cobalt.h>
+
+@interface DefaultViewController : CobaltViewController <PubSubDelegate>
+```
+
+### Replaced `onUnhanldedEvent` with `didReceiveMessage`
+
+Before : 
+
+```
+- (BOOL)onUnhandledEvent:(NSString *)event
+                withData:(NSDictionary *)data
+             andCallback:(NSString *)callback
+            fromWebView:(WebViewType)webView {
+    if ([@"myEvent" isEqualToString:event]) {
+        //do something
+        return YES;
+    }
+    return NO;
+}
+```
+
+After : 
+```
+- (void)viewDidLoad
+{
+    [super viewDidLoad];
+    [Cobalt subscribeDelegate:self toChannel:@"dismiss"];
+}
+
+- (void)didReceiveMessage:(nullable NSDictionary *)message
+                onChannel:(nonnull NSString *)channel {
+    if ([channel isEqualToString:@"dismiss"]) {
+        
+    }
+}
+
+### Removed `onUnhandledCallback`
+
+- Now use `PubSubInterface` to subscribe to messages from the web.
+- There is no build-in callback system anymore. send messages instead.
+
+### Removed onUnhandledCallback
+
+- Now use `PubSubInterface` to subscribe to messages from the web.
+- There is no build-in callback system anymore. send messages instead.
+
+
+### Removed onUnhandledMessage
+
+Nobody used that.
+
+### removed `sendEvent`
+
+- Now use Cobalt `publishMessage` to send messages to the web.
+- There is no build-in callback system anymore. send messages instead.
+
+Before : 
+
+```
+[self sendEvent:@"myEvent" withData:@{@"value":@42} andCallback:myCallback];
+```
+
+After : 
+
+```
+[Cobalt publishMessage:@{@"value":@42}
+                            toChannel:@"myChannel"];
+```
+
+### removed `sendCallback`
+
+- Now use Cobalt `publishMessage` to send messages to the web.
+- There is no build-in callback system anymore. send messages instead.
+
+Before : 
+
+```
+[self sendCallback:@"myEvent" withData:@{@"value":@42}];
+```
+
+After : 
+
+```
+[Cobalt publishMessage:@{@"value":@42}
+                            toChannel:@"myCallbackChannel"];
+```
+
+
 
