@@ -34,23 +34,29 @@ Finally, in order to enable Cobalt to send [Application Lifecycle events](Cobalt
 
 ... and to complete the following methods with these instructions:
 
-    - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
-        // Override point for customization after application launch.
-        [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppStarted object:nil];
+```
+- (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
+{
+    // Override point for customization after application launch.
+    
+    [Cobalt onAppStarted];
+    return YES;
+}
 
-        return YES;
-    }
+- (void)applicationDidEnterBackground:(UIApplication *)application
+{
+    // Use this method to release shared resources, save user data, invalidate timers, and store enough application state information to restore your application to its current state in case it is terminated later. 
+    // If your application supports background execution, this method is called instead of applicationWillTerminate: when the user quits.
     
-    - (void)applicationDidEnterBackground:(UIApplication *)application {
-        // Use this method to release shared resources, save user data, invalidate timers, and store enough application state information to restore your application to its current state in case it is terminated later.
-        // If your application supports background execution, this method is called instead of applicationWillTerminate: when the user quits.
-        [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppBackgroundNotification object:nil];
-    }
+    [Cobalt onAppBackground];
+}
+
+- (void)applicationWillEnterForeground:(UIApplication *)application {
+    // Called as part of the transition from the background to the inactive state; here you can undo many of the changes made on entering the background.
     
-    - (void)applicationWillEnterForeground:(UIApplication *)application {
-        // Called as part of the transition from the background to the inactive state; here you can undo many of the changes made on entering the background.
-         [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppForegroundNotification object:nil];
-    }
+    [Cobalt onAppForeground];
+}
+```
 
 ## Linking to a www folder
 
