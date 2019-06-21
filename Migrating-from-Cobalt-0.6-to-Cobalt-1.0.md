@@ -341,6 +341,9 @@ After :
 @interface DefaultViewController : CobaltViewController <PubSubDelegate>
 ```
 
+You can also remove the call `[self setDelegate:self];` that you needed in your Controllers if you used `initWithNibName` or `initWithCoder`.
+
+
 ### Replaced `onUnhanldedEvent` with `didReceiveMessage`
 
 Before : 
