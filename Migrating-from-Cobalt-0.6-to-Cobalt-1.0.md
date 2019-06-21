@@ -287,6 +287,8 @@ Cobalt.publishMessage(data, "myCallbackChannel");
 Before : 
 
 ```
+#import "Cobalt/CobaltViewController.h"
+
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions {
     [[NSNotificationCenter defaultCenter] postNotificationName:kOnAppStarted object:nil];
     return YES;
