@@ -28,9 +28,9 @@ Each view, named here "controller" is defined by a few keys :
 
 * _**ios**_ (optional): The name of the iOS Controller to use. Default is CobaltViewController.
 
-* _**iosNib**_ (for iOs, optional): The name of the .xib file to use with the class name defined in _ios'_. Default is the same name as the ios.
+* _**iosNib**_ (for iOS, optional): The name of the .xib file to use with the class name defined in _ios'_. Default is the same name as the ios.
 
-* _**iosScrollToTop**_ (for iOs, optional) : On iOS, you can tap on the status bar to scroll to the top of the webview. Setting this to false disable the feature. Default is true.
+* _**iosScrollToTop**_ (for iOS, optional) : On iOS, you can tap on the status bar to scroll to the top of the webview. Setting this to false disable the feature. Default is true.
 
 * **backgroundColor** (optional) : The background color of the native webview. This background is visible (quickly) when the webview is loading, and when the user does a [pulToRefresh](pulToRefresh) on iOS. Default depends on your app native styles. See supported colors at [Cobalt Colors](colors) page.
 
