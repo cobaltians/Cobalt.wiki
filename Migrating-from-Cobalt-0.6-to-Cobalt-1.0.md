@@ -9,7 +9,7 @@ Bye bye events, callbacks, onUnhandledEvent etc.
 ### cobalt.conf -> cobalt.json
 
 - File has been renamed to `cobalt.json`
-- You can remove "plugins" list from cobalt.json, plugins are now automatically detected once they where added on web and native side.
+- You can remove "plugins" list from cobalt.json, plugins are now automatically detected once they are added on web and native side.
 
 ### cobalt.sendEvent removed
 
