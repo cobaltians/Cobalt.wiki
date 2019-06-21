@@ -3,7 +3,7 @@
 Organize your web code as you want. If you need some examples, check out the [Cobalt samples](Samples-list). Just keep in mind that each page is a html file and use cobalt storage to keep a context between them.
 
 Some things are needed : 
-- A [cobalt.json] file at the root of your web folder.
+- A [cobalt.json](cobalt.json) file at the root of your web folder.
 - Use [cobalt.js](https://github.com/cobaltians/cobalt/Cobalt-Web) in your web pages.
 
 If you use cobalt for a real-world app and have no means to edit anything in cobalt, **use the minified version**.
